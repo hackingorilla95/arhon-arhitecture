@@ -1,0 +1,100 @@
+{
+ "slug": "duplex-voluntari",
+ "oldSlug": "duplex-voluntari",
+ "oldUrl": "https://www.arhon.ro/duplex-voluntari/",
+ "title": "Duplex Voluntari",
+ "oldTitle": "Duplex Voluntari",
+ "category": "case",
+ "location": "Voluntari, Ilfov",
+ "country": "RO",
+ "featuredRank": -1,
+ "data": {
+  "areaGross": 140,
+  "floors": "P+1"
+ },
+ "issue": null,
+ "descriptionMd": "###### Duplex modern Voluntari -280 mp\n\nProiectul prezintă propunerea a două locuințe tip duplex în stil arhitectural cubist, situate într-o zonă rezidențială modernă a orasului Voluntari, în apropierea Bucureștiului. Fiecare locuință dispune de o **suprafață construită desfășurată de 140 mp** și are regim de înălțime parter și etaj.\n\nLa parter, zona de zi include un living spațios, o zonă de luat masa integrată cu o bucătărie deschisă, o cameră tehnică și o baie. Etajul este destinat zonei de noapte, cu trei dormitoare ce beneficiază de o baie comună și un mic dressing. \n\nFațadele clădirilor sunt placate cu piatra naturala, un element modern care adaugă textură și eleganță. Ferestrele înalte permit pătrunderea luminii naturale, sporind astfel senzația de spațiu și deschidere. Locuințele au acoperiș de tip terasă, caracteristic stilului cubist, care accentuează liniile moderne și minimaliste ale construcției.\n\nGrădinile sunt amenajate cu vegetație variată, creând un mediu plăcut și relaxant. În plus, fiecare locuință are un spațiu de parcare în față, asigurând confortul și funcționalitatea necesare pentru un stil de viață urban.",
+ "descriptionText": "Duplex modern Voluntari -280 mp Proiectul prezintă propunerea a două locuințe tip duplex în stil arhitectural cubist, situate într-o zonă rezidențială modernă a orasului Voluntari, în apropierea Bucureștiului. Fiecare locuință dispune de o suprafață construită desfășurată de 140 mp și are regim de înălțime parter și etaj. La parter, zona de zi include un living spațios, o zonă de luat masa integrată cu o bucătărie deschisă, o cameră tehnică și o baie. Etajul este destinat zonei de noapte, cu trei dormitoare ce beneficiază de o baie comună și un mic dressing. Fațadele clădirilor sunt placate cu piatra naturala, un element modern care adaugă textură și eleganță. Ferestrele înalte permit pătrunderea luminii naturale, sporind astfel senzația de spațiu și deschidere. Locuințele au acoperiș de tip terasă, caracteristic stilului cubist, care accentuează liniile moderne și minimaliste ale construcției. Grădinile sunt amenajate cu vegetație variată, creând un mediu plăcut și relaxant. În plus, fiecare locuință are un spațiu de parcare în față, asigurând confortul și funcționalitatea necesare pentru un stil de viață urban.",
+ "images": [
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa.jpg",
+   "file": "case/1-duplex-modern-parter-etaj-piatra-naturala-terasa-2.jpg",
+   "width": 2304,
+   "height": 1296,
+   "kind": "render",
+   "flags": [
+    "render"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-1-1.jpg",
+   "file": "case/1-duplex-modern-parter-etaj-piatra-naturala-terasa-2.jpg",
+   "width": 2304,
+   "height": 1296,
+   "kind": "render",
+   "flags": [
+    "render"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/3-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "file": "duplex-voluntari/3-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "width": 2560,
+   "height": 1440,
+   "kind": "render",
+   "flags": [
+    "render"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/2-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "file": "duplex-voluntari/2-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "width": 2560,
+   "height": 1440,
+   "kind": "render",
+   "flags": [
+    "render"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/6-duplex-modern-parter-etaj-piatra-naturala-terasa-interior-1.webp",
+   "file": "duplex-voluntari/6-duplex-modern-parter-etaj-piatra-naturala-terasa-interior-1.webp",
+   "width": 1024,
+   "height": 1024,
+   "kind": "render",
+   "flags": [
+    "low-res",
+    "render",
+    "ai-size-suspect"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/4-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-parter-1.jpg",
+   "file": "duplex-voluntari/4-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-parter-1.jpg",
+   "width": 1733,
+   "height": 1036,
+   "kind": "plan",
+   "flags": [
+    "plan"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/5-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-etaj-1.jpg",
+   "file": "duplex-voluntari/5-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-etaj-1.jpg",
+   "width": 1736,
+   "height": 1026,
+   "kind": "plan",
+   "flags": [
+    "plan"
+   ],
+   "alt": ""
+  }
+ ],
+ "cover": "case/1-duplex-modern-parter-etaj-piatra-naturala-terasa-2.jpg"
+}

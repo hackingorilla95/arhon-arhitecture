@@ -1,0 +1,55 @@
+{
+ "slug": "hala-metalica-otopeni",
+ "oldSlug": "hala-metalica-ilfov",
+ "oldUrl": "https://www.arhon.ro/hala-metalica-ilfov/",
+ "title": "Hală metalică Otopeni",
+ "oldTitle": "Hala metalica Ilfov",
+ "category": "industriale",
+ "location": "Otopeni, Ilfov",
+ "country": "RO",
+ "featuredRank": 5,
+ "data": {
+  "areaGross": 580,
+  "areaBuilt": 505,
+  "structure": "Structură metalică"
+ },
+ "issue": null,
+ "descriptionMd": "**Hala cu spațiu de depozitare și birouri – Ilfov**\n\nAmplasată în zona industrială a orașului Otopeni, această hală metalică impresionează prin designul modern al fațadelor și calitatea superioară a finisajelor. \n\nCu o **suprafață construită de 505 mp** și o suprafață desfășurată de 580 mp, construcția este optimizată pentru funcționalitate. Spațiul de depozitare ocupă 420 mp, în timp ce restul de 160 mp sunt destinați showroom-ului și birourilor, oferind astfel un mediu integrat pentru activități comerciale și administrative. Construcția a fost realizată de o firmă specializată în structuri metalice și hale industriale, asigurând standarde înalte de durabilitate și siguranță.",
+ "descriptionText": "Hala cu spațiu de depozitare și birouri – Ilfov Amplasată în zona industrială a orașului Otopeni, această hală metalică impresionează prin designul modern al fațadelor și calitatea superioară a finisajelor. Cu o suprafață construită de 505 mp și o suprafață desfășurată de 580 mp, construcția este optimizată pentru funcționalitate. Spațiul de depozitare ocupă 420 mp, în timp ce restul de 160 mp sunt destinați showroom-ului și birourilor, oferind astfel un mediu integrat pentru activități comerciale și administrative. Construcția a fost realizată de o firmă specializată în structuri metalice și hale industriale, asigurând standarde înalte de durabilitate și siguranță.",
+ "images": [
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/hala-metalica-birouri-depozitare-moderna-ieftina-1-2048x1152.jpg",
+   "file": "hala-metalica-ilfov/hala-metalica-birouri-depozitare-moderna-ieftina-1.jpg",
+   "width": 2304,
+   "height": 1296,
+   "kind": "render",
+   "flags": [
+    "render"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/2-hala-metalica-birouri-depozitare-moderna-ieftina-1.jpg",
+   "file": "hala-metalica-ilfov/2-hala-metalica-birouri-depozitare-moderna-ieftina-1.jpg",
+   "width": 2304,
+   "height": 1296,
+   "kind": "render",
+   "flags": [
+    "render"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/proiect-hala-metalica-moderna-birouri-depozitare-plan-1.jpeg",
+   "file": "hala-cu-spatiu-de-birouri-cernica/proiect-hala-metalica-moderna-birouri-depozitare-plan-1.jpeg",
+   "width": 1131,
+   "height": 1600,
+   "kind": "plan",
+   "flags": [
+    "plan"
+   ],
+   "alt": ""
+  }
+ ],
+ "cover": "hala-metalica-ilfov/hala-metalica-birouri-depozitare-moderna-ieftina-1.jpg"
+}

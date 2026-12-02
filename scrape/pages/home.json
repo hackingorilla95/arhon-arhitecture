@@ -1,0 +1,55 @@
+{
+ "url": "https://www.arhon.ro/home/",
+ "slug": "home",
+ "status": 200,
+ "title": "home – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/home/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [],
+ "blocks": [
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2023/02/222-1.gif",
+   "alt": ""
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2023/02/arhon-logo.png",
+   "alt": ""
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2023/02/222-1.gif",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2023/02/222-1.gif",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 576,
+   "top": 84,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2023/02/arhon-logo.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2023/02/arhon-logo.png",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 338,
+   "height": 116,
+   "top": 287,
+   "region": "content",
+   "context": "image"
+  }
+ ],
+ "links": [],
+ "iframes": [],
+ "wordCount": 0
+}

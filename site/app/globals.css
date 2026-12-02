@@ -1,0 +1,700 @@
+@import "tailwindcss";
+
+/* Arial sized to Archivo's metrics while the self-hosted subset loads (values from next/font/google for the full font). */
+@font-face {
+  font-family: "Archivo Fallback";
+  src: local("Arial");
+  ascent-override: 88.96%;
+  descent-override: 21.28%;
+  line-gap-override: 0%;
+  size-adjust: 98.7%;
+}
+
+/*
+ * ARHON brand system — "Linia".
+ *
+ * Two grounds that alternate by section:
+ *   paper    — drafting paper, the drawing board (light)
+ *   graphite — the gallery at night, the render studio (dark, never #000)
+ * Concrete and steel are supporting tones. The accent is the magenta carried
+ * over from the original logo; it marks ONE thing at a time: the active line,
+ * the CTA, the current step. Blueprint blue only appears in technical sections.
+ *
+ * Type: Archivo (display + body, variable width axis), Instrument Serif italic
+ * (one emotional word per heading), JetBrains Mono (dimensions, data, prices).
+ * All loaded with latin-ext: ă â î ș ț (comma-below).
+ */
+:root {
+  --paper: #f2efe8;
+  --paper-2: #e7e2d7;
+  --paper-3: #dcd6c8;
+  --graphite-0: #111213;
+  --graphite-1: #1b1c1e;
+  --graphite-2: #2a2b2e;
+  --graphite-3: #3a3b3f;
+  --concrete: #9c9890;
+  --concrete-2: #c9c5bc;
+  --line: #111213;
+  --line-soft: rgb(17 18 19 / 0.14);
+  --line-faint: rgb(17 18 19 / 0.07);
+  --line-dark: rgb(242 239 232 / 0.16);
+  --steel: #6f7a83;
+  --steel-2: #a3adb5;
+  /* Magenta from the original logo (sampled #C60868), deepened one step so it passes AA as text on paper (5.6:1). */
+  --accent: #b80a62;
+  /* On graphite the deep magenta is too dark for text; this tint passes AA (5.9:1). */
+  --accent-light: #f0599f;
+  --blueprint: #1d3a5f;
+  --blueprint-2: #2c5282;
+
+  --ink: #1b1c1e; /* body text on paper: 14.9:1 */
+  --ink-soft: #55565a; /* secondary text on paper: 6.6:1 */
+  --fog: #e9e6df; /* body text on graphite */
+  --fog-soft: #a9a7a1; /* secondary text on graphite: 7.4:1 */
+
+  --ease-draft: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-settle: cubic-bezier(0.22, 1, 0.36, 1);
+  --gutter: clamp(1.25rem, 4.5vw, 3.5rem);
+  --header-h: 4.5rem;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-paper-3: var(--paper-3);
+  --color-graphite-0: var(--graphite-0);
+  --color-graphite-1: var(--graphite-1);
+  --color-graphite-2: var(--graphite-2);
+  --color-graphite-3: var(--graphite-3);
+  --color-concrete: var(--concrete);
+  --color-concrete-2: var(--concrete-2);
+  --color-steel: var(--steel);
+  --color-steel-2: var(--steel-2);
+  --color-accent: var(--accent);
+  --color-accent-light: var(--accent-light);
+  --color-blueprint: var(--blueprint);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-fog: var(--fog);
+  --color-fog-soft: var(--fog-soft);
+  --font-display: var(--font-archivo), var(--font-archivo-ro), "Archivo Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-archivo), var(--font-archivo-ro), "Archivo Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument), "Instrument Serif", Georgia, serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+/* ---------- base ---------- */
+html {
+  background: var(--paper);
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  scroll-padding-top: var(--header-h);
+}
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+body {
+  min-height: 100svh;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  overflow-x: clip;
+  font-variation-settings: "wdth" 100;
+}
+::selection {
+  background: var(--accent);
+  color: var(--paper);
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.on-graphite :focus-visible {
+  outline-color: var(--accent-light);
+}
+img {
+  max-width: 100%;
+}
+
+}
+
+/* Components live in a layer so Tailwind utilities (hidden, px-*, h-*) always win over them. */
+@layer components {
+/* ---------- type ---------- */
+.font-display {
+  font-family: var(--font-display);
+  font-variation-settings: "wdth" var(--wdth, 100);
+  letter-spacing: -0.02em;
+}
+.wdth-75 { --wdth: 75; }
+.wdth-112 { --wdth: 112; }
+.wdth-125 { --wdth: 125; }
+[data-wdth] { --wdth: 75; }
+
+/* Serif italic accent word: Instrument Serif has generous ascenders and swashes;
+ * a touch of padding keeps the italic overhang out of SplitText's line masks. */
+.serif-i {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  padding-right: 0.08em;
+  margin-right: -0.04em;
+}
+/* Any <em> inside a display heading is the serif italic accent word. */
+.font-display em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  padding-right: 0.08em;
+  margin-right: -0.04em;
+  font-variation-settings: normal;
+}
+.font-mono {
+  font-family: var(--font-mono);
+  font-feature-settings: "zero" 0;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.t-hero {
+  font-size: clamp(2.6rem, 7.4vw, 7.2rem);
+  line-height: 0.98;
+  font-weight: 600;
+}
+.t-1 {
+  font-size: clamp(2.3rem, 5.6vw, 5.4rem);
+  line-height: 1.02;
+  font-weight: 600;
+}
+.t-2 {
+  font-size: clamp(1.9rem, 4vw, 3.6rem);
+  line-height: 1.06;
+  font-weight: 600;
+}
+.t-3 {
+  font-size: clamp(1.35rem, 2.2vw, 1.9rem);
+  line-height: 1.18;
+  font-weight: 600;
+}
+.lead {
+  font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+  line-height: 1.55;
+}
+.prose-arhon {
+  max-width: 68ch;
+}
+.prose-arhon > * + * {
+  margin-top: 1em;
+}
+.prose-arhon h2 {
+  font-size: 1.6rem;
+  line-height: 1.2;
+  font-weight: 600;
+  margin-top: 2.2em;
+  letter-spacing: -0.015em;
+}
+.prose-arhon h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 1.8em;
+}
+.prose-arhon h4,
+.prose-arhon h5 {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-top: 2em;
+}
+.prose-arhon ul {
+  list-style: none;
+  padding: 0;
+}
+.prose-arhon ul > li {
+  position: relative;
+  padding-left: 1.4em;
+}
+.prose-arhon ul > li + li {
+  margin-top: 0.45em;
+}
+.prose-arhon ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.8em;
+  width: 0.7em;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.55;
+}
+.prose-arhon ol {
+  padding-left: 1.3em;
+  list-style: decimal;
+}
+.prose-arhon a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+.prose-arhon a:hover {
+  color: var(--accent);
+}
+.prose-arhon strong {
+  font-weight: 600;
+}
+.prose-arhon table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.prose-arhon td,
+.prose-arhon th {
+  border-top: 1px solid var(--line-soft);
+  padding: 0.6em 0.8em 0.6em 0;
+  vertical-align: top;
+  text-align: left;
+}
+
+/* ---------- grounds ---------- */
+.ground-paper {
+  background-color: var(--paper);
+  color: var(--ink);
+}
+.ground-paper-2 {
+  background-color: var(--paper-2);
+  color: var(--ink);
+}
+.ground-graphite {
+  background-color: var(--graphite-0);
+  color: var(--fog);
+  color-scheme: dark;
+}
+.ground-graphite-1 {
+  background-color: var(--graphite-1);
+  color: var(--fog);
+  color-scheme: dark;
+}
+.ground-blueprint {
+  background-color: var(--blueprint);
+  color: var(--paper);
+}
+
+/* Drawing grid: fine 8 px minor + 40 px major lines, masked into a radial fade so it is never wallpaper. */
+.grid-paper,
+.grid-dark,
+.grid-blueprint {
+  pointer-events: none;
+  --g-minor: var(--line-faint);
+  --g-major: var(--line-soft);
+  background-image:
+    linear-gradient(to right, var(--g-major) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--g-major) 1px, transparent 1px),
+    linear-gradient(to right, var(--g-minor) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--g-minor) 1px, transparent 1px);
+  background-size: 48px 48px, 48px 48px, 12px 12px, 12px 12px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 45%, #000 20%, transparent 75%);
+}
+.grid-dark {
+  --g-minor: rgb(242 239 232 / 0.035);
+  --g-major: rgb(242 239 232 / 0.08);
+}
+.grid-blueprint {
+  --g-minor: rgb(242 239 232 / 0.06);
+  --g-major: rgb(242 239 232 / 0.14);
+}
+.grid-mask-left {
+  mask-image: radial-gradient(ellipse 60% 70% at 20% 50%, #000 10%, transparent 70%);
+}
+.grid-mask-right {
+  mask-image: radial-gradient(ellipse 60% 70% at 80% 50%, #000 10%, transparent 70%);
+}
+
+/* 45° section hatch, for highlighted areas (cut elements in a section drawing). */
+.hatch {
+  background-image: repeating-linear-gradient(45deg, currentColor 0 1px, transparent 1px 7px);
+  opacity: 0.22;
+}
+
+/* Paper grain: barely-there fibre so the light ground is never flat. */
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.05;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.3  0 0 0 0 0.28  0 0 0 0 0.25  0 0 0 1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* ---------- drawing elements ---------- */
+/* Dimension line: |——— label ———|  (rule + end ticks + mono label). */
+.dim {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 1rem;
+  color: currentColor;
+}
+.dim [data-dim-rule] {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.55;
+}
+.dim [data-dim-tick] {
+  position: absolute;
+  top: 50%;
+  width: 1px;
+  height: 0.8rem;
+  margin-top: -0.4rem;
+  background: currentColor;
+  transform-origin: 50% 50%;
+}
+.dim [data-dim-tick]::after {
+  /* the architect's 45° tick slash */
+  content: "";
+  position: absolute;
+  left: -0.25rem;
+  top: 0.15rem;
+  width: 0.55rem;
+  height: 1px;
+  background: currentColor;
+  transform: rotate(-45deg);
+}
+.dim [data-dim-tick="l"] {
+  left: 0;
+}
+.dim [data-dim-tick="r"] {
+  right: 0;
+}
+.dim [data-dim-label] {
+  position: relative;
+  padding: 0 0.6rem;
+  background: var(--dim-bg, var(--paper));
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Axis bubble: circle with A / B / 1 / 2, like a grid axis on a plan. */
+.axis {
+  display: inline-grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  flex: none;
+}
+.axis-lg {
+  width: 4rem;
+  height: 4rem;
+  font-size: 1.3rem;
+}
+
+/* Level mark ▽ +3.00 */
+.level {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+}
+.level::before {
+  content: "";
+  width: 0.8rem;
+  height: 0.55rem;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+
+/* Title block (cartuș): the corner box of every drawing sheet. */
+.cartus {
+  display: grid;
+  border: 1px solid currentColor;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.35;
+}
+.cartus > * {
+  padding: 0.5rem 0.7rem;
+}
+.cartus > * + * {
+  border-top: 1px solid currentColor;
+}
+.cartus .k {
+  display: block;
+  opacity: 0.78;
+  font-size: 0.6rem;
+  letter-spacing: 0.16em;
+}
+.cartus-row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  padding: 0 !important;
+}
+.cartus-row > * {
+  padding: 0.5rem 0.7rem;
+}
+.cartus-row > * + * {
+  border-left: 1px solid currentColor;
+}
+
+/* Hairline rules */
+.rule {
+  height: 1px;
+  background: var(--line-soft);
+}
+.on-graphite .rule,
+.ground-graphite .rule {
+  background: var(--line-dark);
+}
+
+/* ---------- buttons ---------- */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  min-height: 3rem;
+  padding: 0.85rem 1.4rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  border: 1px solid currentColor;
+  transition: background-color 0.35s var(--ease-settle), color 0.35s var(--ease-settle), border-color 0.35s var(--ease-settle);
+  isolation: isolate;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: 100% 50%;
+  transition: transform 0.55s var(--ease-draft);
+}
+.btn:hover::before,
+.btn:focus-visible::before {
+  transform: scaleX(1);
+  transform-origin: 0% 50%;
+}
+.btn:hover,
+.btn:focus-visible {
+  color: var(--paper);
+  border-color: var(--accent);
+}
+.btn-primary {
+  background: var(--accent);
+  color: var(--paper);
+  border-color: var(--accent);
+}
+.btn-primary::before {
+  background: var(--graphite-0);
+}
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  border-color: var(--graphite-0);
+}
+.ground-graphite .btn-primary::before,
+.on-graphite .btn-primary::before {
+  background: var(--paper);
+}
+.ground-graphite .btn-primary:hover,
+.on-graphite .btn-primary:hover {
+  color: var(--graphite-0);
+  border-color: var(--paper);
+}
+.btn .arrow {
+  transition: transform 0.4s var(--ease-settle);
+}
+.btn:hover .arrow {
+  transform: translateX(0.3rem);
+}
+.link-line {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.5s var(--ease-draft);
+  padding-bottom: 2px;
+}
+.link-line:hover,
+.link-line:focus-visible {
+  background-size: 100% 1px;
+}
+
+/* ---------- motion support ---------- */
+/* Intro headlines are hidden before first paint only when motion runs (html.js-motion is set inline in <head>). */
+.js-motion [data-split-now],
+.js-motion [data-split] {
+  visibility: hidden;
+}
+/* Failsafe: if GSAP never arrives, show everything after 3 s. */
+.js-motion [data-split-now],
+.js-motion [data-split] {
+  animation: failsafe-show 0s linear 3s forwards;
+}
+@keyframes failsafe-show {
+  to {
+    visibility: visible;
+  }
+}
+/* Hero sketch: hidden until it draws itself (failsafe shows it if JS never runs). */
+.js-motion [data-h-plan],
+.js-motion [data-h-annot] {
+  visibility: hidden;
+  animation: failsafe-show 0s linear 3s forwards;
+}
+.sl {
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+.sc {
+  display: inline-block;
+}
+/* Photos tilt with scroll velocity (DraftFx sets --tilt on <html>). */
+[data-tilt] {
+  transform: perspective(1400px) rotateX(var(--tilt, 0deg));
+  transform-origin: 50% 50%;
+}
+/* Parallax images are oversized so the drift never reveals an edge. */
+.parallax-frame {
+  overflow: hidden;
+  position: relative;
+}
+.parallax-frame > [data-parallax] {
+  position: absolute;
+  inset: -12% 0;
+  height: 124%;
+  width: 100%;
+}
+.parallax-frame > [data-parallax] img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The sheet (preloader / transition). Hidden with no JS or reduced motion; failsafe after 3.5 s. */
+.sheet {
+  visibility: hidden;
+}
+.js-motion .sheet {
+  visibility: visible;
+  animation: sheet-failsafe 0s linear 3.5s forwards;
+}
+.js-motion .sheet.sheet-ready {
+  animation: none;
+}
+@keyframes sheet-failsafe {
+  to {
+    visibility: hidden;
+  }
+}
+
+.has-consent [data-cookie-banner] {
+  display: none;
+}
+
+/* Header */
+.site-header {
+  transition: transform 0.5s var(--ease-settle), background-color 0.4s, backdrop-filter 0.4s, border-color 0.4s, color 0.4s;
+}
+.site-header[data-hidden="true"] {
+  transform: translateY(-100%);
+}
+.site-header[data-scrolled="true"] {
+  background: rgb(242 239 232 / 0.78);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  border-color: var(--line-soft);
+  color: var(--ink);
+}
+
+/* Crosshair cursor over project images (desktop, fine pointer). */
+.crosshair {
+  pointer-events: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 75;
+  opacity: 0;
+  transition: opacity 0.25s;
+  mix-blend-mode: difference;
+  color: #fff;
+}
+.crosshair.is-on {
+  opacity: 1;
+}
+[data-crosshair] {
+  cursor: crosshair;
+}
+
+@keyframes preview-in {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+
+/* Scrollbar-free horizontal rails */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Marquee */
+.marquee-track {
+  display: flex;
+  width: max-content;
+}
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+  [data-tilt] {
+    transform: none;
+  }
+}

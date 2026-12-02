@@ -1,0 +1,691 @@
+{
+ "url": "https://www.arhon.ro/locuinta-pipera/",
+ "slug": "locuinta-pipera",
+ "status": 200,
+ "title": "Locuinta Pipera – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/locuinta-pipera/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Locuinta Pipera"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "region": "header",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Locuinta Pipera"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/03/casa-neagra-parter-moderna-scaled-1-1024x576.jpg",
+   "alt": "",
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/03/casa-neagra-parter-moderna-scaled.jpg"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-2.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-3.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-4.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/amenajare-living-open-space-modern.png"
+   ]
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Casă moderna in Pipera Aceasta casă modernă pe două niveluri, parter și etaj, a fost proiectată pentru a oferi funcționalitate și un stil de viață contemporan. Fațada este realizată din tencuială gri antracit combinată cu riflaje din lemn, care aduc o textură caldă și un contrast elegant. Ferestrele înalte permit luminii naturale să inunde spațiile interioare, contribuind la eficiența energetică și creând un mediu confortabil. La parter, casa include un living room cu loc de luat masa, o bucătărie modernă, o cameră tehnică, un birou, o baie și doua dormitoare cu baie proprie, fiind compartimentată pentru a oferi spații generoase și bine organizate. La etaj se află două dormitoare cu baie comuna și un dressing, un spațiu dedicat pentru spălător și o cameră de relaxare, toate beneficiind de acces la terase ample cu plante decorative. Construită pe o structură din cadre de beton armat, casa este proiectată pentru un teren îngust, optimizând spațiul disponibil. Designul său minimalist și sustenabil o face ideală pentru o familie modernă, preocupată de confort și eficiență energetică.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><strong>Casă moderna in Pipera</strong></p><p>Aceasta casă modernă pe două niveluri, parter și etaj, a fost proiectată pentru a oferi funcționalitate și un stil de viață contemporan. Fațada este realizată din tencuială gri antracit combinată cu riflaje din lemn, care aduc o textură caldă și un contrast elegant. Ferestrele înalte permit luminii naturale să inunde spațiile interioare, contribuind la eficiența energetică și creând un mediu confortabil.</p><p>La parter, casa include un living room cu loc de luat masa, o bucătărie modernă, o cameră tehnică, un birou, o baie și doua dormitoare cu baie proprie, fiind compartimentată pentru a oferi spații generoase și bine organizate. La etaj se află două dormitoare cu baie comuna și un dressing, un spațiu dedicat pentru spălător și o cameră de relaxare, toate beneficiind de acces la terase ample cu plante decorative.</p><p>Construită pe o structură din cadre de beton armat, casa este proiectată pentru un teren îngust, optimizând spațiul disponibil. Designul său minimalist și sustenabil o face ideală pentru o familie modernă, preocupată de confort și eficiență energetică.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-2.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-3.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-4.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/amenajare-living-open-space-modern.png"
+   ]
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "PROIECTUL ANTERIOR",
+   "href": "https://www.arhon.ro/complex-case-voluntari/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "label": "PROIECTUL URMATOR",
+   "href": "https://www.arhon.ro/casa-unifamiliala-vidra/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "label": "URMATORUL PROIECT",
+   "href": "https://www.arhon.ro/casa-unifamiliala-vidra/"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 280,
+   "height": 112,
+   "top": 10,
+   "region": "header",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/03/casa-neagra-parter-moderna-scaled-1-1024x576.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/03/casa-neagra-parter-moderna-scaled-1-2048x1152.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/03/casa-neagra-parter-moderna-scaled.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 576,
+   "top": 279,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-2.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-2.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-2.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-3.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-3.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-3.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-4.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-4.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-4.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/amenajare-living-open-space-modern.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/amenajare-living-open-space-modern.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/amenajare-living-open-space-modern.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 968,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-2.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-2.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-2.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 968,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-3.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-3.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-3.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 968,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-4.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-4.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-4.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 1287,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/amenajare-living-open-space-modern.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/amenajare-living-open-space-modern.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/amenajare-living-open-space-modern.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 1287,
+   "region": "content",
+   "context": "image-gallery"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/03/casa-neagra-parter-moderna-scaled.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-2.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-3.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-4.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/amenajare-living-open-space-modern.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-2.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-3.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-4.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/amenajare-living-open-space-modern.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/complex-case-voluntari/",
+   "label": "PROIECTUL ANTERIOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/casa-unifamiliala-vidra/",
+   "label": "PROIECTUL URMATOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/casa-unifamiliala-vidra/",
+   "label": "URMATORUL PROIECT",
+   "region": "content"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 180
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "casa-sibiu",
+ "oldSlug": "casa-sibiu",
+ "oldUrl": "https://www.arhon.ro/casa-sibiu/",
+ "title": "Casa Sibiu",
+ "oldTitle": "Casa Sibiu",
+ "category": "case",
+ "location": "Sibiu",
+ "country": "RO",
+ "featuredRank": -1,
+ "data": {
+  "areaGross": 190,
+  "floors": "P+1",
+  "structure": "Structură metalică ușoară"
+ },
+ "issue": null,
+ "descriptionMd": "**Casă în Stil Tradițional cu Tehnologie Modernă , Sibiu- 190 mp construiți**\n\nAceasta casă modernă situată în Sibiu, cu o **suprafață construită desfășurată de** **190 mp**, respectă stilul tradițional al zonei, reinterpretat într-o manieră modernă. Construcția are un regim de înălțime parter și un etaj și este realizată dintr-o structură metalică ușoară, ceea ce îi conferă durabilitate și flexibilitate în design. Fațada casei este placată cu cărămidă aparentă, păstrând astfel legătura estetică cu arhitectura tradițională a zonei, iar acoperișul în două ape este acoperit cu țiglă metalică.\n\nFerestrele înalte permit pătrunderea luminii naturale, iar o pergolă metalică adaugă un accent modern și funcțional terasei de la parter, care este conectată direct cu spațiul exterior, creând un mediu ideal pentru relaxare în natură.\n\nLa parter, casa dispune de o zonă de zi generoasă, care include un living, un loc de luat masa și o bucătărie deschisă, dar care poate fi separat printr-un perete de sticlă sau o structură ușoară, pentru mai multă intimitate. Tot la parter se găsește un dormitor de oaspeți, o baie și o cameră tehnică.\n\nEtajul este dedicat zonei de noapte, având două dormitoare cu o baie comună, alături de un dormitor matrimonial cu dressing și baie proprie.\n\nAcest design armonios îmbină tradiționalul cu modernul, făcând din această casă din Sibiu o locuință confortabilă și funcțională, perfect adaptată stilului de viață contemporan, dar cu respect pentru tradițiile arhitecturale locale.",
+ "descriptionText": "Casă în Stil Tradițional cu Tehnologie Modernă , Sibiu- 190 mp construiți Aceasta casă modernă situată în Sibiu, cu o suprafață construită desfășurată de 190 mp, respectă stilul tradițional al zonei, reinterpretat într-o manieră modernă. Construcția are un regim de înălțime parter și un etaj și este realizată dintr-o structură metalică ușoară, ceea ce îi conferă durabilitate și flexibilitate în design. Fațada casei este placată cu cărămidă aparentă, păstrând astfel legătura estetică cu arhitectura tradițională a zonei, iar acoperișul în două ape este acoperit cu țiglă metalică. Ferestrele înalte permit pătrunderea luminii naturale, iar o pergolă metalică adaugă un accent modern și funcțional terasei de la parter, care este conectată direct cu spațiul exterior, creând un mediu ideal pentru relaxare în natură. La parter, casa dispune de o zonă de zi generoasă, care include un living, un loc de luat masa și o bucătărie deschisă, dar care poate fi separat printr-un perete de sticlă sau o structură ușoară, pentru mai multă intimitate. Tot la parter se găsește un dormitor de oaspeți, o baie și o cameră tehnică. Etajul este dedicat zonei de noapte, având două dormitoare cu o baie comună, alături de un dormitor matrimonial cu dressing și baie proprie. Acest design armonios îmbină tradiționalul cu modernul, făcând din această casă din Sibiu o locuință confortabilă și funcțională, perfect adaptată stilului de viață contemporan, dar cu respect pentru tradițiile arhitecturale locale.",
+ "images": [
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-2048x1152.jpg",
+   "file": "casa-sibiu/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "width": 2304,
+   "height": 1296,
+   "kind": "render",
+   "flags": [
+    "render"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "file": "casa-sibiu/2-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "width": 2304,
+   "height": 1296,
+   "kind": "render",
+   "flags": [
+    "render"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "file": "casa-sibiu/3-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "width": 2304,
+   "height": 1296,
+   "kind": "render",
+   "flags": [
+    "render"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "file": "casa-sibiu/4-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "width": 2023,
+   "height": 1254,
+   "kind": "render",
+   "flags": [
+    "render"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-scaled-1.jpg",
+   "file": "casa-sibiu/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-scaled-1.jpg",
+   "width": 2560,
+   "height": 1769,
+   "kind": "plan",
+   "flags": [
+    "plan"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-scaled-1.jpg",
+   "file": "casa-sibiu/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "width": 3335,
+   "height": 2304,
+   "kind": "plan",
+   "flags": [
+    "plan"
+   ],
+   "alt": ""
+  }
+ ],
+ "cover": "casa-sibiu/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg"
+}

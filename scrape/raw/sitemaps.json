@@ -1,0 +1,42 @@
+[
+ {
+  "path": "/sitemap.xml",
+  "status": 200
+ },
+ {
+  "path": "/sitemap_index.xml",
+  "status": 404
+ },
+ {
+  "path": "/wp-sitemap.xml",
+  "status": 200
+ },
+ {
+  "path": "/page-sitemap.xml",
+  "status": 404
+ },
+ {
+  "path": "/post-sitemap.xml",
+  "status": 404
+ },
+ {
+  "path": "/project-sitemap.xml",
+  "status": 404
+ },
+ {
+  "path": "/wp-sitemap-posts-post-1.xml",
+  "status": 200
+ },
+ {
+  "path": "/wp-sitemap-posts-page-1.xml",
+  "status": 200
+ },
+ {
+  "path": "/wp-sitemap-taxonomies-category-1.xml",
+  "status": 200
+ },
+ {
+  "path": "/wp-sitemap-users-1.xml",
+  "status": 200
+ }
+]

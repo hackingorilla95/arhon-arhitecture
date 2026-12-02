@@ -1,0 +1,727 @@
+{
+ "url": "https://www.arhon.ro/casa-bedburg/",
+ "slug": "casa-bedburg",
+ "status": 200,
+ "title": "Casa Bedburg – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/casa-bedburg/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Casa Bedburg"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "region": "header",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Casa Bedburg"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1-1024x672.png",
+   "alt": "",
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2.png"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/2-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/3-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-parter-etaj-mansarda-caramida-aparenta-rotated-1.jpg"
+   ]
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Locuință Individuală Parter și Etaj – Cologne, Germania Această locuință individuală se desfășoară pe trei niveluri: subsol, parter și etaj mansardat, având o suprafață construită de 120 mp și o suprafață desfășurată de 300 mp. Situată în suburbiile orașului Cologne, Germania, pe un lot de 405 mp, casa este proiectată într-un stil german modern, adaptat perfect nevoilor unei familii cu doi copii. Beneficiarii și-au dorit o locuință compactă, cu o suprafață construită redusă și o grădină mai mare, pentru a se bucura de intimitatea și confortul unei case suburbane. Casa se integrează armonios în peisajul local, având finisaje exterioare tradiționale care reflectă arhitectura germană, cu placări din cărămidă aparentă și un acoperiș în două ape, specific locuințelor din zonă. Sistem constructiv: Locuința este construită din fundații și cadre din beton armat, cu zidărie din cărămidă, iar acoperișul este realizat dintr-o șarpantă de lemn. Pentru o eficiență energetică sporită și rezistență la foc, s-a aplicat o izolație termică exterioară din vată bazaltică de 10 cm. Organizare funcțională: Parter: living cu bucătărie deschisă, birou și grup sanitar. Etaj mansardat: trei dormitoare spațioase, o baie comună și un dressing generos. Subsol: spații de depozitare, spații tehnice și o mică cramă. Garaj: pentru un autoturism, cu acces separat din curte. Cu ferestre mari și spații vitrate generoase, casa asigură o tranziție naturală între interior și exterior, oferind o conexiune directă cu natura. Această locuință modernă din Cologne este o alegere ideală pentru cei care apreciază arhitectura tradițională germană, combinată cu funcționalitatea și confortul modern, toate într-un cadru suburban liniștit.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<div class=\"flex-shrink-0 flex flex-col relative items-end\"><div><div class=\"pt-0\"><div class=\"gizmo-bot-avatar flex h-8 w-8 items-center justify-center overflow-hidden rounded-full\"><div class=\"relative p-1 rounded-sm flex items-center justify-center bg-token-main-surface-primary text-token-text-primary h-8 w-8\">&nbsp;</div></div></div></div></div><div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"flex-col gap-1 md:gap-3\"><div class=\"flex max-w-full flex-col flex-grow\"><div class=\"min-h-8 text-message flex w-full flex-col items-end gap-2 whitespace-normal break-words [.text-message+&amp;]:mt-5\" dir=\"auto\" data-message-author-role=\"assistant\" data-message-id=\"f699efe1-3ee1-4df8-81a7-bf895c6d2f49\" data-message-model-slug=\"gpt-4o\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose w-full break-words dark:prose-invert light\"><p><strong>Locuință Individuală Parter și Etaj – Cologne, Germania</strong></p><p>Această locuință individuală se desfășoară pe trei niveluri: subsol, parter și etaj mansardat, având o suprafață construită de 120 mp și o suprafață desfășurată de 300 mp. Situată în suburbiile orașului Cologne, Germania, pe un lot de 405 mp, casa este proiectată într-un stil german modern, adaptat perfect nevoilor unei familii cu doi copii. Beneficiarii și-au dorit o locuință compactă, cu o suprafață construită redusă și o grădină mai mare, pentru a se bucura de intimitatea și confortul unei case suburbane.</p><p>Casa se integrează armonios în peisajul local, având finisaje exterioare tradiționale care reflectă arhitectura germană, cu placări din cărămidă aparentă și un acoperiș în două ape, specific locuințelor din zonă.</p><h6>Sistem constructiv:</h6><p>Locuința este construită din fundații și cadre din beton armat, cu zidărie din cărămidă, iar acoperișul este realizat dintr-o șarpantă de lemn. Pentru o eficiență energetică sporită și rezistență la foc, s-a aplicat o izolație termică exterioară din vată bazaltică de 10 cm.</p><h6>Organizare funcțională:</h6><ul><li>Parter: living cu bucătărie deschisă, birou și grup sanitar.</li><li>Etaj mansardat: trei dormitoare spațioase, o baie comună și un dressing generos.</li><li>Subsol: spații de depozitare, spații tehnice și o mică cramă.</li><li>Garaj: pentru un autoturism, cu acces separat din curte.</li></ul><p>Cu ferestre mari și spații vitrate generoase, casa asigură o tranziție naturală între interior și exterior, oferind o conexiune directă cu natura. Această locuință modernă din Cologne este o alegere ideală pentru cei care apreciază arhitectura tradițională germană, combinată cu funcționalitatea și confortul modern, toate într-un cadru suburban liniștit.</p></div></div></div></div></div></div>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/2-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/3-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-parter-etaj-mansarda-caramida-aparenta-rotated-1.jpg"
+   ]
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "PROIECTUL ANTERIOR",
+   "href": "https://www.arhon.ro/locuinta-unifamiliala-parter-si-mansarda-pantelimon/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "label": "PROIECTUL URMATOR",
+   "href": "https://www.arhon.ro/casa-parter-cluj/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "label": "URMATORUL PROIECT",
+   "href": "https://www.arhon.ro/casa-parter-cluj/"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 280,
+   "height": 112,
+   "top": 10,
+   "region": "header",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1-1024x672.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 672,
+   "top": 240,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 1560,
+   "height": 1024,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/2-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/2-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/2-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 1560,
+   "height": 1072,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/3-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/3-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/3-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 1560,
+   "height": 1120,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1361,
+   "height": 1115,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1512,
+   "height": 1241,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-parter-etaj-mansarda-caramida-aparenta-rotated-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-parter-etaj-mansarda-caramida-aparenta-rotated-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-parter-etaj-mansarda-caramida-aparenta-rotated-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1660,
+   "height": 1075,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 1560,
+   "height": 1024,
+   "top": 1474,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/2-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/2-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/2-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 1560,
+   "height": 1072,
+   "top": 1474,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/3-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/3-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/3-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 1560,
+   "height": 1120,
+   "top": 1474,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1361,
+   "height": 1115,
+   "top": 1818,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1512,
+   "height": 1241,
+   "top": 1818,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-parter-etaj-mansarda-caramida-aparenta-rotated-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-parter-etaj-mansarda-caramida-aparenta-rotated-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-parter-etaj-mansarda-caramida-aparenta-rotated-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1660,
+   "height": 1075,
+   "top": 1818,
+   "region": "content",
+   "context": "image-gallery"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/2-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/3-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-parter-etaj-mansarda-caramida-aparenta-rotated-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/1-casa-parter-etaj-mansarda-caramida-aparenta-2-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/2-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/3-casa-parter-etaj-mansarda-caramida-aparenta-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-parter-etaj-mansarda-caramida-aparenta-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-parter-etaj-mansarda-caramida-aparenta-rotated-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/locuinta-unifamiliala-parter-si-mansarda-pantelimon/",
+   "label": "PROIECTUL ANTERIOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/casa-parter-cluj/",
+   "label": "PROIECTUL URMATOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/casa-parter-cluj/",
+   "label": "URMATORUL PROIECT",
+   "region": "content"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 263
+}

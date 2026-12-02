@@ -1,0 +1,727 @@
+{
+ "url": "https://www.arhon.ro/casa-radu-pipera/",
+ "slug": "casa-radu-pipera",
+ "status": 200,
+ "title": "Casa Radu Pipera – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/casa-radu-pipera/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Casa Radu Pipera"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "region": "header",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Casa Radu Pipera"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/1-1-scaled-1-1024x576.jpg",
+   "alt": "",
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/05/1-1-scaled.jpg"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-moderna-cubica-parter-etaj-terasa-Pipera-interior-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-parter-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-etaj-1.jpg"
+   ]
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Casă modernă în Pipera – 132 mp Proiectul propus prezintă o casă modernă în stil cubist, amplasată în Pipera, în apropierea Bucureștiului, cu un regim de înălțime de parter și etaj. Construcția are un acoperiș tip terasă, iar fațada este decorată cu riflaje de lemn și placaje din piatră naturală, accentuând aspectul contemporan al designului. Ferestrele sunt înalte, asigurând lumină naturală în interior. Casa dispune de loc de parcare. Din punct de vedere funcțional, casa este gândită pentru eficiență și sustenabilitate, beneficiind de un sistem de încălzire în pardoseală care contribuie la eficiența energetică. La parter, se află o zonă de zi spațioasă, care include living-ul, locul de luat masa și bucătăria deschisă, împreună cu o baie și o cameră tehnică. Etajul este dedicat zonei de odihnă, cu trei dormitoare, o baie și o terasă. Cu o suprafață construită desfășurată de 132 mp, această locuință modernă din Pipera oferă un spațiu optimizat pentru confort, fiind o alegere ideală pentru familii care apreciază arhitectura modernă și sustenabilitatea.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><strong>Casă modernă în Pipera – 132 mp&nbsp;</strong></p><p>Proiectul propus prezintă o casă modernă în stil cubist, amplasată în Pipera, în apropierea Bucureștiului, cu un regim de înălțime de parter și etaj. Construcția are un acoperiș tip terasă, iar fațada este decorată cu riflaje de lemn și placaje din piatră naturală, accentuând aspectul contemporan al designului. Ferestrele sunt înalte, asigurând lumină naturală în interior. Casa dispune de loc de parcare.</p><p>Din punct de vedere funcțional, casa este gândită pentru eficiență și sustenabilitate, beneficiind de un sistem de încălzire în pardoseală care contribuie la eficiența energetică. La parter, se află o zonă de zi spațioasă, care include living-ul, locul de luat masa și bucătăria deschisă, împreună cu o baie și o cameră tehnică. Etajul este dedicat zonei de odihnă, cu trei dormitoare, o baie și o terasă.</p><p>Cu o <strong>suprafață construită desfășurată de 132 mp</strong>, această locuință modernă din Pipera oferă un spațiu optimizat pentru confort, fiind o alegere ideală pentru familii care apreciază arhitectura modernă și sustenabilitatea.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-moderna-cubica-parter-etaj-terasa-Pipera-interior-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-parter-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-etaj-1.jpg"
+   ]
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "PROIECTUL ANTERIOR",
+   "href": "https://www.arhon.ro/locuinta-unifamiliala-tancabesti/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "label": "PROIECTUL URMATOR",
+   "href": "https://www.arhon.ro/duplex-ilfov/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "label": "URMATORUL PROIECT",
+   "href": "https://www.arhon.ro/duplex-ilfov/"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 280,
+   "height": 112,
+   "top": 10,
+   "region": "header",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/1-1-scaled-1-1024x576.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/1-1-scaled-1-2048x1152.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/05/1-1-scaled.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 576,
+   "top": 240,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-moderna-cubica-parter-etaj-terasa-Pipera-interior-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-moderna-cubica-parter-etaj-terasa-Pipera-interior-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-moderna-cubica-parter-etaj-terasa-Pipera-interior-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1400,
+   "height": 933,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-parter-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-parter-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-parter-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2105,
+   "height": 1786,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-etaj-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-etaj-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-etaj-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2106,
+   "height": 1789,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 929,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 929,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 929,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-moderna-cubica-parter-etaj-terasa-Pipera-interior-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-moderna-cubica-parter-etaj-terasa-Pipera-interior-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-moderna-cubica-parter-etaj-terasa-Pipera-interior-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1400,
+   "height": 933,
+   "top": 1199,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-parter-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-parter-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-parter-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2105,
+   "height": 1786,
+   "top": 1199,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-etaj-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-etaj-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-etaj-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2106,
+   "height": 1789,
+   "top": 1199,
+   "region": "content",
+   "context": "image-gallery"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/05/1-1-scaled.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-moderna-cubica-parter-etaj-terasa-Pipera-interior-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-parter-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-etaj-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-moderna-cubica-parter-etaj-terasa-Pipera-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-moderna-cubica-parter-etaj-terasa-Pipera-interior-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-parter-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/5-casa-moderna-cubica-parter-etaj-terasa-Pipera-plan-etaj-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/locuinta-unifamiliala-tancabesti/",
+   "label": "PROIECTUL ANTERIOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/duplex-ilfov/",
+   "label": "PROIECTUL URMATOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/duplex-ilfov/",
+   "label": "URMATORUL PROIECT",
+   "region": "content"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 175
+}

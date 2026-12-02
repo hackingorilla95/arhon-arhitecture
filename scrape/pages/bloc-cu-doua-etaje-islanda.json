@@ -1,0 +1,636 @@
+{
+ "url": "https://www.arhon.ro/bloc-cu-doua-etaje-islanda/",
+ "slug": "bloc-cu-doua-etaje-islanda",
+ "status": 200,
+ "title": "Bloc cu doua etaje Islanda – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/bloc-cu-doua-etaje-islanda/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Cartier rezidential cu blocuri Islanda"
+  },
+  {
+   "level": 4,
+   "text": "Bloc de apartamente cu 23 unități – locuințe sustenabile lângă Reykjavik, Islanda"
+  },
+  {
+   "level": 4,
+   "text": "Sustenabilitate și eficiență energetică"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Cartier rezidential cu blocuri Islanda"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4-1024x683.png",
+   "alt": "",
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "desktop"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-5.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-6.png"
+   ]
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Bloc de apartamente cu 23 unități – locuințe sustenabile lângă Reykjavik, Islanda Locuințe colective P+2 | 1500 mp suprafață desfășurată | Energie geotermală | Arhitectură modernă nordică Amplasat într-o zonă rezidențială cu regim redus de înălțime, în proximitatea capitalei Islandei – Reykjavik, acest imobil colectiv cu două etaje și 23 de apartamente este conceput pentru a răspunde contextului urban și climatic specific regiunii nordice. Volumetria compactă, liniile orizontale clare și materialele cu expresie contemporană asigură o integrare firească în peisajul dominat de relief vulcanic, vegetație joasă și ceruri ample. Clădirea preia scara și proporțiile construcțiilor din vecinătate, evitând contrastele agresive.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<h4 class=\"western\">Bloc de apartamente cu 23 unități – locuințe sustenabile lângă Reykjavik, Islanda</h4><p class=\"western\"><strong>Locuințe colective P+2 | 1500 mp suprafață desfășurată | Energie geotermală | Arhitectură modernă nordică</strong></p><p class=\"western\">Amplasat într-o zonă rezidențială cu regim redus de înălțime, în proximitatea capitalei Islandei – Reykjavik, acest imobil colectiv cu două etaje și 23 de apartamente este conceput pentru a răspunde contextului urban și climatic specific regiunii nordice. Volumetria compactă, liniile orizontale clare și materialele cu expresie contemporană asigură o integrare firească în peisajul dominat de relief vulcanic, vegetație joasă și ceruri ample.</p><p class=\"western\">Clădirea preia scara și proporțiile construcțiilor din vecinătate, evitând contrastele agresive.&nbsp;</p><p class=\"western\">&nbsp;</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-5.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-6.png"
+   ]
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Date tehnice principale Regim de înălțime: P+2 Număr apartamente: 23 Suprafață construită desfășurată: aprox. 1500 mp Structură: metalică ușoară Fațadă: sistem ventilat cu placări metalice Balustrade: metal și sticlă securizată Vitraje: tâmplărie performantă cu suprafețe vitrate ample Sistem încălzire: energie geotermală Sustenabilitate și eficiență energetică Un aspect definitoriu al proiectului îl reprezintă utilizarea energiei geotermale, resursă naturală abundentă în zonă. Sistemul asigură alimentarea cu apă caldă și încălzirea locuințelor, reducând semnificativ consumul de energie convențională și impactul asupra mediului.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p class=\"western\"><span style=\"color: #1e293b; font-size: 1.25rem; font-style: inherit; font-weight: 600;\">Date tehnice principale</span></p><ul><li><p class=\"western\"><strong>Regim de înălțime:</strong> P+2</p></li><li><p class=\"western\"><strong>Număr apartamente:</strong> 23</p></li><li><p class=\"western\"><strong>Suprafață construită desfășurată:</strong> aprox. 1500 mp</p></li><li><p class=\"western\"><strong>Structură:</strong> metalică ușoară</p></li><li><p class=\"western\"><strong>Fațadă:</strong> sistem ventilat cu placări metalice</p></li><li><p class=\"western\"><strong>Balustrade:</strong> metal și sticlă securizată</p></li><li><p class=\"western\"><strong>Vitraje:</strong> tâmplărie performantă cu suprafețe vitrate ample</p></li><li><p class=\"western\"><strong>Sistem încălzire:</strong> energie geotermală</p></li></ul><h4 class=\"western\">Sustenabilitate și eficiență energetică</h4><p class=\"western\">Un aspect definitoriu al proiectului îl reprezintă utilizarea energiei geotermale, resursă naturală abundentă în zonă. Sistemul asigură alimentarea cu apă caldă și încălzirea locuințelor, reducând semnificativ consumul de energie convențională și impactul asupra mediului.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "PROIECTUL ANTERIOR",
+   "href": "https://www.arhon.ro/imobil-rezidential-constanta/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "label": "PROIECTUL URMATOR",
+   "href": "https://www.arhon.ro/ansamblu-locuinte-colective-islanda/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "label": "URMATORUL PROIECT",
+   "href": "https://www.arhon.ro/ansamblu-locuinte-colective-islanda/"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 280,
+   "height": 112,
+   "top": 11,
+   "region": "header",
+   "context": "wpr-logo"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4-1024x683.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 683,
+   "top": 218,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-5.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-5.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-5.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-6.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-6.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-6.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 825,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-5.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-5.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-5.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 825,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-6.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-6.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-6.png",
+   "alt": "",
+   "caption": null,
+   "width": 1536,
+   "height": 1024,
+   "top": 825,
+   "region": "content",
+   "context": "image-gallery"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-5.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-6.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-5.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-6.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/imobil-rezidential-constanta/",
+   "label": "PROIECTUL ANTERIOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/ansamblu-locuinte-colective-islanda/",
+   "label": "PROIECTUL URMATOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/ansamblu-locuinte-colective-islanda/",
+   "label": "URMATORUL PROIECT",
+   "region": "content"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 190
+}

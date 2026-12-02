@@ -1,0 +1,569 @@
+{
+ "url": "https://www.arhon.ro/etape-proiectare/",
+ "slug": "etape-proiectare",
+ "status": 200,
+ "title": "etape proiectare – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/etape-proiectare/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Proiectarea… Cum functioneaza? Cat dureaza?"
+  },
+  {
+   "level": 3,
+   "text": "Beneficiar"
+  },
+  {
+   "level": 3,
+   "text": "Arhitect"
+  },
+  {
+   "level": 3,
+   "text": "Constructor"
+  },
+  {
+   "level": 2,
+   "text": "Etapele proiectarii"
+  },
+  {
+   "level": 4,
+   "text": "Servicii de proiectare:"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "region": "header",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/03/logo-1-1.png",
+   "alt": ""
+  },
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Proiectarea… Cum functioneaza? Cat dureaza?"
+  },
+  {
+   "type": "icon-box",
+   "region": "content",
+   "text": "Beneficiar Cel mai important membru al echipei. Fara el nu exista proiect. Beneficiarul ramane implicat in intregul proces de proiectare, si este responsabil de asigurarea informatiilor, documentatiilor, deciziilor si finantarilor necesare.",
+   "html": "\n\t\t\t\t\t\t\t<div class=\"elementor-icon-box-wrapper\">\n\n\t\t\t\t\t\t<div class=\"elementor-icon-box-icon\">\n\t\t\t\t<span class=\"elementor-icon\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-user-friends\" viewBox=\"0 0 640 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M192 256c61.9 0 112-50.1 112-112S253.9 32 192 32 80 82.1 80 144s50.1 112 112 112zm76.8 32h-8.3c-20.8 10-43.9 16-68.5 16s-47.6-6-68.5-16h-8.3C51.6 288 0 339.6 0 403.2V432c0 26.5 21.5 48 48 48h288c26.5 0 48-21.5 48-48v-28.8c0-63.6-51.6-115.2-115.2-115.2zM480 256c53 0 96-43 96-96s-43-96-96-96-96 43-96 96 43 96 96 96zm48 32h-3.8c-13.9 4.8-28.6 8-44.2 8s-30.3-3.2-44.2-8H432c-20.4 0-39.2 5.9-55.7 15.4 24.4 26.3 39.7 61.2 39.7 99.8v38.4c0 2.2-.5 4.3-.6 6.4H592c26.5 0 48-21.5 48-48 0-61.9-50.1-112-112-112z\"></path></svg>\t\t\t\t</span>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t\t\t<div class=\"elementor-icon-box-content\">\n\n\t\t\t\t\t\t\t\t\t<h3 class=\"elementor-icon-box-title\">\n\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\tBeneficiar\t\t\t\t\t\t</span>\n\t\t\t\t\t</h3>\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tCel mai important membru al echipei. Fara el nu exista proiect. Beneficiarul ramane implicat in intregul proces de proiectare, si este responsabil de asigurarea informatiilor, documentatiilor, deciziilor si finantarilor necesare.\t\t\t\t\t</p>\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\n\t\t</div>\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "icon-box",
+   "region": "content",
+   "text": "Arhitect Arhitectul este membrul echipei care isi asuma responsabilitatea de a transpune in proiect ideile si dorintele beneficiarului, tinand cont de legislatia in vigoare si de regulamentul impus de catre autoritatile locale. In dezvoltarea conceptului, el lucreaza impreuna cu beneficiarul, elaborand desene tehnice folosite ulterior la construirea proiectului. Colaboreaza in permanenta cu inginerii de structura si instalatii, coordonand intregul proces de proiectare.",
+   "html": "\n\t\t\t\t\t\t\t<div class=\"elementor-icon-box-wrapper\">\n\n\t\t\t\t\t\t<div class=\"elementor-icon-box-icon\">\n\t\t\t\t<span class=\"elementor-icon\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-drafting-compass\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M457.01 344.42c-25.05 20.33-52.63 37.18-82.54 49.05l54.38 94.19 53.95 23.04c9.81 4.19 20.89-2.21 22.17-12.8l7.02-58.25-54.98-95.23zm42.49-94.56c4.86-7.67 1.89-17.99-6.05-22.39l-28.07-15.57c-7.48-4.15-16.61-1.46-21.26 5.72C403.01 281.15 332.25 320 256 320c-23.93 0-47.23-4.25-69.41-11.53l67.36-116.68c.7.02 1.34.21 2.04.21s1.35-.19 2.04-.21l51.09 88.5c31.23-8.96 59.56-25.75 82.61-48.92l-51.79-89.71C347.39 128.03 352 112.63 352 96c0-53.02-42.98-96-96-96s-96 42.98-96 96c0 16.63 4.61 32.03 12.05 45.66l-68.3 118.31c-12.55-11.61-23.96-24.59-33.68-39-4.79-7.1-13.97-9.62-21.38-5.33l-27.75 16.07c-7.85 4.54-10.63 14.9-5.64 22.47 15.57 23.64 34.69 44.21 55.98 62.02L0 439.66l7.02 58.25c1.28 10.59 12.36 16.99 22.17 12.8l53.95-23.04 70.8-122.63C186.13 377.28 220.62 384 256 384c99.05 0 190.88-51.01 243.5-134.14zM256 64c17.67 0 32 14.33 32 32s-14.33 32-32 32-32-14.33-32-32 14.33-32 32-32z\"></path></svg>\t\t\t\t</span>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t\t\t<div class=\"elementor-icon-box-content\">\n\n\t\t\t\t\t\t\t\t\t<h3 class=\"elementor-icon-box-title\">\n\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\tArhitect\t\t\t\t\t\t</span>\n\t\t\t\t\t</h3>\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tArhitectul este membrul echipei care isi asuma responsabilitatea de a transpune in proiect ideile si dorintele beneficiarului, tinand cont de legislatia in vigoare si de regulamentul impus de catre autoritatile locale. In dezvoltarea conceptului, el lucreaza impreuna cu beneficiarul, elaborand desene tehnice folosite ulterior la construirea proiectului. Colaboreaza in permanenta cu inginerii de structura si instalatii, coordonand intregul proces de proiectare.\t\t\t\t\t</p>\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\n\t\t</div>\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "icon-box",
+   "region": "content",
+   "text": "Constructor Constructorul este membrul echipei care foloseste desenele realizate de architect si ingineri in construirea proiectului. Un bun constructor iti economiseste timp si bani. Implicarea sa este maxima in timpul construirii. El face ca visul beneficiarului sa fie tangibil.",
+   "html": "\n\t\t\t\t\t\t\t<div class=\"elementor-icon-box-wrapper\">\n\n\t\t\t\t\t\t<div class=\"elementor-icon-box-icon\">\n\t\t\t\t<span class=\"elementor-icon\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-ruler-combined\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M160 288h-56c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h56v-64h-56c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h56V96h-56c-4.42 0-8-3.58-8-8V72c0-4.42 3.58-8 8-8h56V32c0-17.67-14.33-32-32-32H32C14.33 0 0 14.33 0 32v448c0 2.77.91 5.24 1.57 7.8L160 329.38V288zm320 64h-32v56c0 4.42-3.58 8-8 8h-16c-4.42 0-8-3.58-8-8v-56h-64v56c0 4.42-3.58 8-8 8h-16c-4.42 0-8-3.58-8-8v-56h-64v56c0 4.42-3.58 8-8 8h-16c-4.42 0-8-3.58-8-8v-56h-41.37L24.2 510.43c2.56.66 5.04 1.57 7.8 1.57h448c17.67 0 32-14.33 32-32v-96c0-17.67-14.33-32-32-32z\"></path></svg>\t\t\t\t</span>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t\t\t<div class=\"elementor-icon-box-content\">\n\n\t\t\t\t\t\t\t\t\t<h3 class=\"elementor-icon-box-title\">\n\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\tConstructor\t\t\t\t\t\t</span>\n\t\t\t\t\t</h3>\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tConstructorul este membrul echipei care foloseste desenele realizate de architect si ingineri in construirea proiectului. Un bun constructor iti economiseste timp si bani. Implicarea sa este maxima in timpul construirii. El face ca visul beneficiarului sa fie tangibil.\n\t\t\t\t\t</p>\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\n\t\t</div>\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Etapele proiectarii"
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Etapa 1 – Schitarea proiectului Studierea conditiilor existente pe teren si obtinerea datelor relevante pentru proiectul de arhitectura. Definitivarea conceptului arhitectural impreuna cu beneficiarul. Se realizeaza schite si desene de baza care sa tina cont de parametrii urbanistici, estetici, functionali si, nu in ultimul rand, de bugetul estimat, si se discuta modificarile pe care beneficiarul doreste sa le aduca proiectului. Primele doua modificari sunt gratuite in conditiile in care proiectul nu sufera modificari in proportie mai mare de 30%. Orice modificare ulterioara se va face contracost. Timp estimativ 1-2 saptamani.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><strong>Etapa 1 – Schitarea proiectului</strong></p><ul><li>Studierea conditiilor existente pe teren si obtinerea datelor relevante pentru proiectul de arhitectura.</li><li>Definitivarea conceptului arhitectural impreuna cu beneficiarul. Se realizeaza schite si desene de baza care sa tina cont de parametrii urbanistici, estetici, functionali si, nu in ultimul rand, de bugetul estimat, si se discuta modificarile pe care beneficiarul doreste sa le aduca proiectului. Primele doua modificari sunt gratuite in conditiile in care proiectul nu sufera modificari in proportie mai mare de 30%. Orice modificare ulterioara se va face contracost.</li><li>Timp estimativ 1-2 saptamani.</li></ul><p><strong>&nbsp;</strong></p><p><strong>&nbsp;</strong></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/servicii-proiectare-3-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Etapa 2 – Dezvoltarea proiectului In baza schitelor realizate si a modificarilor aduse si aprobate de catre beneficiar, incepe dezvoltarea proiectului. Se elaboreaza in detaliu planurile, sectiunile, fatadele, se stabilesc materialele de constructie si finisajele, dotarile viitoarei constructii si modul de amenajare al terenului. Este momentul cand puteti contacta o firma de constructii in vederea stabilirii unui pret estimativ. Dupa acceptul in scris al beneficiarului, proiectul, in faza sa finala, este trimis mai departe catre inginerii de structura si de instalatii. Intre arhitect si inginerii de diferite specialitati exista o comunicare permanenta de la inceputul proiectului si pana la finalizarea acestuia. Impreuna cu colaboratorii nostri, putem realiza studiile de specialitate cerute prin Cerificatul de Urbanism. Timp de realizare – in functie de complexitatea proiectului.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><strong>Etapa 2 – Dezvoltarea proiectului</strong></p><ul><li>In baza schitelor realizate si a modificarilor aduse si aprobate de catre beneficiar, incepe dezvoltarea proiectului. Se elaboreaza in detaliu planurile, sectiunile, fatadele, se stabilesc materialele de constructie si finisajele, dotarile viitoarei constructii si modul de amenajare al terenului.&nbsp;</li><li>Este momentul cand puteti contacta o firma de constructii in vederea stabilirii unui pret estimativ.</li><li>Dupa acceptul in scris al beneficiarului, proiectul, in faza sa finala,&nbsp; este trimis mai departe catre inginerii de structura si de instalatii. Intre arhitect si inginerii de diferite specialitati exista o comunicare permanenta de la inceputul proiectului si pana la finalizarea acestuia.</li><li>Impreuna cu colaboratorii nostri, putem realiza studiile de specialitate cerute prin Cerificatul de Urbanism.</li><li>Timp de realizare – in functie de complexitatea proiectului.</li></ul>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/planuri-arhitectura-1-1024x669.jpeg",
+   "alt": ""
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Etapa 3 – Obtinerea Autorizatiei de Construire Elaborarea proiectului tehnic si a detaliilor de executie. Aceasta presupune un cost diferit fata de documentatia DTAC Pregatirea documentatiei pentru obtinerea avizelor. Pregatirea documentatiei pe specialitati, pentru obtinerea Autorizatiei de Construire. Timp de realizare – in functie de complexitatea proiectului.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><strong>Etapa 3 – Obtinerea Autorizatiei de Construire</strong></p><ul><li>Elaborarea proiectului tehnic si a detaliilor de executie. Aceasta presupune un cost diferit fata de documentatia DTAC</li><li>Pregatirea documentatiei pentru obtinerea avizelor.</li><li>Pregatirea documentatiei pe specialitati, pentru obtinerea Autorizatiei de Construire.</li><li>Timp de realizare – in functie de complexitatea proiectului.</li></ul><p><strong>&nbsp;</strong></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/autorizat-1-1024x826.jpeg",
+   "alt": ""
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Etapa 4 – Construirea proiectului autorizat In aceasta ultima etapa, ne asiguram ca intregul proces de construire este de calitate, se respecta proiectul autorizat si sunt indeplinite exigentele beneficiarului. Asiguram sprijinul nostru pe intreaga durata a construirii. Consultatii in timpul construirii proiectului si vizite pe santier. Acestea presupun un cost suplimentar. Daca se considera necesare, elaboram dispozitii de santier. Acestea, fiind modificari aduse proiectului initial, presupun costuri suplimentare. Elaborarea dosarului de receptie.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><strong>Etapa 4 – Construirea proiectului autorizat</strong></p><ul><li>In aceasta ultima etapa, ne asiguram ca intregul proces de construire este de calitate, se respecta proiectul autorizat si sunt indeplinite exigentele beneficiarului.</li><li>Asiguram sprijinul nostru pe intreaga durata a construirii. Consultatii in timpul construirii proiectului si vizite pe santier. Acestea presupun un cost suplimentar.</li><li>Daca se considera necesare, elaboram dispozitii de santier. Acestea, fiind modificari aduse proiectului initial, presupun costuri suplimentare.</li><li>Elaborarea dosarului de receptie.</li></ul>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/executie-1.jpeg",
+   "alt": ""
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Servicii de proiectare: Dupa cum am vazut, procesul de proiectare este un proces complex care integrează contribuțiile mai multor specialiști (arhitecți, ingineri structuristi, ingineri de instalații, consultanți) și urmărește să transforme o idee sau o necesitate într-o clădire realizabilă, conform legislației și reglementărilor în vigoare. Arhon Arhitectura va ofera servicii complete de proiectare integrata de arhitectura, structura, instalatii. Identificarea necesităților clientului: arhitectul și echipa de proiectare discută cu beneficiarul pentru a înțelege cerințele și obiectivele sale (tipul clădirii, dimensiuni, buget, destinație). Analiza sitului și contextului urbanistic: se evaluează amplasamentul construcției, inclusiv condițiile de teren, accesibilitate, climat, reglementările urbanistice locale. Obținerea certificatului de urbanism: acest document oferă informații esențiale despre ce se poate construi pe terenul respectiv (înălțime maximă, retrageri, densitate, utilizare a terenului etc.). Realizarea unui studiu de fezabilitate: se evaluează fezabilitatea tehnică și economică a proiectului, incluzând opțiuni alternative de dezvoltare. Propunerea soluției arhitecturale: arhitectul creează schițe și modele preliminare care reflectă conceptul general al clădirii, ținând cont de funcționalitate, estetică și reglementările urbanistice. Studiul volumetric și funcțional: se determină forma și dimensiunile generale ale clădirii, relația cu terenul și împrejurimile, împărțirea funcțională a spațiilor interioare. Prezentarea alternativelor: arhitectul poate prezenta mai multe variante de soluții, fiecare cu avantaje și dezavantaje, pe care clientul le va evalua împreună cu echipa de proiectare. Elaborarea documentatiei pentru autorizare D.T.A.C., D.T.O.E., D.T.A.D.: arhitectul, împreună cu inginerii de structură și instalații, realizează proiecte detaliate care includ: Arhitectură – planurile cotate ale tuturor nivelurilor, planurile acoperişurilor, secţiuni caracteristice, toate faţadele, în situaţia integrării construcţiilor într-un front existent, se va prezenta şi desfăşurarea stradală, planul de organizare de șantier. Structură – planul fundațiilor și detaliile fundațiilor. Pentru construcţii cu mai multe subsoluri şi cel puţin 10 niveluri se preda proiect de structură complet Instalaţii – schemele funcţionale ale instalaţiilor proiectate Elaborarea proiectului tehnic de executie PTh ce cuprinde soluțiile tehnice și economice necesare pentru realizarea obiectivului de investiții și servește drept bază pentru execuția lucrărilor de construcție autorizate. Elaborarea detaliilor de executie. Acestea contin instrucțiuni și detalii tehnice necesare pentru realizarea corectă a lucrărilor de construcții. Avizare ISU. Intocmirea documentației necesare pentru obținerea avizului de la Inspectoratul pentru Situații de Urgență. Elaborarea documentatiei pentru obtinere avize si acorduri Coordonare BIM – pentru a eficientiza timpul si costul proiectarii si al executiei Project Management Verificarea de către verificatori autorizați: conform legislației românești, anumite părți ale proiectului (structură, securitate la incendiu) trebuie verificate de verificatori atestați pentru a garanta respectarea normativelor. Asistenta tehnica in timpul executiei. Arhitectul și inginerii pot fi implicați în asistența tehnică pe șantier pentru a se asigura că proiectul este realizat conform planurilor. Supravegherea execuției: echipa de proiectare poate oferi consultanță tehnică pentru rezolvarea problemelor apărute pe parcursul construcției. Revizii ale proiectului: dacă sunt necesare ajustări pe parcursul construcției, proiectanții pot realiza modificări pentru a răspunde cerințelor sau dificultăților întâlnite pe șantier. Controlul calității: echipa de proiectare poate verifica respectarea specificațiilor și a standardelor de calitate stabilite în proiectul tehnic. Receptia lucrarilor si documentatia as-built. La finalul construcției, are loc procesul de recepție a lucrărilor și predarea documentației finale: Recepția la terminarea lucrărilor: echipa de proiectare participă la recepția lucrărilor împreună cu beneficiarului și autoritățile competente pentru a verifica conformitatea construcției cu proiectul. Documentația „as-built”: aceasta este o documentație care reflectă toate modificările efectuate pe parcursul execuției și reprezintă clădirea așa cum a fost realizată efectiv. Design interior",
+   "html": "\n\t\t\t\t\t\t\t\t\t<h4>Servicii de proiectare:</h4><div>&nbsp;</div><p>Dupa cum am vazut, procesul de proiectare este un proces complex care integrează contribuțiile mai multor specialiști (arhitecți, ingineri structuristi, ingineri de instalații, consultanți) și urmărește să transforme o idee sau o necesitate într-o clădire realizabilă, conform legislației și reglementărilor în vigoare.&nbsp; <strong>Arhon Arhitectura</strong> va ofera servicii complete de proiectare integrata de arhitectura, structura, instalatii.</p><ul><li><strong>Identificarea necesităților clientului</strong>: arhitectul și echipa de proiectare discută cu beneficiarul pentru a înțelege cerințele și obiectivele sale (tipul clădirii, dimensiuni, buget, destinație).</li><li><strong>Analiza sitului și contextului urbanistic</strong>: se evaluează amplasamentul construcției, inclusiv condițiile de teren, accesibilitate, climat, reglementările urbanistice locale.</li><li><strong>Obținerea certificatului de urbanism</strong>: acest document oferă informații esențiale despre ce se poate construi pe terenul respectiv (înălțime maximă, retrageri, densitate, utilizare a terenului etc.).</li><li><strong>Realizarea unui studiu de fezabilitate</strong>: se evaluează fezabilitatea tehnică și economică a proiectului, incluzând opțiuni alternative de dezvoltare.</li><li><strong>Propunerea soluției arhitecturale</strong>: arhitectul creează schițe și modele preliminare care reflectă conceptul general al clădirii, ținând cont de funcționalitate, estetică și reglementările urbanistice.</li><li><strong>Studiul volumetric și funcțional</strong>: se determină forma și dimensiunile generale ale clădirii, relația cu terenul și împrejurimile, împărțirea funcțională a spațiilor interioare.</li><li><strong>Prezentarea alternativelor</strong>: arhitectul poate prezenta mai multe variante de soluții, fiecare cu avantaje și dezavantaje, pe care clientul le va evalua împreună cu echipa de proiectare.</li><li><strong>Elaborarea documentatiei pentru autorizare D.T.A.C., D.T.O.E., D.T.A.D.</strong>: arhitectul, împreună cu inginerii de structură și instalații, realizează proiecte detaliate care includ:<ul><li><strong>Arhitectură</strong> – planurile cotate ale tuturor nivelurilor, planurile acoperişurilor, secţiuni caracteristice, toate faţadele, în situaţia integrării construcţiilor într-un front existent, se va prezenta şi desfăşurarea stradală, planul de organizare de șantier.</li><li><strong>Structur<strong>ă</strong>&nbsp;</strong>– planul fundațiilor și detaliile fundațiilor. Pentru construcţii cu mai multe subsoluri şi cel puţin 10 niveluri se preda proiect de structură complet</li><li><strong>Instalaţii</strong> – schemele funcţionale ale instalaţiilor proiectate&nbsp;</li></ul></li><li><strong>Elaborarea proiectului tehnic de executie PTh&nbsp; </strong>ce cuprinde soluțiile tehnice și economice necesare pentru realizarea obiectivului de investiții și servește drept bază pentru&nbsp;execuția lucrărilor&nbsp;de construcție autorizate.</li><li><strong>Elaborarea detaliilor de executie. </strong>Acestea contin instrucțiuni și detalii tehnice necesare pentru realizarea corectă a lucrărilor de construcții.</li><li><strong>Avizare ISU. </strong>Intocmirea documentației necesare pentru obținerea avizului de la Inspectoratul pentru Situații de Urgență.</li><li><strong>Elaborarea documentatiei pentru obtinere avize si acorduri</strong></li><li><strong>Coordonare BIM</strong> – pentru a eficientiza timpul si costul proiectarii si al executiei</li><li><strong>Project Management</strong></li><li><strong>Verificarea de către verificatori autorizați: </strong>conform legislației românești, anumite părți ale proiectului (structură, securitate la incendiu) trebuie verificate de verificatori atestați pentru a garanta respectarea normativelor.</li><li><strong>Asistenta tehnica in timpul executiei. </strong>Arhitectul și inginerii pot fi implicați în asistența tehnică pe șantier pentru a se asigura că proiectul este realizat conform planurilor.<ul><li><strong>Supravegherea execuției</strong>: echipa de proiectare poate oferi consultanță tehnică pentru rezolvarea problemelor apărute pe parcursul construcției.</li><li><strong>Revizii ale proiectului</strong>: dacă sunt necesare ajustări pe parcursul construcției, proiectanții pot realiza modificări pentru a răspunde cerințelor sau dificultăților întâlnite pe șantier.</li><li><strong>Controlul calității</strong>: echipa de proiectare poate verifica respectarea specificațiilor și a standardelor de calitate stabilite în proiectul tehnic.</li></ul></li><li><strong>Receptia lucrarilor si documentatia as-built. </strong>La finalul construcției, are loc procesul de recepție a lucrărilor și predarea documentației finale:<ul><li style=\"list-style-type: none;\"><ul><li><strong>Recepția la terminarea lucrărilor</strong>: echipa de proiectare participă la recepția lucrărilor împreună cu beneficiarului și autoritățile competente pentru a verifica conformitatea construcției cu proiectul.</li><li><strong>Documentația „as-built”</strong>: aceasta este o documentație care reflectă toate modificările efectuate pe parcursul execuției și reprezintă clădirea așa cum a fost realizată efectiv.</li></ul></li></ul></li><li><strong>Design interior</strong></li></ul><div>&nbsp;</div><div>&nbsp;</div>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "De la concept la detaliu, echipa noastră dedicată și pasionată oferă clienților soluții complete de proiectare în construcții. Asigurăm tot procesul, de la studii de fezabilitate și obținerea autorizațiilor de construire, până la realizarea proiectului tehnic și a detaliilor de execuție. La finalul lucrării, livrăm și proiectul „As-Built”, oferind o documentație completă și conformă.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p>De la concept la detaliu, echipa noastră dedicată și pasionată oferă clienților <strong>soluții complete de proiectare</strong> în construcții. Asigurăm tot procesul, de la <strong>studii de fezabilitate</strong> și <strong>obținerea autorizațiilor de construire</strong>, până la realizarea proiectului tehnic și a detaliilor de execuție. La finalul lucrării, livrăm și proiectul „As-Built”, oferind o documentație completă și conformă.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/03/logo-1-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/03/logo-1-1.png",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 615,
+   "height": 272,
+   "top": 10,
+   "region": "header",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/servicii-proiectare-3-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/servicii-proiectare-3-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 595,
+   "height": 297,
+   "top": 1295,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/planuri-arhitectura-1-1024x669.jpeg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/planuri-arhitectura-1.jpeg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 669,
+   "top": 1291,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/autorizat-1-1024x826.jpeg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/autorizat-1.jpeg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 826,
+   "top": 1950,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/executie-1.jpeg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/executie-1.jpeg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 800,
+   "height": 533,
+   "top": 1974,
+   "region": "content",
+   "context": "image"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 1081
+}

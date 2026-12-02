@@ -1,0 +1,727 @@
+{
+ "url": "https://www.arhon.ro/casa-sibiu/",
+ "slug": "casa-sibiu",
+ "status": 200,
+ "title": "Casa Sibiu – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/casa-sibiu/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Casa Sibiu"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "region": "header",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Casa Sibiu"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-1024x576.jpg",
+   "alt": "",
+   "href": "https://www.arhon.ro/casa-parter-ranca/"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-scaled-1.jpg"
+   ]
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Casă în Stil Tradițional cu Tehnologie Modernă , Sibiu- 190 mp construiți Aceasta casă modernă situată în Sibiu, cu o suprafață construită desfășurată de 190 mp, respectă stilul tradițional al zonei, reinterpretat într-o manieră modernă. Construcția are un regim de înălțime parter și un etaj și este realizată dintr-o structură metalică ușoară, ceea ce îi conferă durabilitate și flexibilitate în design. Fațada casei este placată cu cărămidă aparentă, păstrând astfel legătura estetică cu arhitectura tradițională a zonei, iar acoperișul în două ape este acoperit cu țiglă metalică. Ferestrele înalte permit pătrunderea luminii naturale, iar o pergolă metalică adaugă un accent modern și funcțional terasei de la parter, care este conectată direct cu spațiul exterior, creând un mediu ideal pentru relaxare în natură. La parter, casa dispune de o zonă de zi generoasă, care include un living, un loc de luat masa și o bucătărie deschisă, dar care poate fi separat printr-un perete de sticlă sau o structură ușoară, pentru mai multă intimitate. Tot la parter se găsește un dormitor de oaspeți, o baie și o cameră tehnică. Etajul este dedicat zonei de noapte, având două dormitoare cu o baie comună, alături de un dormitor matrimonial cu dressing și baie proprie. Acest design armonios îmbină tradiționalul cu modernul, făcând din această casă din Sibiu o locuință confortabilă și funcțională, perfect adaptată stilului de viață contemporan, dar cu respect pentru tradițiile arhitecturale locale.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><strong>Casă în Stil Tradițional cu Tehnologie Modernă , Sibiu- 190 mp construiți</strong></p><div class=\"flex-shrink-0 flex flex-col relative items-end\"><div><div class=\"pt-0\"><div class=\"gizmo-bot-avatar flex h-8 w-8 items-center justify-center overflow-hidden rounded-full\"><div class=\"relative p-1 rounded-sm flex items-center justify-center bg-token-main-surface-primary text-token-text-primary h-8 w-8\"><span style=\"font-size: 16px;\">Aceasta casă modernă situată în Sibiu</span><span style=\"font-size: 16px;\">, cu o <strong>suprafață construită desfășurată de </strong></span><strong><span style=\"font-size: 16px;\">190 mp</span></strong><span style=\"font-size: 16px;\">, respectă stilul tradițional al zonei, reinterpretat într-o manieră modernă. Construcția are un regim de înălțime </span><span style=\"font-size: 16px;\">parter și un etaj</span><span style=\"font-size: 16px;\"> și este realizată dintr-o structură metalică ușoară, ceea ce îi conferă durabilitate și flexibilitate în design. Fațada casei este placată cu </span><span style=\"font-size: 16px;\">cărămidă aparentă</span><span style=\"font-size: 16px;\">, păstrând astfel legătura estetică cu arhitectura tradițională a zonei, iar acoperișul în două ape este acoperit cu </span><span style=\"font-size: 16px;\">țiglă metalică</span><span style=\"font-size: 16px;\">.</span></div></div></div></div></div><div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"flex-col gap-1 md:gap-3\"><div class=\"flex max-w-full flex-col flex-grow\"><div class=\"min-h-8 text-message flex w-full flex-col items-end gap-2 whitespace-normal break-words [.text-message+&amp;]:mt-5\" dir=\"auto\" data-message-author-role=\"assistant\" data-message-id=\"3f66a15e-7ad1-45d5-a79c-791440251ccc\" data-message-model-slug=\"gpt-4o\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose w-full break-words dark:prose-invert light\"><p>Ferestrele înalte permit pătrunderea luminii naturale, iar o pergolă metalică adaugă un accent modern și funcțional terasei de la parter, care este conectată direct cu spațiul exterior, creând un mediu ideal pentru relaxare în natură.</p><p>La parter, casa dispune de o zonă de zi generoasă, care include un living, un loc de luat masa și o bucătărie deschisă, dar care poate fi separat printr-un perete de sticlă sau o structură ușoară, pentru mai multă intimitate. Tot la parter se găsește un dormitor de oaspeți, o baie și o cameră tehnică.</p><p>Etajul este dedicat zonei de noapte, având două dormitoare cu o baie comună, alături de un dormitor matrimonial cu dressing și baie proprie.</p><p>Acest design armonios îmbină tradiționalul cu modernul, făcând din această casă din Sibiu o locuință confortabilă și funcțională, perfect adaptată stilului de viață contemporan, dar cu respect pentru tradițiile arhitecturale locale.</p></div></div></div></div></div></div>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-scaled-1.jpg"
+   ]
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "PROIECTUL ANTERIOR",
+   "href": "https://www.arhon.ro/duplex-ilfov/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "label": "PROIECTUL URMATOR",
+   "href": "https://www.arhon.ro/complex-case-voluntari/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "label": "URMATORUL PROIECT",
+   "href": "https://www.arhon.ro/complex-case-voluntari/"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 280,
+   "height": 112,
+   "top": 10,
+   "region": "header",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-1024x576.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-2048x1152.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 576,
+   "top": 240,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2304,
+   "height": 1296,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2304,
+   "height": 1296,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2304,
+   "height": 1296,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2023,
+   "height": 1254,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1769,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1771,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2304,
+   "height": 1296,
+   "top": 1175,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2304,
+   "height": 1296,
+   "top": 1175,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2304,
+   "height": 1296,
+   "top": 1175,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2023,
+   "height": 1254,
+   "top": 1445,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1769,
+   "top": 1445,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1771,
+   "top": 1445,
+   "region": "content",
+   "context": "image-gallery"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/casa-parter-ranca/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/2-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/3-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/4-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/6-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/duplex-ilfov/",
+   "label": "PROIECTUL ANTERIOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/complex-case-voluntari/",
+   "label": "PROIECTUL URMATOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/complex-case-voluntari/",
+   "label": "URMATORUL PROIECT",
+   "region": "content"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 239
+}

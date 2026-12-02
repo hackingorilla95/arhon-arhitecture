@@ -1,0 +1,17 @@
+# Dependencies and Next.js build output
+node_modules/
+.next/
+
+# TypeScript and Next generated files
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets and local environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# Local agent launch config
+.claude/

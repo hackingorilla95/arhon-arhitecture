@@ -1,0 +1,950 @@
+[
+ {
+  "url": "https://www.arhon.ro/salut-lume/",
+  "slug": "salut-lume",
+  "type": "post",
+  "status": 200,
+  "title": "Salut lume! – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 4
+ },
+ {
+  "url": "https://www.arhon.ro/hello-world/",
+  "slug": "hello-world",
+  "type": "post",
+  "status": 200,
+  "title": "Hello world! – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 4
+ },
+ {
+  "url": "https://www.arhon.ro/pagină-exemplu/",
+  "slug": "pagină-exemplu",
+  "type": "page",
+  "status": 404,
+  "title": "Nu am găsit pagina – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 8
+ },
+ {
+  "url": "https://www.arhon.ro/home/",
+  "slug": "home",
+  "type": "page",
+  "status": 200,
+  "title": "home – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 8
+ },
+ {
+  "url": "https://www.arhon.ro/servicii/",
+  "slug": "servicii",
+  "type": "page",
+  "status": 200,
+  "title": "Servicii – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/executie/",
+  "slug": "executie",
+  "type": "page",
+  "status": 200,
+  "title": "Executie – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/consultanta/",
+  "slug": "consultanta",
+  "type": "page",
+  "status": 200,
+  "title": "Consultanta – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/rezidentiale/",
+  "slug": "rezidentiale",
+  "type": "page",
+  "status": 200,
+  "title": "Rezidentiale – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/industriale-administrative/",
+  "slug": "industriale-administrative",
+  "type": "page",
+  "status": 200,
+  "title": "Industriale administrative – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/turism-si-agrement/",
+  "slug": "turism-si-agrement",
+  "type": "page",
+  "status": 200,
+  "title": "HoReca si agrement – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/preturi/",
+  "slug": "preturi",
+  "type": "page",
+  "status": 200,
+  "title": "Preturi – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/blog/",
+  "slug": "blog",
+  "type": "page",
+  "status": 200,
+  "title": "Blog – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/contact/",
+  "slug": "contact",
+  "type": "page",
+  "status": 200,
+  "title": "Contact – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/despre-noi-2/",
+  "slug": "despre-noi-2",
+  "type": "page",
+  "status": 200,
+  "title": "Despre noi – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/etape-proiectare/",
+  "slug": "etape-proiectare",
+  "type": "page",
+  "status": 200,
+  "title": "etape proiectare – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/",
+  "slug": "home-root",
+  "type": "page",
+  "status": 200,
+  "title": "ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/proiecte-case-pipera/",
+  "slug": "proiecte-case-pipera",
+  "type": "page",
+  "status": 200,
+  "title": "Proiecte Case Pipera – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 13
+ },
+ {
+  "url": "https://www.arhon.ro/water-residence-germania/",
+  "slug": "water-residence-germania",
+  "type": "page",
+  "status": 200,
+  "title": "Water residence Germania – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 13
+ },
+ {
+  "url": "https://www.arhon.ro/ansamblu-de-blocuri-islanda/",
+  "slug": "ansamblu-de-blocuri-islanda",
+  "type": "page",
+  "status": 200,
+  "title": "Bloc Islanda – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 15
+ },
+ {
+  "url": "https://www.arhon.ro/ansamblu-locuinte-colective-islanda/",
+  "slug": "ansamblu-locuinte-colective-islanda",
+  "type": "page",
+  "status": 200,
+  "title": "Ansamblu locuinte colective Islanda – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/ansamblu-blocuri-cu-doua-etaje-structura-metalica-islanda/",
+  "slug": "ansamblu-blocuri-cu-doua-etaje-structura-metalica-islanda",
+  "type": "page",
+  "status": 200,
+  "title": "Ansamblu blocuri cu doua etaje Islanda – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 12
+ },
+ {
+  "url": "https://www.arhon.ro/bloc-cu-doua-etaje-islanda/",
+  "slug": "bloc-cu-doua-etaje-islanda",
+  "type": "page",
+  "status": 200,
+  "title": "Bloc cu doua etaje Islanda – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 14
+ },
+ {
+  "url": "https://www.arhon.ro/blocuri-bragadiru/",
+  "slug": "blocuri-bragadiru",
+  "type": "page",
+  "status": 200,
+  "title": "Blocuri Bragadiru – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 15
+ },
+ {
+  "url": "https://www.arhon.ro/hala-cu-spatiu-de-birouri-cernica/",
+  "slug": "hala-cu-spatiu-de-birouri-cernica",
+  "type": "page",
+  "status": 200,
+  "title": "Hala cu spatiu de birouri Cernica – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 14
+ },
+ {
+  "url": "https://www.arhon.ro/hala-metalica-ilfov/",
+  "slug": "hala-metalica-ilfov",
+  "type": "page",
+  "status": 200,
+  "title": "Hala metalica Ilfov – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 16
+ },
+ {
+  "url": "https://www.arhon.ro/showroom-si-depozitare-saftica/",
+  "slug": "showroom-si-depozitare-saftica",
+  "type": "page",
+  "status": 200,
+  "title": "Showroom si depozitare Saftica – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 13
+ },
+ {
+  "url": "https://www.arhon.ro/duplex-ilfov/",
+  "slug": "duplex-ilfov",
+  "type": "page",
+  "status": 200,
+  "title": "Duplex Ilfov – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 14
+ },
+ {
+  "url": "https://www.arhon.ro/locuinta-unifamiliala-valcea/",
+  "slug": "locuinta-unifamiliala-valcea",
+  "type": "page",
+  "status": 200,
+  "title": "Locuinta unifamiliala Valcea – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 15
+ },
+ {
+  "url": "https://www.arhon.ro/hotel-si-spa-maramures/",
+  "slug": "hotel-si-spa-maramures",
+  "type": "page",
+  "status": 200,
+  "title": "Hotel si spa Maramures – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 14
+ },
+ {
+  "url": "https://www.arhon.ro/scoala-pipera/",
+  "slug": "scoala-pipera",
+  "type": "page",
+  "status": 200,
+  "title": "Scoala Pipera – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 14
+ },
+ {
+  "url": "https://www.arhon.ro/imobil-rezidential-constanta/",
+  "slug": "imobil-rezidential-constanta",
+  "type": "page",
+  "status": 200,
+  "title": "Imobil rezidential Constanta – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 13
+ },
+ {
+  "url": "https://www.arhon.ro/casa-parter-ranca/",
+  "slug": "casa-parter-ranca",
+  "type": "page",
+  "status": 200,
+  "title": "Casa parter Ranca – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 23
+ },
+ {
+  "url": "https://www.arhon.ro/proba-meniu/",
+  "slug": "proba-meniu",
+  "type": "page",
+  "status": 200,
+  "title": "proba meniu – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 8
+ },
+ {
+  "url": "https://www.arhon.ro/case/",
+  "slug": "case",
+  "type": "page",
+  "status": 200,
+  "title": "Case – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/ansamblu-rezidential-tunari/",
+  "slug": "ansamblu-rezidential-tunari",
+  "type": "page",
+  "status": 200,
+  "title": "Ansamblu rezidential Tunari – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/proiecte-2/",
+  "slug": "proiecte-2",
+  "type": "page",
+  "status": 200,
+  "title": "Proiecte – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/hala-metalica-magurele/",
+  "slug": "hala-metalica-magurele",
+  "type": "page",
+  "status": 200,
+  "title": "Hala metalica Magurele – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/hala-depozitare-si-birouri-danubiana/",
+  "slug": "hala-depozitare-si-birouri-danubiana",
+  "type": "page",
+  "status": 200,
+  "title": "Hala depozitare si birouri Danubiana – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/hale-metalice-otopeni/",
+  "slug": "hale-metalice-otopeni",
+  "type": "page",
+  "status": 200,
+  "title": "Hale metalice Otopeni – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/hala-de-productie-si-birouri-baicoi/",
+  "slug": "hala-de-productie-si-birouri-baicoi",
+  "type": "page",
+  "status": 200,
+  "title": "Hala de productie si birouri Baicoi – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/hala-depozitare-si-birouri-cluj/",
+  "slug": "hala-depozitare-si-birouri-cluj",
+  "type": "page",
+  "status": 200,
+  "title": "Hala depozitare si birouri Cluj – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/locuinta-unifamiliala-parter-si-mansarda-pantelimon/",
+  "slug": "locuinta-unifamiliala-parter-si-mansarda-pantelimon",
+  "type": "page",
+  "status": 200,
+  "title": "Locuinta unifamiliala Parter si Mansarda Pantelimon – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 14
+ },
+ {
+  "url": "https://www.arhon.ro/locuinte-unifamiliale-cluj/",
+  "slug": "locuinte-unifamiliale-cluj",
+  "type": "page",
+  "status": 200,
+  "title": "Locuinte unifamiliale Cluj – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 13
+ },
+ {
+  "url": "https://www.arhon.ro/duplex-pipera/",
+  "slug": "duplex-pipera",
+  "type": "page",
+  "status": 200,
+  "title": "Duplex Pipera – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 10
+ },
+ {
+  "url": "https://www.arhon.ro/casa-sibiu/",
+  "slug": "casa-sibiu",
+  "type": "page",
+  "status": 200,
+  "title": "Casa Sibiu – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/casa-radu-pipera/",
+  "slug": "casa-radu-pipera",
+  "type": "page",
+  "status": 200,
+  "title": "Casa Radu Pipera – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/casa-prejmer/",
+  "slug": "casa-prejmer",
+  "type": "page",
+  "status": 200,
+  "title": "Casa Prejmer – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/duplex-voluntari/",
+  "slug": "duplex-voluntari",
+  "type": "page",
+  "status": 200,
+  "title": "Duplex Voluntari – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/locuinta-unifamiliala-tancabesti/",
+  "slug": "locuinta-unifamiliala-tancabesti",
+  "type": "page",
+  "status": 200,
+  "title": "Locuinta unifamiliala Tancabesti – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/casa-bedburg/",
+  "slug": "casa-bedburg",
+  "type": "page",
+  "status": 200,
+  "title": "Casa Bedburg – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 12
+ },
+ {
+  "url": "https://www.arhon.ro/casa-parter-cluj/",
+  "slug": "casa-parter-cluj",
+  "type": "page",
+  "status": 200,
+  "title": "Casa Parter Cluj – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/casa-unifamiliala-vidra/",
+  "slug": "casa-unifamiliala-vidra",
+  "type": "page",
+  "status": 200,
+  "title": "Casa unifamiliala Vidra – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/locuinta-pipera/",
+  "slug": "locuinta-pipera",
+  "type": "page",
+  "status": 200,
+  "title": "Locuinta Pipera – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/locuinta-individuala-snagov/",
+  "slug": "locuinta-individuala-snagov",
+  "type": "page",
+  "status": 200,
+  "title": "Locuinta individuala Snagov – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/complex-case-voluntari/",
+  "slug": "complex-case-voluntari",
+  "type": "page",
+  "status": 200,
+  "title": "Complex case Voluntari – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 13
+ },
+ {
+  "url": "https://www.arhon.ro/scoli-si-gradinite/",
+  "slug": "scoli-si-gradinite",
+  "type": "page",
+  "status": 200,
+  "title": "Scoli si gradinite – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/definire-termeni-de-specialitate/",
+  "slug": "definire-termeni-de-specialitate",
+  "type": "page",
+  "status": 200,
+  "title": "Explicare termeni de specialitate – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/legislatie/",
+  "slug": "legislatie",
+  "type": "page",
+  "status": 200,
+  "title": "Legislatie – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 72
+ },
+ {
+  "url": "https://www.arhon.ro/categorii-si-clase-de-importanta-ale-cladirilor/",
+  "slug": "categorii-si-clase-de-importanta-ale-cladirilor",
+  "type": "page",
+  "status": 200,
+  "title": "Categoria si clasa de importanta a constructiilor – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 10
+ },
+ {
+  "url": "https://www.arhon.ro/loc-de-joaca-otopeni/",
+  "slug": "loc-de-joaca-otopeni",
+  "type": "page",
+  "status": 200,
+  "title": "Loc de joaca Otopeni – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 12
+ },
+ {
+  "url": "https://www.arhon.ro/hotel-spa-voineasa/",
+  "slug": "hotel-spa-voineasa",
+  "type": "page",
+  "status": 200,
+  "title": "Hotel Spa Voineasa – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/renovare-gradinita-vaslui/",
+  "slug": "renovare-gradinita-vaslui",
+  "type": "page",
+  "status": 200,
+  "title": "Renovare gradinita Vaslui – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 10
+ },
+ {
+  "url": "https://www.arhon.ro/determinarea-riscului-de-incendiu-la-cladiri-de-productie-si-sau-depozitare/",
+  "slug": "determinarea-riscului-de-incendiu-la-cladiri-de-productie-si-sau-depozitare",
+  "type": "page",
+  "status": 200,
+  "title": "Determinarea riscului de incendiu la cladiri de productie si/sau depozitare – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 9
+ },
+ {
+  "url": "https://www.arhon.ro/locuinta-individuala-islanda/",
+  "slug": "locuinta-individuala-islanda",
+  "type": "page",
+  "status": 200,
+  "title": "Locuinta individuala Islanda – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 10
+ },
+ {
+  "url": "https://www.arhon.ro/viitorului-residence/",
+  "slug": "viitorului-residence",
+  "type": "page",
+  "status": 200,
+  "title": "Viitorului Residence – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/hotel-eforie-nord/",
+  "slug": "hotel-eforie-nord",
+  "type": "page",
+  "status": 200,
+  "title": "Hotel Eforie Nord – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 9
+ },
+ {
+  "url": "https://www.arhon.ro/acasa-2/",
+  "slug": "acasa-2",
+  "type": "page",
+  "status": 200,
+  "title": "Acasa 2 – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 8
+ },
+ {
+  "url": "https://www.arhon.ro/hale-depozitare-si-birouri-otopeni/",
+  "slug": "hale-depozitare-si-birouri-otopeni",
+  "type": "page",
+  "status": 200,
+  "title": "Hale depozitare si birouri Otopeni – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 11
+ },
+ {
+  "url": "https://www.arhon.ro/sample-page/",
+  "slug": "sample-page",
+  "type": "page",
+  "status": 200,
+  "title": "Sample Page – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 8
+ },
+ {
+  "url": "https://www.arhon.ro/documentatie-autorizatie-construire/",
+  "slug": "documentatie-autorizatie-construire",
+  "type": "page",
+  "status": 200,
+  "title": "Documentatie-autorizatie-construire – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 8
+ },
+ {
+  "url": "https://www.arhon.ro/category/fara-categorie/",
+  "slug": "category__fara-categorie",
+  "type": "category",
+  "status": 200,
+  "title": "Fără categorie – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 2
+ },
+ {
+  "url": "https://www.arhon.ro/category/uncategorized/",
+  "slug": "category__uncategorized",
+  "type": "category",
+  "status": 200,
+  "title": "Uncategorized – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "rest",
+   "crawl"
+  ],
+  "inbound": 2
+ },
+ {
+  "url": "https://www.arhon.ro/author/contactarhon-ro/",
+  "slug": "author__contactarhon-ro",
+  "type": "page",
+  "status": 200,
+  "title": "contact@arhon.ro – ARHON ARHITECTURA",
+  "sources": [
+   "sitemap",
+   "crawl"
+  ],
+  "inbound": 5
+ }
+]

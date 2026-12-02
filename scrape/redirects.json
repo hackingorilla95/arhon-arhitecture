@@ -1,0 +1,290 @@
+[
+ {
+  "from": "https://www.arhon.ro/acasa-2/",
+  "to": "/"
+ },
+ {
+  "from": "https://www.arhon.ro/home/",
+  "to": "/"
+ },
+ {
+  "from": "https://www.arhon.ro/despre-noi-2/",
+  "to": "/despre"
+ },
+ {
+  "from": "https://www.arhon.ro/servicii/",
+  "to": "/servicii"
+ },
+ {
+  "from": "https://www.arhon.ro/consultanta/",
+  "to": "/servicii/consultanta"
+ },
+ {
+  "from": "https://www.arhon.ro/etape-proiectare/",
+  "to": "/servicii/proiectare"
+ },
+ {
+  "from": "https://www.arhon.ro/executie/",
+  "to": "/servicii/executie"
+ },
+ {
+  "from": "https://www.arhon.ro/proiecte-2/",
+  "to": "/proiecte"
+ },
+ {
+  "from": "https://www.arhon.ro/case/",
+  "to": "/proiecte?categorie=case"
+ },
+ {
+  "from": "https://www.arhon.ro/rezidentiale/",
+  "to": "/proiecte?categorie=rezidentiale"
+ },
+ {
+  "from": "https://www.arhon.ro/turism-si-agrement/",
+  "to": "/proiecte?categorie=horeca"
+ },
+ {
+  "from": "https://www.arhon.ro/industriale-administrative/",
+  "to": "/proiecte?categorie=industriale"
+ },
+ {
+  "from": "https://www.arhon.ro/scoli-si-gradinite/",
+  "to": "/proiecte?categorie=scoli"
+ },
+ {
+  "from": "https://www.arhon.ro/preturi/",
+  "to": "/preturi"
+ },
+ {
+  "from": "https://www.arhon.ro/legislatie/",
+  "to": "/ghid-autorizare"
+ },
+ {
+  "from": "https://www.arhon.ro/documentatie-autorizatie-construire/",
+  "to": "/ghid-autorizare"
+ },
+ {
+  "from": "https://www.arhon.ro/blog/",
+  "to": "/jurnal"
+ },
+ {
+  "from": "https://www.arhon.ro/contact/",
+  "to": "/contact"
+ },
+ {
+  "from": "https://www.arhon.ro/salut-lume/",
+  "to": "/jurnal"
+ },
+ {
+  "from": "https://www.arhon.ro/hello-world/",
+  "to": "/jurnal"
+ },
+ {
+  "from": "https://www.arhon.ro/sample-page/",
+  "to": "/"
+ },
+ {
+  "from": "https://www.arhon.ro/pagina-exemplu/",
+  "to": "/"
+ },
+ {
+  "from": "https://www.arhon.ro/proba-meniu/",
+  "to": "/"
+ },
+ {
+  "from": "https://www.arhon.ro/category/fara-categorie/",
+  "to": "/jurnal"
+ },
+ {
+  "from": "https://www.arhon.ro/category/uncategorized/",
+  "to": "/jurnal"
+ },
+ {
+  "from": "https://www.arhon.ro/author/contactarhon-ro/",
+  "to": "/despre"
+ },
+ {
+  "from": "https://www.arhon.ro/definire-termeni-de-specialitate/",
+  "to": "/jurnal/termeni-de-specialitate"
+ },
+ {
+  "from": "https://www.arhon.ro/categorii-si-clase-de-importanta-ale-cladirilor/",
+  "to": "/jurnal/categoria-si-clasa-de-importanta"
+ },
+ {
+  "from": "https://www.arhon.ro/determinarea-riscului-de-incendiu-la-cladiri-de-productie-si-sau-depozitare/",
+  "to": "/jurnal/riscul-de-incendiu-hale"
+ },
+ {
+  "from": "https://www.arhon.ro/proiecte-case-pipera/",
+  "to": "/proiecte/case-pipera"
+ },
+ {
+  "from": "https://www.arhon.ro/water-residence-germania/",
+  "to": "/proiecte/water-residence-koln"
+ },
+ {
+  "from": "https://www.arhon.ro/imobil-rezidential-constanta/",
+  "to": "/proiecte/imobil-rezidential-mamaia"
+ },
+ {
+  "from": "https://www.arhon.ro/hala-cu-spatiu-de-birouri-cernica/",
+  "to": "/proiecte/hala-depozitare-birouri-cernica"
+ },
+ {
+  "from": "https://www.arhon.ro/duplex-ilfov/",
+  "to": "/proiecte/duplex-ilfov"
+ },
+ {
+  "from": "https://www.arhon.ro/hala-metalica-ilfov/",
+  "to": "/proiecte/hala-metalica-otopeni"
+ },
+ {
+  "from": "https://www.arhon.ro/complex-case-voluntari/",
+  "to": "/proiecte/complex-case-voluntari"
+ },
+ {
+  "from": "https://www.arhon.ro/blocuri-bragadiru/",
+  "to": "/proiecte/ansamblu-rezidential-bragadiru"
+ },
+ {
+  "from": "https://www.arhon.ro/ansamblu-de-blocuri-islanda/",
+  "to": "/proiecte/locuinte-colective-islanda"
+ },
+ {
+  "from": "https://www.arhon.ro/locuinta-unifamiliala-valcea/",
+  "to": "/proiecte/casa-de-vacanta-valcea"
+ },
+ {
+  "from": "https://www.arhon.ro/locuinte-unifamiliale-cluj/",
+  "to": "/proiecte/locuinte-unifamiliale-cluj"
+ },
+ {
+  "from": "https://www.arhon.ro/scoala-pipera/",
+  "to": "/proiecte/scoala-pipera"
+ },
+ {
+  "from": "https://www.arhon.ro/hotel-si-spa-maramures/",
+  "to": "/proiecte/hotel-spa-maramures"
+ },
+ {
+  "from": "https://www.arhon.ro/showroom-si-depozitare-saftica/",
+  "to": "/proiecte/showroom-depozitare-saftica"
+ },
+ {
+  "from": "https://www.arhon.ro/bloc-cu-doua-etaje-islanda/",
+  "to": "/proiecte/bloc-p2-reykjavik"
+ },
+ {
+  "from": "https://www.arhon.ro/casa-parter-ranca/",
+  "to": "/proiecte/casa-parter-ranca"
+ },
+ {
+  "from": "https://www.arhon.ro/locuinta-unifamiliala-parter-si-mansarda-pantelimon/",
+  "to": "/proiecte/casa-pm-pantelimon"
+ },
+ {
+  "from": "https://www.arhon.ro/casa-bedburg/",
+  "to": "/proiecte/casa-bedburg"
+ },
+ {
+  "from": "https://www.arhon.ro/casa-prejmer/",
+  "to": "/proiecte/casa-prejmer"
+ },
+ {
+  "from": "https://www.arhon.ro/casa-radu-pipera/",
+  "to": "/proiecte/casa-radu-pipera"
+ },
+ {
+  "from": "https://www.arhon.ro/casa-sibiu/",
+  "to": "/proiecte/casa-sibiu"
+ },
+ {
+  "from": "https://www.arhon.ro/casa-parter-cluj/",
+  "to": "/proiecte/casa-parter-cluj"
+ },
+ {
+  "from": "https://www.arhon.ro/casa-unifamiliala-vidra/",
+  "to": "/proiecte/casa-vidra"
+ },
+ {
+  "from": "https://www.arhon.ro/duplex-pipera/",
+  "to": "/proiecte/duplex-pipera"
+ },
+ {
+  "from": "https://www.arhon.ro/duplex-voluntari/",
+  "to": "/proiecte/duplex-voluntari"
+ },
+ {
+  "from": "https://www.arhon.ro/locuinta-individuala-islanda/",
+  "to": "/proiecte/casa-parter-islanda"
+ },
+ {
+  "from": "https://www.arhon.ro/locuinta-individuala-snagov/",
+  "to": "/proiecte/casa-parter-snagov"
+ },
+ {
+  "from": "https://www.arhon.ro/locuinta-pipera/",
+  "to": "/proiecte/locuinta-pipera"
+ },
+ {
+  "from": "https://www.arhon.ro/locuinta-unifamiliala-tancabesti/",
+  "to": "/proiecte/casa-tancabesti"
+ },
+ {
+  "from": "https://www.arhon.ro/ansamblu-blocuri-cu-doua-etaje-structura-metalica-islanda/",
+  "to": "/proiecte/ansamblu-rezidential-reykjavik"
+ },
+ {
+  "from": "https://www.arhon.ro/ansamblu-rezidential-tunari/",
+  "to": "/proiecte/ansamblu-rezidential-tunari"
+ },
+ {
+  "from": "https://www.arhon.ro/ansamblu-locuinte-colective-islanda/",
+  "to": "/proiecte/blocuri-14-apartamente-islanda"
+ },
+ {
+  "from": "https://www.arhon.ro/viitorului-residence/",
+  "to": "/proiecte/viitorului-residence"
+ },
+ {
+  "from": "https://www.arhon.ro/hotel-spa-voineasa/",
+  "to": "/proiecte/hotel-spa-voineasa"
+ },
+ {
+  "from": "https://www.arhon.ro/loc-de-joaca-otopeni/",
+  "to": "/proiecte/loc-de-joaca-otopeni"
+ },
+ {
+  "from": "https://www.arhon.ro/hala-de-productie-si-birouri-baicoi/",
+  "to": "/proiecte/hala-productie-baicoi"
+ },
+ {
+  "from": "https://www.arhon.ro/hala-depozitare-si-birouri-cluj/",
+  "to": "/proiecte/hala-depozitare-birouri-cluj"
+ },
+ {
+  "from": "https://www.arhon.ro/hala-depozitare-si-birouri-danubiana/",
+  "to": "/proiecte/hala-depozitare-birouri-danubiana"
+ },
+ {
+  "from": "https://www.arhon.ro/hala-metalica-magurele/",
+  "to": "/proiecte/hala-metalica-magurele"
+ },
+ {
+  "from": "https://www.arhon.ro/hale-metalice-otopeni/",
+  "to": "/proiecte/hale-metalice-otopeni"
+ },
+ {
+  "from": "https://www.arhon.ro/hale-depozitare-si-birouri-otopeni/",
+  "to": "/proiecte/parc-logistic-otopeni"
+ },
+ {
+  "from": "https://www.arhon.ro/renovare-gradinita-vaslui/",
+  "to": "/proiecte/renovare-gradinita-vaslui"
+ },
+ {
+  "from": "https://www.arhon.ro/hotel-eforie-nord/",
+  "to": "/proiecte"
+ }
+]

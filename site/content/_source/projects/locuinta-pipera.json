@@ -1,0 +1,97 @@
+{
+ "slug": "locuinta-pipera",
+ "oldSlug": "locuinta-pipera",
+ "oldUrl": "https://www.arhon.ro/locuinta-pipera/",
+ "title": "Locuință Pipera",
+ "oldTitle": "Locuinta Pipera",
+ "category": "case",
+ "location": "Pipera, Ilfov",
+ "country": "RO",
+ "featuredRank": -1,
+ "data": {
+  "floors": "P+1",
+  "structure": "Beton armat (cadre)"
+ },
+ "issue": null,
+ "descriptionMd": "**Casă moderna in Pipera**\n\nAceasta casă modernă pe două niveluri, parter și etaj, a fost proiectată pentru a oferi funcționalitate și un stil de viață contemporan. Fațada este realizată din tencuială gri antracit combinată cu riflaje din lemn, care aduc o textură caldă și un contrast elegant. Ferestrele înalte permit luminii naturale să inunde spațiile interioare, contribuind la eficiența energetică și creând un mediu confortabil.\n\nLa parter, casa include un living room cu loc de luat masa, o bucătărie modernă, o cameră tehnică, un birou, o baie și doua dormitoare cu baie proprie, fiind compartimentată pentru a oferi spații generoase și bine organizate. La etaj se află două dormitoare cu baie comuna și un dressing, un spațiu dedicat pentru spălător și o cameră de relaxare, toate beneficiind de acces la terase ample cu plante decorative.\n\nConstruită pe o structură din cadre de beton armat, casa este proiectată pentru un teren îngust, optimizând spațiul disponibil. Designul său minimalist și sustenabil o face ideală pentru o familie modernă, preocupată de confort și eficiență energetică.",
+ "descriptionText": "Casă moderna in Pipera Aceasta casă modernă pe două niveluri, parter și etaj, a fost proiectată pentru a oferi funcționalitate și un stil de viață contemporan. Fațada este realizată din tencuială gri antracit combinată cu riflaje din lemn, care aduc o textură caldă și un contrast elegant. Ferestrele înalte permit luminii naturale să inunde spațiile interioare, contribuind la eficiența energetică și creând un mediu confortabil. La parter, casa include un living room cu loc de luat masa, o bucătărie modernă, o cameră tehnică, un birou, o baie și doua dormitoare cu baie proprie, fiind compartimentată pentru a oferi spații generoase și bine organizate. La etaj se află două dormitoare cu baie comuna și un dressing, un spațiu dedicat pentru spălător și o cameră de relaxare, toate beneficiind de acces la terase ample cu plante decorative. Construită pe o structură din cadre de beton armat, casa este proiectată pentru un teren îngust, optimizând spațiul disponibil. Designul său minimalist și sustenabil o face ideală pentru o familie modernă, preocupată de confort și eficiență energetică.",
+ "images": [
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/03/casa-neagra-parter-moderna-scaled.jpg",
+   "file": "locuinta-pipera/casa-neagra-parter-moderna.jpg",
+   "width": 3840,
+   "height": 2160,
+   "kind": "render",
+   "flags": [
+    "render"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-1.png",
+   "file": "locuinta-pipera/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-1.png",
+   "width": 1536,
+   "height": 1024,
+   "kind": "render",
+   "flags": [
+    "low-res",
+    "render",
+    "ai-size-suspect"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-2.png",
+   "file": "locuinta-pipera/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-2.png",
+   "width": 1536,
+   "height": 1024,
+   "kind": "render",
+   "flags": [
+    "low-res",
+    "render",
+    "ai-size-suspect"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-3.png",
+   "file": "locuinta-pipera/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-3.png",
+   "width": 1536,
+   "height": 1024,
+   "kind": "render",
+   "flags": [
+    "low-res",
+    "render",
+    "ai-size-suspect"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2026/04/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-4.png",
+   "file": "locuinta-pipera/casa-moderna-parter-un-etaj-neagra-riflaje-lemn-Pipera-4.png",
+   "width": 1536,
+   "height": 1024,
+   "kind": "render",
+   "flags": [
+    "low-res",
+    "render",
+    "ai-size-suspect"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2026/04/amenajare-living-open-space-modern.png",
+   "file": "locuinta-pipera/amenajare-living-open-space-modern.png",
+   "width": 1024,
+   "height": 1024,
+   "kind": "render",
+   "flags": [
+    "low-res",
+    "render",
+    "ai-size-suspect"
+   ],
+   "alt": ""
+  }
+ ],
+ "cover": "locuinta-pipera/casa-neagra-parter-moderna.jpg"
+}

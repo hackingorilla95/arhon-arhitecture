@@ -1,0 +1,727 @@
+{
+ "url": "https://www.arhon.ro/duplex-voluntari/",
+ "slug": "duplex-voluntari",
+ "status": 200,
+ "title": "Duplex Voluntari – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/duplex-voluntari/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Duplex Voluntari"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "region": "header",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Duplex Voluntari"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-2-1024x576.jpg",
+   "alt": "",
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa.jpg"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-1-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/3-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/2-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/6-duplex-modern-parter-etaj-piatra-naturala-terasa-interior-1.webp",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/4-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-parter-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/5-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-etaj-1.jpg"
+   ]
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Duplex modern Voluntari -280 mp Proiectul prezintă propunerea a două locuințe tip duplex în stil arhitectural cubist, situate într-o zonă rezidențială modernă a orasului Voluntari, în apropierea Bucureștiului. Fiecare locuință dispune de o suprafață construită desfășurată de 140 mp și are regim de înălțime parter și etaj. La parter, zona de zi include un living spațios, o zonă de luat masa integrată cu o bucătărie deschisă, o cameră tehnică și o baie. Etajul este destinat zonei de noapte, cu trei dormitoare ce beneficiază de o baie comună și un mic dressing. Fațadele clădirilor sunt placate cu piatra naturala, un element modern care adaugă textură și eleganță. Ferestrele înalte permit pătrunderea luminii naturale, sporind astfel senzația de spațiu și deschidere. Locuințele au acoperiș de tip terasă, caracteristic stilului cubist, care accentuează liniile moderne și minimaliste ale construcției. Grădinile sunt amenajate cu vegetație variată, creând un mediu plăcut și relaxant. În plus, fiecare locuință are un spațiu de parcare în față, asigurând confortul și funcționalitatea necesare pentru un stil de viață urban.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<h6>Duplex modern Voluntari -280 mp</h6><p class=\"western\">Proiectul prezintă propunerea a două locuințe tip duplex în stil arhitectural cubist, situate într-o zonă rezidențială modernă a orasului Voluntari, în apropierea Bucureștiului. Fiecare locuință dispune de o <strong>suprafață construită desfășurată de 140 mp</strong> și are regim de înălțime parter și etaj.</p><p class=\"western\">La parter, zona de zi include un living spațios, o zonă de luat masa integrată cu o bucătărie deschisă, o cameră tehnică și o baie. Etajul este destinat zonei de noapte, cu trei dormitoare ce beneficiază de o baie comună și un mic dressing.&nbsp;</p><p class=\"western\">Fațadele clădirilor sunt placate cu piatra naturala, un element modern care adaugă textură și eleganță. Ferestrele înalte permit pătrunderea luminii naturale, sporind astfel senzația de spațiu și deschidere. Locuințele au acoperiș de tip terasă, caracteristic stilului cubist, care accentuează liniile moderne și minimaliste ale construcției.</p><p class=\"western\">Grădinile sunt amenajate cu vegetație variată, creând un mediu plăcut și relaxant. În plus, fiecare locuință are un spațiu de parcare în față, asigurând confortul și funcționalitatea necesare pentru un stil de viață urban.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-1-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/3-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/2-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/6-duplex-modern-parter-etaj-piatra-naturala-terasa-interior-1.webp",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/4-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-parter-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/5-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-etaj-1.jpg"
+   ]
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "PROIECTUL ANTERIOR",
+   "href": "https://www.arhon.ro/casa-prejmer/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "label": "PROIECTUL URMATOR",
+   "href": "https://www.arhon.ro/casa-parter-ranca/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "label": "URMATORUL PROIECT",
+   "href": "https://www.arhon.ro/casa-parter-ranca/"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 280,
+   "height": 112,
+   "top": 10,
+   "region": "header",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-2-1024x576.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-2-2048x1152.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 576,
+   "top": 240,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-1-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-1-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-1-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2304,
+   "height": 1296,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/3-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/3-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/3-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/2-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/2-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/2-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/6-duplex-modern-parter-etaj-piatra-naturala-terasa-interior-1.webp",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/6-duplex-modern-parter-etaj-piatra-naturala-terasa-interior-1.webp",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/6-duplex-modern-parter-etaj-piatra-naturala-terasa-interior-1.webp",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/4-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-parter-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/4-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-parter-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/4-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-parter-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1733,
+   "height": 1036,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/5-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-etaj-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/5-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-etaj-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/5-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-etaj-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1736,
+   "height": 1026,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-1-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-1-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-1-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2304,
+   "height": 1296,
+   "top": 860,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/3-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/3-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/3-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 860,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/2-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/2-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/2-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 860,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/6-duplex-modern-parter-etaj-piatra-naturala-terasa-interior-1.webp",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/6-duplex-modern-parter-etaj-piatra-naturala-terasa-interior-1.webp",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/6-duplex-modern-parter-etaj-piatra-naturala-terasa-interior-1.webp",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 1130,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/4-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-parter-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/4-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-parter-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/4-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-parter-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1733,
+   "height": 1036,
+   "top": 1130,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/5-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-etaj-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/5-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-etaj-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/5-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-etaj-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1736,
+   "height": 1026,
+   "top": 1130,
+   "region": "content",
+   "context": "image-gallery"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-1-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/3-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/2-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/6-duplex-modern-parter-etaj-piatra-naturala-terasa-interior-1.webp",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/4-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-parter-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/5-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-etaj-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/1-duplex-modern-parter-etaj-piatra-naturala-terasa-1-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/3-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/2-duplex-modern-parter-etaj-piatra-naturala-terasa-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/6-duplex-modern-parter-etaj-piatra-naturala-terasa-interior-1.webp",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/4-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-parter-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/5-duplex-modern-parter-etaj-piatra-naturala-terasa-plan-etaj-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/casa-prejmer/",
+   "label": "PROIECTUL ANTERIOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/casa-parter-ranca/",
+   "label": "PROIECTUL URMATOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/casa-parter-ranca/",
+   "label": "URMATORUL PROIECT",
+   "region": "content"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 178
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "scoala-pipera",
+ "oldSlug": "scoala-pipera",
+ "oldUrl": "https://www.arhon.ro/scoala-pipera/",
+ "title": "Școala Pipera",
+ "oldTitle": "Scoala Pipera",
+ "category": "scoli",
+ "location": "Pipera, Ilfov",
+ "country": "RO",
+ "featuredRank": 11,
+ "data": {},
+ "issue": null,
+ "descriptionMd": "**Școală privată modernă într-o zonă rezidențială în expansiune**\n\nAmplasată într-o zonă rezidențială dens populată, aflată în plină dezvoltare și caracterizată printr-o nevoie crescută de școli și spații educaționale, această școală privată vine în întâmpinarea necesităților comunității.\n\nConstruită într-un stil modern, clădirea este concepută cu spații puternic vitrate, care permit un flux generos de lumină naturală, și fațade finisate cu placaje din cărămidă aparentă, ce aduc un plus de eleganță și durabilitate. Jocurile de volume pe fațade contribuie la un design dinamic și atrăgător, îndeplinind cerințele investitorului atât din punct de vedere funcțional, cât și estetic și legal.\n\nArhitecții au acordat o atenție deosebită detaliilor și măsurilor de siguranță, asigurând o construcție solidă și sigură pentru elevi și personal. Zona exterioară a fost amenajată cu locuri de joacă și un teren de baschet, iar spațiile verzi sunt atent organizate pentru a crea un mediu plăcut și prietenos, ce sprijină dezvoltarea copiilor într-un cadru natural.",
+ "descriptionText": "Școală privată modernă într-o zonă rezidențială în expansiune Amplasată într-o zonă rezidențială dens populată, aflată în plină dezvoltare și caracterizată printr-o nevoie crescută de școli și spații educaționale, această școală privată vine în întâmpinarea necesităților comunității. Construită într-un stil modern, clădirea este concepută cu spații puternic vitrate, care permit un flux generos de lumină naturală, și fațade finisate cu placaje din cărămidă aparentă, ce aduc un plus de eleganță și durabilitate. Jocurile de volume pe fațade contribuie la un design dinamic și atrăgător, îndeplinind cerințele investitorului atât din punct de vedere funcțional, cât și estetic și legal. Arhitecții au acordat o atenție deosebită detaliilor și măsurilor de siguranță, asigurând o construcție solidă și sigură pentru elevi și personal. Zona exterioară a fost amenajată cu locuri de joacă și un teren de baschet, iar spațiile verzi sunt atent organizate pentru a crea un mediu plăcut și prietenos, ce sprijină dezvoltarea copiilor într-un cadru natural.",
+ "images": [
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/05/1-2.jpg",
+   "file": "acasa-2/1-2-1.jpg",
+   "width": 1920,
+   "height": 1080,
+   "kind": "unknown",
+   "flags": [],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/05/1-2-1.jpg",
+   "file": "acasa-2/1-2-1.jpg",
+   "width": 1920,
+   "height": 1080,
+   "kind": "unknown",
+   "flags": [],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/scoala-moderna-parter-trei-etaje-1.jpg",
+   "file": "scoala-pipera/scoala-moderna-parter-trei-etaje-1.jpg",
+   "width": 1920,
+   "height": 1080,
+   "kind": "render",
+   "flags": [
+    "render"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/3-1.jpg",
+   "file": "scoala-pipera/3-1.jpg",
+   "width": 1920,
+   "height": 1080,
+   "kind": "unknown",
+   "flags": [],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/propunere-interior-scoala-moderna-1.jpg",
+   "file": "proiecte-2/propunere-interior-scoala-moderna-1.jpg",
+   "width": 736,
+   "height": 736,
+   "kind": "render",
+   "flags": [
+    "low-res",
+    "render",
+    "stock"
+   ],
+   "alt": ""
+  }
+ ],
+ "cover": "acasa-2/1-2-1.jpg"
+}

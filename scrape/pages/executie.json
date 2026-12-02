@@ -1,0 +1,643 @@
+{
+ "url": "https://www.arhon.ro/executie/",
+ "slug": "executie",
+ "status": 200,
+ "title": "Executie – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/executie/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Executie"
+  },
+  {
+   "level": 2,
+   "text": "Statie de epurare"
+  },
+  {
+   "level": 2,
+   "text": "Hala depozitare cu structura mixta"
+  },
+  {
+   "level": 2,
+   "text": "Hala depozitare cu structura metalica"
+  },
+  {
+   "level": 2,
+   "text": "Bloc pe structura metalica usoara"
+  },
+  {
+   "level": 2,
+   "text": "Fundatie mall"
+  },
+  {
+   "level": 2,
+   "text": "Casa cu structura metalica usoara"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Executie"
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Arhon Arhitectura colaboreaza cu firme de constructii calificate, cu experienta de peste 10 ani in domeniile lor de activitate, specializate in constructii civile si constructii industriale.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><strong>Arhon Arhitectura</strong> colaboreaza cu firme de constructii calificate, cu experienta de peste 10 ani in domeniile lor de activitate, specializate in constructii civile si constructii industriale.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/bloc-modern-1.jpeg",
+   "alt": ""
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Serviciul de proiectare si executie oferă clienților o experiență unică. Fiecărui proiect i se alocă un Manager ce va asigura continuitatea conceptului inițial agreat, precum și punerea acestuia în operă.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p>Serviciul de proiectare si executie oferă clienților o experiență unică. Fiecărui proiect i se alocă un Manager ce va asigura continuitatea conceptului inițial agreat, precum și punerea acestuia în operă.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/AI2-1.webp",
+   "alt": ""
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "De la faza inițială de analiză aprofundată și de cercetare a obiectivului propus, trecând prin etapele de proiectare completă (arhitectură, structură, instalații, etc) și ajungând la complexul proces de construcție, echipa noastră reușește să gestioneze cu succes proiecte variate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p>De la faza inițială de analiză aprofundată și de cercetare a obiectivului propus, trecând prin etapele de proiectare completă (arhitectură, structură, instalații, etc) și ajungând la complexul proces de construcție, echipa noastră reușește să gestioneze cu succes proiecte variate.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/statie_epurare1-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Statie de epurare"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/execturie-arhon-hala-depozitare-birouri-structura-mixta-1-1024x768.jpg",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Hala depozitare cu structura mixta"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/executie-arhon-hala-metalica-1-1024x768.jpg",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Hala depozitare cu structura metalica"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/bloc-structura-metalica-usoara-executie-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Bloc pe structura metalica usoara"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/executie-arhon-proiecte-civile-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Fundatie mall"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/casa-structura-metalica-usoara-executie-nou-1.webp",
+   "alt": ""
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Casa cu structura metalica usoara"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 280,
+   "height": 112,
+   "top": 11,
+   "region": "header",
+   "context": "wpr-logo"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/bloc-modern-1.jpeg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/bloc-modern-1.jpeg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 648,
+   "top": 153,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/AI2-1.webp",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/AI2-1.webp",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 625,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/statie_epurare1-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/statie_epurare1-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 585,
+   "height": 439,
+   "top": 1195,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/execturie-arhon-hala-depozitare-birouri-structura-mixta-1-1024x768.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/execturie-arhon-hala-depozitare-birouri-structura-mixta-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 768,
+   "top": 1195,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/executie-arhon-hala-metalica-1-1024x768.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/executie-arhon-hala-metalica-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 768,
+   "top": 1195,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/bloc-structura-metalica-usoara-executie-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/bloc-structura-metalica-usoara-executie-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 1920,
+   "height": 1006,
+   "top": 1528,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/executie-arhon-proiecte-civile-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/executie-arhon-proiecte-civile-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 424,
+   "height": 318,
+   "top": 1528,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/casa-structura-metalica-usoara-executie-nou-1.webp",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/casa-structura-metalica-usoara-executie-nou-1.webp",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 600,
+   "height": 450,
+   "top": 1528,
+   "region": "content",
+   "context": "image"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 121
+}

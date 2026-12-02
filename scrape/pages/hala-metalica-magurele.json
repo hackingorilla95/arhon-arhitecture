@@ -1,0 +1,835 @@
+{
+ "url": "https://www.arhon.ro/hala-metalica-magurele/",
+ "slug": "hala-metalica-magurele",
+ "status": 200,
+ "title": "Hala metalica Magurele – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/hala-metalica-magurele/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Hala metalica Magurele"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "region": "header",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Hala metalica Magurele"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-hala-metalica-depozitare-birouri-Magurele-1-1024x637.jpg",
+   "alt": "",
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/05/proiect-hala-metalica-moderna-birouri-depozitare-scaled.jpg"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/10/2-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/3-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/6-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/10-hala-metalica-depozitare-birouri-Magurele-e1730200296722-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/7-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/8-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/9-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/4-hala-metalica-depozitare-birouri-Magurele-plan-parter-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/5-hala-metalica-depozitare-birouri-Magurele-plan-etaj-scaled-1.jpg"
+   ]
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Hala metalica cu spațiu de depozitare și birouri – Magurele Din punct de vedere arhitectural, această hală metalică multifuncțională situată în Măgurele îmbină eficiența spațiilor de depozitare, prezentare și birouri într-un design modern și funcțional. Cu o suprafață desfășurată de 562 mp, clădirea oferă un spațiu de depozitare generos de 352 mp, iar restul suprafeței este alocat zonei de prezentare, unui atelier mecanic și birourilor administrative. Fațada corpului de birouri se evidențiază prin pereți cortină și placaje de alucobond în nuanță roșie, conferind un aspect contemporan și profesional. Această hală metalică este optimizată pentru activități comerciale și administrative, fiind un exemplu de construcție durabilă și estetică în Măgurele.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><strong>Hala metalica cu spațiu de depozitare și birouri – Magurele</strong></p><p>Din punct de vedere arhitectural, această hală metalică multifuncțională situată în Măgurele îmbină eficiența spațiilor de <strong>depozitare, prezentare și birouri</strong> într-un design modern și funcțional. Cu o <strong>suprafață desfășurată de 562 mp</strong>, clădirea oferă un spațiu de depozitare generos de 352 mp, iar restul suprafeței este alocat zonei de prezentare, unui atelier mecanic și birourilor administrative. Fațada corpului de birouri se evidențiază prin pereți cortină și placaje de alucobond în nuanță roșie, conferind un aspect contemporan și profesional. Această hală metalică este optimizată pentru activități comerciale și administrative, fiind un exemplu de construcție durabilă și estetică în Măgurele.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/10/1-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/2-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/3-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/5-hala-metalica-depozitare-birouri-Magurele-plan-etaj-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/4-hala-metalica-depozitare-birouri-Magurele-plan-parter-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/6-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/10-hala-metalica-depozitare-birouri-Magurele-e1730200296722-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/7-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/8-hala-metalica-depozitare-birouri-Magurele-1.jpg"
+   ]
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "PROIECTUL ANTERIOR",
+   "href": "https://www.arhon.ro/hala-depozitare-si-birouri-cluj/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "label": "PROIECTUL URMATOR",
+   "href": "https://www.arhon.ro/showroom-si-depozitare-saftica/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "label": "URMATORUL PROIECT",
+   "href": "https://www.arhon.ro/showroom-si-depozitare-saftica/"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 280,
+   "height": 112,
+   "top": 10,
+   "region": "header",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-hala-metalica-depozitare-birouri-Magurele-1-1024x637.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/1-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/05/proiect-hala-metalica-moderna-birouri-depozitare-scaled.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 637,
+   "top": 240,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/2-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/2-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/2-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1364,
+   "height": 886,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/3-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/3-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/3-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1620,
+   "height": 1044,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/6-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/6-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/6-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1333,
+   "height": 1000,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/10-hala-metalica-depozitare-birouri-Magurele-e1730200296722-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/10-hala-metalica-depozitare-birouri-Magurele-e1730200296722-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/10-hala-metalica-depozitare-birouri-Magurele-e1730200296722-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1135,
+   "height": 898,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/7-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/7-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/7-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1333,
+   "height": 1000,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/8-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/8-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/8-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1333,
+   "height": 1000,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/9-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/9-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/9-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1333,
+   "height": 1000,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/4-hala-metalica-depozitare-birouri-Magurele-plan-parter-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/4-hala-metalica-depozitare-birouri-Magurele-plan-parter-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/4-hala-metalica-depozitare-birouri-Magurele-plan-parter-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 922,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/5-hala-metalica-depozitare-birouri-Magurele-plan-etaj-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/5-hala-metalica-depozitare-birouri-Magurele-plan-etaj-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/5-hala-metalica-depozitare-birouri-Magurele-plan-etaj-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 922,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/1-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/1-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1510,
+   "height": 940,
+   "top": 865,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/2-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/2-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/2-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1364,
+   "height": 886,
+   "top": 865,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/3-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/3-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/3-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1620,
+   "height": 1044,
+   "top": 865,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/5-hala-metalica-depozitare-birouri-Magurele-plan-etaj-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/5-hala-metalica-depozitare-birouri-Magurele-plan-etaj-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/5-hala-metalica-depozitare-birouri-Magurele-plan-etaj-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 922,
+   "top": 1176,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/4-hala-metalica-depozitare-birouri-Magurele-plan-parter-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/4-hala-metalica-depozitare-birouri-Magurele-plan-parter-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/4-hala-metalica-depozitare-birouri-Magurele-plan-parter-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 922,
+   "top": 1176,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/6-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/6-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/6-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1333,
+   "height": 1000,
+   "top": 1176,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/10-hala-metalica-depozitare-birouri-Magurele-e1730200296722-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/10-hala-metalica-depozitare-birouri-Magurele-e1730200296722-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/10-hala-metalica-depozitare-birouri-Magurele-e1730200296722-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1135,
+   "height": 898,
+   "top": 1534,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/7-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/7-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/7-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1333,
+   "height": 1000,
+   "top": 1534,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/8-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/8-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/8-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1333,
+   "height": 1000,
+   "top": 1534,
+   "region": "content",
+   "context": "image-gallery"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/05/proiect-hala-metalica-moderna-birouri-depozitare-scaled.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/2-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/3-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/6-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/10-hala-metalica-depozitare-birouri-Magurele-e1730200296722-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/7-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/8-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/9-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/4-hala-metalica-depozitare-birouri-Magurele-plan-parter-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/5-hala-metalica-depozitare-birouri-Magurele-plan-etaj-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/1-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/2-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/3-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/5-hala-metalica-depozitare-birouri-Magurele-plan-etaj-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/4-hala-metalica-depozitare-birouri-Magurele-plan-parter-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/6-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/10-hala-metalica-depozitare-birouri-Magurele-e1730200296722-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/7-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/8-hala-metalica-depozitare-birouri-Magurele-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/hala-depozitare-si-birouri-cluj/",
+   "label": "PROIECTUL ANTERIOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/showroom-si-depozitare-saftica/",
+   "label": "PROIECTUL URMATOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/showroom-si-depozitare-saftica/",
+   "label": "URMATORUL PROIECT",
+   "region": "content"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 117
+}

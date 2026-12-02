@@ -1,0 +1,975 @@
+{
+ "url": "https://www.arhon.ro/hotel-si-spa-maramures/",
+ "slug": "hotel-si-spa-maramures",
+ "status": 200,
+ "title": "Hotel si spa Maramures – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/hotel-si-spa-maramures/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Hotel Spa Maramures"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "region": "header",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Hotel Spa Maramures"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "alt": "",
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "desktop"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/plan-situatie-hotel-spa-munte-maramures-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-munte-acoperis-a-arhitectura-traditionala.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-restaurant.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-interioara.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Casa-lemn.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-case-lemn.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Case-a-frame.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina-exterioara.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-exterioara-teren-multifunctional.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-ETAJ_page-0001-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-PARTER_page-0001-scaled-1.jpg"
+   ]
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Renovare și modernizare hotel în Maramureș – reconversie arhitecturală și extindere complex turistic (5.500 mp) Proiectul de renovare și modernizare a unui hotel abandonat din inima munților Maramureșului a presupus o intervenție complexă de reconversie arhitecturală, cu accent pe valorificarea identității locale și integrarea soluțiilor contemporane. Echipa noastră a păstrat și recondiționat elemente valoroase ale construcției existente, inclusiv caracterul autentic al fațadelor, reutilizând materiale și ornamente tradiționale, armonizate cu finisaje moderne și durabile. În acord cu specificul arhitecturii maramureșene, am propus un acoperiș în două ape, tip A, care marchează intrarea principală, precum și un corp nou dedicat funcțiunilor de relaxare, ce include piscină interioară și zonă spa. Pentru creșterea capacității de cazare, ansamblul a fost completat cu mai multe cabane din lemn, fiecare configurată funcțional cu living, chicinetă, unul sau două dormitoare și băi proprii, oferind un standard ridicat de confort. Suprafața construită totală a complexului a fost extinsă la aproximativ 5.500 mp, incluzând facilități precum piscină exterioară, locuri de joacă, teren de fotbal, foișoare, terase, parcări și spații verzi amenajate. Proiectul răspunde cerințelor actuale din domeniul turismului montan, punând accent pe sustenabilitate, experiență și integrarea în peisajul natural.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<section class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-(--header-height)\" dir=\"auto\" data-turn-id=\"b03b350c-9432-48b2-8792-a4dd17d42ce1\" data-testid=\"conversation-turn-7\" data-scroll-anchor=\"false\" data-turn=\"user\"></section><section class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto [content-visibility:auto] supports-[content-visibility:auto]:[contain-intrinsic-size:auto_100lvh] R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\" data-turn-id=\"request-WEB:6ef3c8eb-d593-402a-8ec9-6090b9c5aad1-3\" data-testid=\"conversation-turn-8\" data-scroll-anchor=\"false\" data-turn=\"assistant\"><div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"flex max-w-full flex-col gap-4 grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" dir=\"auto\" tabindex=\"0\" data-message-author-role=\"assistant\" data-message-id=\"32423dc6-7ee4-4d6f-8794-e89158d13f53\" data-message-model-slug=\"gpt-5-3\" data-turn-start-message=\"true\"><div class=\"flex w-full flex-col gap-1 empty:hidden\"><div class=\"markdown prose dark:prose-invert w-full wrap-break-word light markdown-new-styling\"><p data-start=\"0\" data-end=\"115\"><strong data-start=\"0\" data-end=\"115\">Renovare și modernizare hotel în Maramureș – reconversie arhitecturală și extindere complex turistic (5.500 mp)</strong></p><p data-start=\"117\" data-end=\"583\">Proiectul de renovare și modernizare a unui hotel abandonat din inima munților Maramureșului a presupus o intervenție complexă de reconversie arhitecturală, cu accent pe valorificarea identității locale și integrarea soluțiilor contemporane. Echipa noastră a păstrat și recondiționat elemente valoroase ale construcției existente, inclusiv caracterul autentic al fațadelor, reutilizând materiale și ornamente tradiționale, armonizate cu finisaje moderne și durabile.</p><p data-start=\"585\" data-end=\"1042\">În acord cu specificul arhitecturii maramureșene, am propus un acoperiș în două ape, tip A, care marchează intrarea principală, precum și un corp nou dedicat funcțiunilor de relaxare, ce include piscină interioară și zonă spa. Pentru creșterea capacității de cazare, ansamblul a fost completat cu mai multe cabane din lemn, fiecare configurată funcțional cu living, chicinetă, unul sau două dormitoare și băi proprii, oferind un standard ridicat de confort.</p><p data-start=\"1044\" data-end=\"1410\">Suprafața construită totală a complexului a fost extinsă la aproximativ 5.500 mp, incluzând facilități precum piscină exterioară, locuri de joacă, teren de fotbal, foișoare, terase, parcări și spații verzi amenajate. Proiectul răspunde cerințelor actuale din domeniul turismului montan, punând accent pe sustenabilitate, experiență și integrarea în peisajul natural.</p></div></div></div></div></div></div></section>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/plan-situatie-hotel-spa-munte-maramures-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-munte-acoperis-a-arhitectura-traditionala.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-restaurant.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-interioara.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Casa-lemn.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-case-lemn.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Case-a-frame.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina-exterioara.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-exterioara-teren-multifunctional.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-ETAJ_page-0001-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-PARTER_page-0001-scaled-1.jpg"
+   ]
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "PROIECTUL ANTERIOR",
+   "href": "https://www.arhon.ro/hotel-si-spa-maramures/#"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "label": "PROIECTUL URMATOR",
+   "href": "https://www.arhon.ro/hotel-si-spa-maramures/#"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "label": "URMATORUL PROIECT",
+   "href": "https://www.arhon.ro/loc-de-joaca-otopeni/"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 280,
+   "height": 112,
+   "top": 10,
+   "region": "header",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 1059,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-situatie-hotel-spa-munte-maramures-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-situatie-hotel-spa-munte-maramures-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-situatie-hotel-spa-munte-maramures-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1600,
+   "height": 900,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-munte-acoperis-a-arhitectura-traditionala.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-munte-acoperis-a-arhitectura-traditionala.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-munte-acoperis-a-arhitectura-traditionala.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-restaurant.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-restaurant.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-restaurant.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-interioara.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-interioara.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-interioara.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Casa-lemn.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Casa-lemn.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Casa-lemn.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-case-lemn.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-case-lemn.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-case-lemn.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Case-a-frame.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Case-a-frame.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Case-a-frame.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina-exterioara.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina-exterioara.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina-exterioara.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-exterioara-teren-multifunctional.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-exterioara-teren-multifunctional.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-exterioara-teren-multifunctional.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-ETAJ_page-0001-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-ETAJ_page-0001-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-ETAJ_page-0001-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1808,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-PARTER_page-0001-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-PARTER_page-0001-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-PARTER_page-0001-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1808,
+   "top": 146,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 2059,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-situatie-hotel-spa-munte-maramures-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-situatie-hotel-spa-munte-maramures-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-situatie-hotel-spa-munte-maramures-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1600,
+   "height": 900,
+   "top": 2059,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-munte-acoperis-a-arhitectura-traditionala.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-munte-acoperis-a-arhitectura-traditionala.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-munte-acoperis-a-arhitectura-traditionala.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 2772,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-restaurant.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-restaurant.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-restaurant.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 2772,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 3486,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-interioara.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-interioara.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-interioara.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 3486,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Casa-lemn.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Casa-lemn.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Casa-lemn.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 4199,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-case-lemn.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-case-lemn.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-case-lemn.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 4199,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Case-a-frame.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Case-a-frame.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Case-a-frame.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 4913,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina-exterioara.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina-exterioara.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina-exterioara.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 4913,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-exterioara-teren-multifunctional.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-exterioara-teren-multifunctional.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-exterioara-teren-multifunctional.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 1024,
+   "top": 5626,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-ETAJ_page-0001-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-ETAJ_page-0001-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-ETAJ_page-0001-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1808,
+   "top": 5626,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-PARTER_page-0001-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-PARTER_page-0001-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-PARTER_page-0001-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1808,
+   "top": 6340,
+   "region": "content",
+   "context": "image-gallery"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-situatie-hotel-spa-munte-maramures-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-munte-acoperis-a-arhitectura-traditionala.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-restaurant.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-interioara.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Casa-lemn.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-case-lemn.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Case-a-frame.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina-exterioara.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-exterioara-teren-multifunctional.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-ETAJ_page-0001-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-PARTER_page-0001-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-situatie-hotel-spa-munte-maramures-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-munte-acoperis-a-arhitectura-traditionala.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-restaurant.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-interioara.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Casa-lemn.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-case-lemn.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Case-a-frame.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Hotel-spa-Maramures-reabilitare-piscina-exterioara.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/04/Piscina-exterioara-teren-multifunctional.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-ETAJ_page-0001-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/PLAN-PARTER_page-0001-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/hotel-si-spa-maramures/#",
+   "label": "PROIECTUL ANTERIOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/hotel-si-spa-maramures/#",
+   "label": "PROIECTUL URMATOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/loc-de-joaca-otopeni/",
+   "label": "URMATORUL PROIECT",
+   "region": "content"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 199
+}

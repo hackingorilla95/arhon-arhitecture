@@ -1,0 +1,1007 @@
+{
+ "url": "https://www.arhon.ro/",
+ "slug": "home-root",
+ "status": 200,
+ "title": "ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Este simplu: tu vii cu un vis iar noi il materializam."
+  },
+  {
+   "level": 2,
+   "text": "Aici, la Arhon Arhitectura, dorim sa simplificam lucrurile pentru clientii nostri si ne angajam sa le oferim servicii de inalta calitate, accesibile, prietenoase si rapide, tinand cont de dorintele si bugetul lor."
+  },
+  {
+   "level": 2,
+   "text": "Ce iti oferim"
+  },
+  {
+   "level": 2,
+   "text": "Categorii de proiecte"
+  },
+  {
+   "level": 2,
+   "text": "Proiecte case"
+  },
+  {
+   "level": 2,
+   "text": "Proiecte rezidentiale"
+  },
+  {
+   "level": 2,
+   "text": "Proiecte hale"
+  },
+  {
+   "level": 2,
+   "text": "Proiecte horeca"
+  },
+  {
+   "level": 2,
+   "text": "Proiecte Recente"
+  },
+  {
+   "level": 3,
+   "text": "Case Pipera"
+  },
+  {
+   "level": 3,
+   "text": "Water Residence Germania"
+  },
+  {
+   "level": 3,
+   "text": "Hala depozitare si birouri Cernica"
+  },
+  {
+   "level": 3,
+   "text": "Duplex Ilfov"
+  },
+  {
+   "level": 3,
+   "text": "Hala metalica Ilfov"
+  },
+  {
+   "level": 3,
+   "text": "Complex case Voluntari"
+  },
+  {
+   "level": 3,
+   "text": "Ansamblu rezidential Bragadiru"
+  },
+  {
+   "level": 3,
+   "text": "Locuinte colective Islanda"
+  },
+  {
+   "level": 3,
+   "text": "Locuinta unifamiliala Valcea"
+  },
+  {
+   "level": 3,
+   "text": "Scoala Pipera"
+  },
+  {
+   "level": 3,
+   "text": "Hotel Spa Maramures"
+  },
+  {
+   "level": 3,
+   "text": "Showroom si depozitare Saftica"
+  },
+  {
+   "level": 3,
+   "text": "Cartier rezidential cu blocuri Islanda"
+  },
+  {
+   "level": 3,
+   "text": "Casa parter Ranca"
+  },
+  {
+   "level": 3,
+   "text": "Locuinta unifamiliala parter si mansarda"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "wpr-mega-menu",
+   "region": "header",
+   "text": "Acasa Despre noi Servicii Proiecte Preturi Legislatie Blog Contact",
+   "html": "\n\t\t\t\t\t<nav class=\"wpr-nav-menu-container wpr-mega-menu-container wpr-nav-menu-horizontal\" data-trigger=\"hover\"><ul id=\"menu-1-056ebe2\" class=\"wpr-nav-menu wpr-mega-menu\"><li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-1580 current_page_item menu-item-5699\" wpr-active-menu-item=\"\"><a href=\"https://www.arhon.ro/\" class=\"wpr-menu-item wpr-pointer-item wpr-active-menu-item menu-link\"><span>Acasa</span></a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5700\"><a href=\"https://www.arhon.ro/despre-noi-2/\" class=\"wpr-menu-item wpr-pointer-item menu-link\"><span>Despre noi</span></a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-5701\"><a aria-expanded=\"false\" href=\"https://www.arhon.ro/servicii/\" class=\"wpr-menu-item wpr-pointer-item menu-link\"><span>Servicii</span><i class=\"wpr-sub-icon fas\" aria-hidden=\"true\"></i></a>\n<ul class=\"sub-menu wpr-sub-menu\">\n\t<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5702\"><a href=\"https://www.arhon.ro/consultanta/\" class=\"wpr-sub-menu-item menu-link\"><span>Consultanta</span></a>\t</li><li class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-5704\"><a href=\"https://www.arhon.ro/etape-proiectare/\" class=\"wpr-sub-menu-item menu-link\"><span>Proiectare Generala</span></a>\t</li><li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5703\"><a href=\"https://www.arhon.ro/executie/\" class=\"wpr-sub-menu-item menu-link\"><span>Executie</span></a></li></ul>\n</li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-5705\"><a aria-expanded=\"false\" href=\"https://www.arhon.ro/proiecte-2/\" class=\"wpr-menu-item wpr-pointer-item menu-link\"><span>Proiecte</span><i class=\"wpr-sub-icon fas\" aria-hidden=\"true\"></i></a>\n<ul class=\"sub-menu wpr-sub-menu\">\n\t<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5706\"><a href=\"https://www.arhon.ro/rezidentiale/\" class=\"wpr-sub-menu-item menu-link\"><span>Rezidentiale</span></a>\t</li><li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5707\"><a href=\"https://www.arhon.ro/case/\" class=\"wpr-sub-menu-item menu-link\"><span>Case</span></a>\t</li><li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5708\"><a href=\"https://www.arhon.ro/turism-si-agrement/\" class=\"wpr-sub-menu-item menu-link\"><span>HoReca si agrement</span></a>\t</li><li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5709\"><a href=\"https://www.arhon.ro/industriale-administrative/\" class=\"wpr-sub-menu-item menu-link\"><span>Industriale administrative</span></a>\t</li><li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5710\"><a href=\"https://www.arhon.ro/scoli-si-gradinite/\" class=\"wpr-sub-menu-item menu-link\"><span>Scoli si gradinite</span></a></li></ul>\n</li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5711\"><a href=\"https://www.arhon.ro/preturi/\" class=\"wpr-menu-item wpr-pointer-item menu-link\"><span>Preturi</span></a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5712\"><a href=\"https://www.arhon.ro/legislatie/\" class=\"wpr-menu-item wpr-pointer-item menu-link\"><span>Legislatie</span></a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5713\"><a href=\"https://www.arhon.ro/blog/\" class=\"wpr-menu-item wpr-pointer-item menu-link\"><span>Blog</span></a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5714\"><a href=\"https://www.arhon.ro/contact/\" class=\"wpr-menu-item wpr-pointer-item menu-link\"><span>Contact</span></a></li>\n</ul></nav><nav class=\"wpr-mobile-nav-menu-container\"><div class=\"wpr-mobile-toggle-wrap\"><div class=\"wpr-mobile-toggle\"><span class=\"wpr-mobile-toggle-line\"></span><span class=\"wpr-mobile-toggle-line\"></span><span class=\"wpr-mobile-toggle-line\"></span></div></div><div class=\"wpr-mobile-mega-menu-wrap \" toggle-backface=\"\" style=\"width: 1440px; left: -241px;\"><ul id=\"mobile-menu-2-056ebe2\" class=\"wpr-mobile-nav-menu wpr-mobile-mega-menu\"><li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-1580 current_page_item menu-item-5699\"><a href=\"https://www.arhon.ro/\" class=\"wpr-mobile-menu-item wpr-active-menu-item menu-link\">Acasa</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5700\"><a href=\"https://www.arhon.ro/despre-noi-2/\" class=\"wpr-mobile-menu-item menu-link\">Despre noi</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-5701\"><a aria-expanded=\"false\" href=\"https://www.arhon.ro/servicii/\" class=\"wpr-mobile-menu-item menu-link\">Servicii<i class=\"wpr-mobile-sub-icon fas fa-caret-down\"></i></a>\n<ul class=\"sub-menu wpr-mobile-sub-menu\">\n\t<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5702\"><a href=\"https://www.arhon.ro/consultanta/\" class=\"wpr-mobile-sub-menu-item menu-link\">Consultanta</a>\t</li><li class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-5704\"><a href=\"https://www.arhon.ro/etape-proiectare/\" class=\"wpr-mobile-sub-menu-item menu-link\">Proiectare Generala</a>\t</li><li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5703\"><a href=\"https://www.arhon.ro/executie/\" class=\"wpr-mobile-sub-menu-item menu-link\">Executie</a></li></ul>\n</li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-5705\"><a aria-expanded=\"false\" href=\"https://www.arhon.ro/proiecte-2/\" class=\"wpr-mobile-menu-item menu-link\">Proiecte<i class=\"wpr-mobile-sub-icon fas fa-caret-down\"></i></a>\n<ul class=\"sub-menu wpr-mobile-sub-menu\">\n\t<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5706\"><a href=\"https://www.arhon.ro/rezidentiale/\" class=\"wpr-mobile-sub-menu-item menu-link\">Rezidentiale</a>\t</li><li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5707\"><a href=\"https://www.arhon.ro/case/\" class=\"wpr-mobile-sub-menu-item menu-link\">Case</a>\t</li><li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5708\"><a href=\"https://www.arhon.ro/turism-si-agrement/\" class=\"wpr-mobile-sub-menu-item menu-link\">HoReca si agrement</a>\t</li><li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5709\"><a href=\"https://www.arhon.ro/industriale-administrative/\" class=\"wpr-mobile-sub-menu-item menu-link\">Industriale administrative</a>\t</li><li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5710\"><a href=\"https://www.arhon.ro/scoli-si-gradinite/\" class=\"wpr-mobile-sub-menu-item menu-link\">Scoli si gradinite</a></li></ul>\n</li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5711\"><a href=\"https://www.arhon.ro/preturi/\" class=\"wpr-mobile-menu-item menu-link\">Preturi</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5712\"><a href=\"https://www.arhon.ro/legislatie/\" class=\"wpr-mobile-menu-item menu-link\">Legislatie</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5713\"><a href=\"https://www.arhon.ro/blog/\" class=\"wpr-mobile-menu-item menu-link\">Blog</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-5714\"><a href=\"https://www.arhon.ro/contact/\" class=\"wpr-mobile-menu-item menu-link\">Contact</a></li>\n</ul></div></nav>\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "header",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "text",
+   "region": "header",
+   "text": "Pentru a da viata ideilor tale",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p>Pentru a da viata ideilor tale</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-button",
+   "region": "header",
+   "text": "Contacteaza-ne",
+   "html": "\n\t\t\t\t\t\t\n\t\t\t\n\t\t\n\t\t<div class=\"wpr-button-wrap elementor-clearfix\">\n\t\t<a class=\"wpr-button wpr-button-effect wpr-button-none\" data-text=\"\" href=\"https://www.arhon.ro/contact/\">\n\t\t\t\n\t\t\t<span class=\"wpr-button-content\">\n\t\t\t\t\t\t\t\t\t<span class=\"wpr-button-text\">Contacteaza-ne</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</span>\n\t\t</a>\n\n\t\t\t\t</div>\n\t\n\t\n\t\t\t\t\t",
+   "buttons": [
+    {
+     "label": "Contacteaza-ne",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Este simplu: tu vii cu un vis iar noi il materializam."
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Aici, la Arhon Arhitectura, dorim sa simplificam lucrurile pentru clientii nostri si ne angajam sa le oferim servicii de inalta calitate, accesibile, prietenoase si rapide, tinand cont de dorintele si bugetul lor."
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "MISIUNEA NOASTRA",
+   "href": "https://www.arhon.ro/despre-noi-2/"
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Ce iti oferim"
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Noi ne ocupam de intregul proces de proiectare: de la planificare si concept, la desenele atent realizate, vizualizari 3D si randari foto realiste, la intocmirea documentatiei necesara pentru obtinerea Autorizatiei de Construire, fiind tot timpul alaturi de dumneavoastra pe intreaga durata a construirii.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p>Noi ne ocupam de intregul proces de proiectare: de la planificare si concept, la desenele atent realizate, vizualizari 3D si randari foto realiste, la intocmirea documentatiei necesara pentru obtinerea Autorizatiei de Construire, fiind tot timpul alaturi de dumneavoastra pe intreaga durata a construirii.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "SERVICIILE NOASTRE",
+   "href": "https://www.arhon.ro/servicii/"
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Categorii de proiecte"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "widget": "wpr-advanced-slider",
+   "items": [],
+   "text": "Proiecte case Mai multe Proiecte rezidentiale Mai multe Proiecte hale Mai multe Proiecte horeca Mai multe"
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Proiecte Recente"
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Definim spatiul cu eleganta si functionalitate, punand in fiecare proiect profesionalism si inovatie.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p>Definim spatiul cu eleganta si functionalitate, punand in fiecare proiect profesionalism si inovatie.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Case Pipera",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/proiecte-case-pipera/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/03/1-proiect-casa-moderna-parter-etaj-pipera-copy-scaled-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Case Pipera</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Water Residence Germania",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/water-residence-germania/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2026/04/Ansamblu-rezidential-blocuri-doua-etaje-moderne-1.png);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Water Residence Germania</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Imobil rezidential Constanta",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/imobil-rezidential-constanta/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-6-etaje-modern-balcoane-mari-Mamaia-1.png);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-description\">\n\t\t\t\t\t\t<p></p><p>Imobil rezidential Constanta</p><p></p>\t\n\t\t\t\t\t</div>\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Hala depozitare si birouri Cernica",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/hala-cu-spatiu-de-birouri-cernica/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/05/proiect-hala-metalica-moderna-birouri-depozitare-scaled-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Hala depozitare si birouri Cernica</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Duplex Ilfov",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/duplex-ilfov/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/05/1a-1-scaled-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Duplex Ilfov </span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Hala metalica Ilfov",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/hala-metalica-ilfov/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/03/hala-metalica-birouri-depozitare-moderna-ieftina-scaled-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Hala metalica Ilfov</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Complex case Voluntari",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/complex-case-voluntari/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/03/s4-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Complex case Voluntari</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Ansamblu rezidential Bragadiru",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/blocuri-bragadiru/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/03/Proiect-blocuri-moderne-Bragadiru-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Ansamblu rezidential Bragadiru</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Locuinte colective Islanda",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/ansamblu-de-blocuri-islanda/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/05/ddd-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Locuinte colective Islanda</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Locuinta unifamiliala Valcea",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/locuinta-unifamiliala-valcea/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/05/9-scaled-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Locuinta unifamiliala Valcea</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Locuinte unifamiliale Cluj",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/locuinte-unifamiliale-cluj/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/05/20-scaled-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-description\">\n\t\t\t\t\t\t<p></p><p>Locuinte unifamiliale Cluj</p><p></p>\t\n\t\t\t\t\t</div>\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Scoala Pipera",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/scoala-pipera/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/05/1-2-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Scoala Pipera</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Hotel Spa Maramures",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/hotel-si-spa-maramures/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/05/pensiune-munte-parter-doua-etaje-lemn-acoperis-a-spa-modern-bun-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Hotel Spa Maramures</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Showroom si depozitare Saftica",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/showroom-si-depozitare-saftica/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/05/1-3.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Showroom si depozitare Saftica</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Cartier rezidential cu blocuri Islanda",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/bloc-cu-doua-etaje-islanda/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/05/23-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Cartier rezidential cu blocuri Islanda</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Casa parter Ranca",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/casa-parter-ranca/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/05/1c-scaled-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Casa parter Ranca</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "wpr-promo-box",
+   "region": "content",
+   "text": "Locuinta unifamiliala parter si mansarda",
+   "html": "\n\t\t\t\t\t\n\t\t<div class=\"wpr-promo-box wpr-animation-wrap\">\n\n\t\t\t\t\t\t<a class=\"wpr-promo-box-link\" href=\"https://www.arhon.ro/locuinta-unifamiliala-parter-si-mansarda-pantelimon/\"></a>\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"wpr-promo-box-image\">\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-image wpr-bg-anim-zoom-in wpr-anim-timing-ease-default\" style=\"background-image:url(https://www.arhon.ro/wp-content/uploads/2024/05/1a-2-scaled-1.jpg);\"></div>\n\t\t\t\t\t<div class=\"wpr-promo-box-bg-overlay wpr-border-anim-jazz\"></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t<div class=\"wpr-promo-box-content\">\n\n\t\t\t\t\t\t\t\t<div class=\"wpr-promo-box-icon\">\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t<h3 class=\"wpr-promo-box-title\"><span>Locuinta unifamiliala parter si mansarda</span></h3>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</div>\n\n\t\t\t\t\t\t"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "Mai multe proiecte",
+   "href": "https://www.arhon.ro/proiecte-2/"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/03/7-1-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/03/7-1-scaled-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "header",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/03/casa-neagra-parter-moderna-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/03/casa-neagra-parter-moderna-scaled-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/23-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/23-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/proiect-hala-metalica-moderna-birouri-depozitare-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/proiect-hala-metalica-moderna-birouri-depozitare-scaled-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/pensiune-munte-parter-doua-etaje-lemn-acoperis-a-spa-modern-bun-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/pensiune-munte-parter-doua-etaje-lemn-acoperis-a-spa-modern-bun-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/03/1-proiect-casa-moderna-parter-etaj-pipera-copy-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/03/1-proiect-casa-moderna-parter-etaj-pipera-copy-scaled-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/Ansamblu-rezidential-blocuri-doua-etaje-moderne-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/Ansamblu-rezidential-blocuri-doua-etaje-moderne-1.png",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-6-etaje-modern-balcoane-mari-Mamaia-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-6-etaje-modern-balcoane-mari-Mamaia-1.png",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/proiect-hala-metalica-moderna-birouri-depozitare-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/proiect-hala-metalica-moderna-birouri-depozitare-scaled-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/1a-1-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/1a-1-scaled-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/03/hala-metalica-birouri-depozitare-moderna-ieftina-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/03/hala-metalica-birouri-depozitare-moderna-ieftina-scaled-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/03/s4-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/03/s4-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/03/Proiect-blocuri-moderne-Bragadiru-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/03/Proiect-blocuri-moderne-Bragadiru-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/ddd-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/ddd-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/9-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/9-scaled-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/20-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/20-scaled-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/1-2-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/1-2-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/pensiune-munte-parter-doua-etaje-lemn-acoperis-a-spa-modern-bun-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/pensiune-munte-parter-doua-etaje-lemn-acoperis-a-spa-modern-bun-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/1-3.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/1-3.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/23-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/23-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/1c-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/1c-scaled-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/05/1a-2-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/05/1a-2-scaled-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": null,
+   "height": null,
+   "top": null,
+   "region": "content",
+   "context": "background"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contacteaza-ne",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "MISIUNEA NOASTRA",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "SERVICIILE NOASTRE",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Mai multe",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Mai multe",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Mai multe",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "Mai multe",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-case-pipera/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/water-residence-germania/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/imobil-rezidential-constanta/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/hala-cu-spatiu-de-birouri-cernica/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/duplex-ilfov/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/hala-metalica-ilfov/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/complex-case-voluntari/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/blocuri-bragadiru/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/ansamblu-de-blocuri-islanda/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/locuinta-unifamiliala-valcea/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/locuinte-unifamiliale-cluj/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/scoala-pipera/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/hotel-si-spa-maramures/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/showroom-si-depozitare-saftica/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/bloc-cu-doua-etaje-islanda/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/casa-parter-ranca/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/locuinta-unifamiliala-parter-si-mansarda-pantelimon/",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Mai multe proiecte",
+   "region": "content"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 185
+}

@@ -1,0 +1,842 @@
+{
+ "url": "https://www.arhon.ro/blocuri-bragadiru/",
+ "slug": "blocuri-bragadiru",
+ "status": 200,
+ "title": "Blocuri Bragadiru – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/blocuri-bragadiru/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Ansamblu rezidential Bragadiru"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "region": "header",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Ansamblu rezidential Bragadiru"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1-1024x683.png",
+   "alt": "Ansamblu rezidențial modern Bragadiru – fațadă principală P+5",
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/10-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere.png"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/Blocuri-moderne-cinci-etaje-balustrada-sticla-bragadiru-bucuresti_page-0001-scaled-1-772x1024.jpg",
+   "alt": "",
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/Blocuri-moderne-cinci-etaje-balustrada-sticla-bragadiru-bucuresti_page-0001-scaled.jpg"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "desktop"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/03/3-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-3.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/03/2-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-2.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/13-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/plan-parter-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/plan-etaj-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/sectiune-bloc-modern-subsol-cinci-etaje-apartamente-doua-camere-trei-camere-1.jpg"
+   ],
+   "text": "Ansamblu rezidențial modern Bragadiru – fațadă principală P+5 Organizare urbană ansamblu rezidențial – circulații și spații verzi Bloc locuinte colective Bragadiru detaliu colt balcoane volumetrie moderna Acces imobil și amenajare peisageră – intrare bloc locuințe colective Plan parter Plan etaj Sectiune"
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Ansamblu rezidențial modern în Bragadiru, Ilfov – locuințe spațioase aproape de București Situat în orașul Bragadiru, județul Ilfov, acest ansamblu rezidențial modern reprezintă o alternativă echilibrată între dinamica urbană a Bucureștiului și liniștea vieții suburbane. Amplasamentul oferă acces rapid către capitală, beneficiind în același timp de un cadru rezidențial calm, ideal pentru familii. Proiectul a fost conceput ca răspuns la cererea tot mai mare de locuințe noi în zona metropolitană București, urmărind optimizarea raportului dintre densitate construită, spații verzi și confortul locuirii. Ansamblul este alcătuit din 6 blocuri de locuințe colective, cu regim de înălțime P+5E, însumând un total de 410 apartamente cu 1, 2, 3 și 4 camere. Concept urban: densitate controlată și calitate a vieții Principiul de bază al proiectului a fost crearea unor locuințe spațioase și bine orientate, fără a compromite suprafața spațiilor verzi și intimitatea locatarilor. Organizarea ansamblului permite o distribuție echilibrată între zonele construite și cele dedicate relaxării. Complexul beneficiază de: drumuri interioare generoase, dimensionate pentru trafic fluent; parcări organizate (interioare și exterioare); spații verzi amenajate peisager; alei pietonale și zone de promenadă. Facilități integrate pentru un stil de viață complet Ansamblul este gândit ca un ecosistem rezidențial complet, oferind locatarilor acces la multiple funcțiuni: piscină exterioară cu zonă de restaurant; locuri de joacă pentru copii; centru comercial integrat: supermarket, farmacie, afterschool; sală de fitness, cafenele și restaurante. Tipologii de clădiri și organizare funcțională Ansamblul include două tipuri de clădiri: Tip 1 Suprafață construită: aproximativ 1400 mp 3 scări de acces 78 apartamente (2, 3 și 4 camere) spații dedicate administrației Tip 2 Suprafață construită: aproximativ 835 mp 2 scări de acces 49 apartamente (2, 3 și 4 camere) spații pentru administrație Fiecare scară este echipată cu ascensor, asigurând acces facil la toate nivelurile. Soluții constructive și arhitecturale Structura de rezistență este realizată din beton armat, soluție optimă pentru clădiri colective, asigurând durabilitate și siguranță în exploatare. Din punct de vedere arhitectural, ansamblul se remarcă prin: terase generoase pentru toate apartamentele; vitraje ample, pentru lumină naturală optimă; relație directă interior–exterior; apartamente la parter cu grădini proprii. Terasele sunt tratate ca terase verzi, contribuind la: îmbunătățirea performanței termice; creșterea confortului la ultimul nivel; integrarea sustenabilă în context.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<h5 data-section-id=\"19bnrqk\" data-start=\"193\" data-end=\"288\"><img draggable=\"false\" role=\"img\" class=\"emoji\" alt=\"🏢\" src=\"https://s.w.org/images/core/emoji/17.0.2/svg/1f3e2.svg\"> Ansamblu rezidențial modern în Bragadiru, Ilfov – locuințe spațioase aproape de București</h5><p data-start=\"290\" data-end=\"599\">Situat în orașul Bragadiru, județul Ilfov, acest ansamblu rezidențial modern reprezintă o alternativă echilibrată între dinamica urbană a Bucureștiului și liniștea vieții suburbane. Amplasamentul oferă acces rapid către capitală, beneficiind în același timp de un cadru rezidențial calm, ideal pentru familii.&nbsp; Proiectul a fost conceput ca răspuns la cererea tot mai mare de locuințe noi în zona metropolitană București, urmărind optimizarea raportului dintre densitate construită, spații verzi și confortul locuirii. Ansamblul este alcătuit din 6 blocuri de locuințe colective, cu regim de înălțime P+5E, însumând un total de 410 apartamente cu 1, 2, 3 și 4 camere.</p><h5 data-section-id=\"l5g5b9\" data-start=\"963\" data-end=\"1025\"><img draggable=\"false\" role=\"img\" class=\"emoji\" alt=\"🌿\" src=\"https://s.w.org/images/core/emoji/17.0.2/svg/1f33f.svg\"> Concept urban: densitate controlată și calitate a vieții</h5><p data-start=\"1027\" data-end=\"1300\">Principiul de bază al proiectului a fost crearea unor locuințe spațioase și bine orientate, fără a compromite suprafața spațiilor verzi și intimitatea locatarilor. Organizarea ansamblului permite o distribuție echilibrată între zonele construite și cele dedicate relaxării. Complexul beneficiază de:</p><ul data-start=\"1328\" data-end=\"1517\"><li data-section-id=\"1bf0cob\" data-start=\"1328\" data-end=\"1394\">drumuri interioare generoase, dimensionate pentru trafic fluent;</li><li data-section-id=\"rboody\" data-start=\"1395\" data-end=\"1443\">parcări organizate (interioare și exterioare);</li><li data-section-id=\"aa7862\" data-start=\"1444\" data-end=\"1478\">spații verzi amenajate peisager;</li><li data-section-id=\"x289tw\" data-start=\"1479\" data-end=\"1517\">alei pietonale și zone de promenadă.</li></ul><h5 data-section-id=\"1vazzu2\" data-start=\"1524\" data-end=\"1583\"><img draggable=\"false\" role=\"img\" class=\"emoji\" alt=\"🏘️\" src=\"https://s.w.org/images/core/emoji/17.0.2/svg/1f3d8.svg\"> Facilități integrate pentru un stil de viață complet</h5><p data-start=\"1585\" data-end=\"1692\">Ansamblul este gândit ca un ecosistem rezidențial complet, oferind locatarilor acces la multiple funcțiuni:</p><ul data-start=\"1693\" data-end=\"1877\"><li data-section-id=\"1cm35f8\" data-start=\"1693\" data-end=\"1736\">piscină exterioară cu zonă de restaurant;</li><li data-section-id=\"uh5zyk\" data-start=\"1737\" data-end=\"1768\">locuri de joacă pentru copii;</li><li data-section-id=\"q5mfx2\" data-start=\"1769\" data-end=\"1833\">centru comercial integrat: supermarket, farmacie, afterschool;</li><li data-section-id=\"1gjjvct\" data-start=\"1834\" data-end=\"1877\">sală de fitness, cafenele și restaurante.</li></ul><h5 data-section-id=\"1s9tqyc\" data-start=\"1884\" data-end=\"1936\"><img draggable=\"false\" role=\"img\" class=\"emoji\" alt=\"🧱\" src=\"https://s.w.org/images/core/emoji/17.0.2/svg/1f9f1.svg\"> Tipologii de clădiri și organizare funcțională</h5><p data-start=\"1938\" data-end=\"1979\">Ansamblul include două tipuri de clădiri:</p><p data-start=\"1938\" data-end=\"1979\"><strong data-start=\"1981\" data-end=\"1990\">Tip 1</strong></p><ul data-start=\"1993\" data-end=\"2132\"><li data-section-id=\"q1rgom\" data-start=\"1993\" data-end=\"2038\">Suprafață construită: aproximativ 1400 mp</li><li data-section-id=\"17x2ocl\" data-start=\"2039\" data-end=\"2059\">3 scări de acces</li><li data-section-id=\"uhj4cy\" data-start=\"2060\" data-end=\"2097\">78 apartamente (2, 3 și 4 camere)</li><li data-section-id=\"66rbxe\" data-start=\"2098\" data-end=\"2132\">spații dedicate administrației</li></ul><p><strong style=\"font-size: 16px;\" data-start=\"2134\" data-end=\"2143\">Tip 2</strong></p><ul data-start=\"2146\" data-end=\"2281\"><li data-section-id=\"nqthpp\" data-start=\"2146\" data-end=\"2190\">Suprafață construită: aproximativ 835 mp</li><li data-section-id=\"9pvztw\" data-start=\"2191\" data-end=\"2211\">2 scări de acces</li><li data-section-id=\"1d61i7k\" data-start=\"2212\" data-end=\"2249\">49 apartamente (2, 3 și 4 camere)</li><li data-section-id=\"8qp2e4\" data-start=\"2250\" data-end=\"2281\">spații pentru administrație</li></ul><p>Fiecare scară este echipată cu ascensor, asigurând acces facil la toate nivelurile.</p><h5 data-section-id=\"9g4ivv\" data-start=\"2373\" data-end=\"2417\"><img draggable=\"false\" role=\"img\" class=\"emoji\" alt=\"🏗️\" src=\"https://s.w.org/images/core/emoji/17.0.2/svg/1f3d7.svg\"> Soluții constructive și arhitecturale</h5><p data-start=\"2419\" data-end=\"2566\">Structura de rezistență este realizată din beton armat, soluție optimă pentru clădiri colective, asigurând durabilitate și siguranță în exploatare. Din punct de vedere arhitectural, ansamblul se remarcă prin:</p><ul data-start=\"2629\" data-end=\"2804\"><li data-section-id=\"kek4mm\" data-start=\"2629\" data-end=\"2675\">terase generoase pentru toate apartamentele;</li><li data-section-id=\"1yynvob\" data-start=\"2676\" data-end=\"2723\">vitraje ample, pentru lumină naturală optimă;</li><li data-section-id=\"q6ow8p\" data-start=\"2724\" data-end=\"2760\">relație directă interior–exterior;</li><li data-section-id=\"15okiby\" data-start=\"2761\" data-end=\"2804\">apartamente la parter cu grădini proprii.</li></ul><p>Terasele sunt tratate ca <strong style=\"font-size: 16px;\" data-start=\"2831\" data-end=\"2847\">terase verzi</strong><span style=\"font-size: 16px;\">, contribuind la:</span></p><ul data-start=\"2865\" data-end=\"2981\"><li data-section-id=\"e1syoh\" data-start=\"2865\" data-end=\"2902\">îmbunătățirea performanței termice;</li><li data-section-id=\"6j5tec\" data-start=\"2903\" data-end=\"2944\">creșterea confortului la ultimul nivel;</li><li data-section-id=\"wy1z4y\" data-start=\"2945\" data-end=\"2981\">integrarea sustenabilă în context.</li></ul><p data-start=\"3408\" data-end=\"3560\">&nbsp;</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/03/3-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-3.png",
+    "https://www.arhon.ro/wp-content/uploads/2026/03/2-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-2.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/13-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/plan-parter-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/plan-etaj-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/10/sectiune-bloc-modern-subsol-cinci-etaje-apartamente-doua-camere-trei-camere-1.jpg"
+   ],
+   "text": "Ansamblu rezidențial modern Bragadiru – fațadă principală P+5 Organizare urbană ansamblu rezidențial – circulații și spații verzi Bloc locuinte colective Bragadiru detaliu colt balcoane volumetrie moderna Acces imobil și amenajare peisageră – intrare bloc locuințe colective Plan parter Plan etaj Sectiune"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "PROIECTUL ANTERIOR",
+   "href": "https://www.arhon.ro/ansamblu-locuinte-colective-islanda/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "label": "PROIECTUL URMATOR",
+   "href": "https://www.arhon.ro/ansamblu-rezidential-tunari/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "label": "URMATORUL PROIECT",
+   "href": "https://www.arhon.ro/ansamblu-rezidential-tunari/"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 280,
+   "height": 112,
+   "top": 10,
+   "region": "header",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1-1024x683.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/10-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere.png",
+   "alt": "Ansamblu rezidențial modern Bragadiru – fațadă principală P+5",
+   "caption": null,
+   "width": 1024,
+   "height": 683,
+   "top": 250,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/Blocuri-moderne-cinci-etaje-balustrada-sticla-bragadiru-bucuresti_page-0001-scaled-1-772x1024.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/Blocuri-moderne-cinci-etaje-balustrada-sticla-bragadiru-bucuresti_page-0001-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/Blocuri-moderne-cinci-etaje-balustrada-sticla-bragadiru-bucuresti_page-0001-scaled.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 772,
+   "height": 1024,
+   "top": 805,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "alt": "Ansamblu rezidențial modern Bragadiru – fațadă principală P+5",
+   "caption": "Ansamblu rezidențial modern Bragadiru – fațadă principală P+5",
+   "width": 1536,
+   "height": 1024,
+   "top": 4,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/03/3-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-3.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/03/3-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-3.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/03/3-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-3.png",
+   "alt": "",
+   "caption": "Organizare urbană ansamblu rezidențial – circulații și spații verzi",
+   "width": 1086,
+   "height": 1024,
+   "top": 4,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/03/2-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-2.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/03/2-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-2.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/03/2-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-2.png",
+   "alt": "bloc locuinte colective Bragadiru detaliu fatada balcoane moderne P+5",
+   "caption": "Bloc locuinte colective Bragadiru detaliu colt balcoane volumetrie moderna",
+   "width": 1536,
+   "height": 1024,
+   "top": 4,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/13-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/13-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/13-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "alt": "",
+   "caption": "Acces imobil și amenajare peisageră – intrare bloc locuințe colective",
+   "width": 2048,
+   "height": 1152,
+   "top": 4,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-parter-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-parter-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-parter-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "alt": "",
+   "caption": "Plan parter",
+   "width": 2471,
+   "height": 902,
+   "top": 4,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-etaj-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-etaj-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-etaj-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "alt": "",
+   "caption": "Plan etaj",
+   "width": 2384,
+   "height": 855,
+   "top": 4,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/sectiune-bloc-modern-subsol-cinci-etaje-apartamente-doua-camere-trei-camere-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/sectiune-bloc-modern-subsol-cinci-etaje-apartamente-doua-camere-trei-camere-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/sectiune-bloc-modern-subsol-cinci-etaje-apartamente-doua-camere-trei-camere-1.jpg",
+   "alt": "",
+   "caption": "Sectiune",
+   "width": 1089,
+   "height": 985,
+   "top": 4,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f3e2.svg",
+   "largest": "https://s.w.org/images/core/emoji/17.0.2/svg/1f3e2.svg",
+   "original": null,
+   "alt": "🏢",
+   "caption": null,
+   "width": 150,
+   "height": 150,
+   "top": 250,
+   "region": "content",
+   "context": "text-editor"
+  },
+  {
+   "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f33f.svg",
+   "largest": "https://s.w.org/images/core/emoji/17.0.2/svg/1f33f.svg",
+   "original": null,
+   "alt": "🌿",
+   "caption": null,
+   "width": 150,
+   "height": 150,
+   "top": 690,
+   "region": "content",
+   "context": "text-editor"
+  },
+  {
+   "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f3d8.svg",
+   "largest": "https://s.w.org/images/core/emoji/17.0.2/svg/1f3d8.svg",
+   "original": null,
+   "alt": "🏘️",
+   "caption": null,
+   "width": 150,
+   "height": 150,
+   "top": 1031,
+   "region": "content",
+   "context": "text-editor"
+  },
+  {
+   "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f9f1.svg",
+   "largest": "https://s.w.org/images/core/emoji/17.0.2/svg/1f9f1.svg",
+   "original": null,
+   "alt": "🧱",
+   "caption": null,
+   "width": 150,
+   "height": 150,
+   "top": 1297,
+   "region": "content",
+   "context": "text-editor"
+  },
+  {
+   "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f3d7.svg",
+   "largest": "https://s.w.org/images/core/emoji/17.0.2/svg/1f3d7.svg",
+   "original": null,
+   "alt": "🏗️",
+   "caption": null,
+   "width": 150,
+   "height": 150,
+   "top": 1711,
+   "region": "content",
+   "context": "text-editor"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "alt": "Ansamblu rezidențial modern Bragadiru – fațadă principală P+5",
+   "caption": "Ansamblu rezidențial modern Bragadiru – fațadă principală P+5",
+   "width": 1536,
+   "height": 1024,
+   "top": 2235,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/03/3-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-3.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/03/3-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-3.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/03/3-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-3.png",
+   "alt": "",
+   "caption": "Organizare urbană ansamblu rezidențial – circulații și spații verzi",
+   "width": 1086,
+   "height": 1024,
+   "top": 2235,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2026/03/2-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-2.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2026/03/2-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-2.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2026/03/2-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-2.png",
+   "alt": "bloc locuinte colective Bragadiru detaliu fatada balcoane moderne P+5",
+   "caption": "Bloc locuinte colective Bragadiru detaliu colt balcoane volumetrie moderna",
+   "width": 1536,
+   "height": 1024,
+   "top": 2793,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/13-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/13-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/13-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "alt": "",
+   "caption": "Acces imobil și amenajare peisageră – intrare bloc locuințe colective",
+   "width": 2048,
+   "height": 1152,
+   "top": 2793,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-parter-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-parter-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-parter-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "alt": "",
+   "caption": "Plan parter",
+   "width": 2471,
+   "height": 902,
+   "top": 3197,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-etaj-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-etaj-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-etaj-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "alt": "",
+   "caption": "Plan etaj",
+   "width": 2384,
+   "height": 855,
+   "top": 3197,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/sectiune-bloc-modern-subsol-cinci-etaje-apartamente-doua-camere-trei-camere-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/sectiune-bloc-modern-subsol-cinci-etaje-apartamente-doua-camere-trei-camere-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/sectiune-bloc-modern-subsol-cinci-etaje-apartamente-doua-camere-trei-camere-1.jpg",
+   "alt": "",
+   "caption": "Sectiune",
+   "width": 1089,
+   "height": 985,
+   "top": 3434,
+   "region": "content",
+   "context": "image-gallery"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/10-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/Blocuri-moderne-cinci-etaje-balustrada-sticla-bragadiru-bucuresti_page-0001-scaled.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/03/3-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-3.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/03/2-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-2.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/13-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-parter-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-etaj-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/sectiune-bloc-modern-subsol-cinci-etaje-apartamente-doua-camere-trei-camere-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/03/1-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/03/3-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-3.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2026/03/2-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-2.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/13-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-parter-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/plan-etaj-bloc-modern-apartamente-doua-camere-trei-camere-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/sectiune-bloc-modern-subsol-cinci-etaje-apartamente-doua-camere-trei-camere-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/ansamblu-locuinte-colective-islanda/",
+   "label": "PROIECTUL ANTERIOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/ansamblu-rezidential-tunari/",
+   "label": "PROIECTUL URMATOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/ansamblu-rezidential-tunari/",
+   "label": "URMATORUL PROIECT",
+   "region": "content"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 452
+}

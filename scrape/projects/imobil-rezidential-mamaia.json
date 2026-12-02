@@ -1,0 +1,91 @@
+{
+ "slug": "imobil-rezidential-mamaia",
+ "oldSlug": "imobil-rezidential-constanta",
+ "oldUrl": "https://www.arhon.ro/imobil-rezidential-constanta/",
+ "title": "Imobil rezidențial Mamaia",
+ "oldTitle": "Imobil rezidential Constanta",
+ "category": "rezidentiale",
+ "location": "Mamaia, Constanța",
+ "country": "RO",
+ "featuredRank": 2,
+ "data": {},
+ "issue": null,
+ "descriptionMd": "#### Bloc rezidențial premium Mamaia – Arhitectură contemporană cu balcoane curbe și terase verzi\n\n**Proiect rezidențial cu șapte niveluri situat în Mamaia, pe litoralul românesc**, conceput ca un reper arhitectural contemporan, care îmbină fluiditatea formelor organice cu funcționalitatea specifică locuirii urbane moderne. Clădirea se remarcă prin volumetria curbată și prin balcoanele ample, inspirate de dinamica valurilor, element definitoriu pentru identitatea sa vizuală.\n\n######  Funcționalitate și organizare spațială\n\nClădirea este structurată pe:\n\n-   **Subsol** – parcare și spații tehnice\n    \n-   **Parter** – lobby generos, zonă de corespondență, spațiu de așteptare, casa scării, ascensor și două spații comerciale\n    \n\n-   **Etaje curente** – apartamente cu două și trei camere, optim compartimentate pentru eficiență și confort\n    \n\nAccesul principal este evidențiat printr-un spațiu vitrat amplu, care oferă transparență și deschidere către spațiul urban.\n\nBalcoanele sunt concepute ca extensii funcționale ale spațiului interior, configurate pentru a integra zone de relaxare, mobilier outdoor și vegetație controlată, contribuind la un ambient premium și la creșterea valorii imobiliare.\n\nDin perspectivă urbanistică, imobilul este integrat coerent în frontul stradal, menținând proporții echilibrate și o relație clară între spațiul public (trotuar, acces pietonal, zone plantate) și zona privată a locuințelor.",
+ "descriptionText": "Bloc rezidențial premium Mamaia – Arhitectură contemporană cu balcoane curbe și terase verzi Proiect rezidențial cu șapte niveluri situat în Mamaia, pe litoralul românesc, conceput ca un reper arhitectural contemporan, care îmbină fluiditatea formelor organice cu funcționalitatea specifică locuirii urbane moderne. Clădirea se remarcă prin volumetria curbată și prin balcoanele ample, inspirate de dinamica valurilor, element definitoriu pentru identitatea sa vizuală. Funcționalitate și organizare spațială Clădirea este structurată pe: Subsol – parcare și spații tehnice Parter – lobby generos, zonă de corespondență, spațiu de așteptare, casa scării, ascensor și două spații comerciale Etaje curente – apartamente cu două și trei camere, optim compartimentate pentru eficiență și confort Accesul principal este evidențiat printr-un spațiu vitrat amplu, care oferă transparență și deschidere către spațiul urban. Balcoanele sunt concepute ca extensii funcționale ale spațiului interior, configurate pentru a integra zone de relaxare, mobilier outdoor și vegetație controlată, contribuind la un ambient premium și la creșterea valorii imobiliare. Din perspectivă urbanistică, imobilul este integrat coerent în frontul stradal, menținând proporții echilibrate și o relație clară între spațiul public (trotuar, acces pietonal, zone plantate) și zona privată a locuințelor.",
+ "images": [
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/05/bloc-cu-6-etaje-modern-balcoane-mari-Mamaia.jpg",
+   "file": "imobil-rezidential-constanta/bloc-cu-6-etaje-modern-balcoane-mari-Mamaia.jpg",
+   "width": 1064,
+   "height": 1080,
+   "kind": "render",
+   "flags": [
+    "low-res",
+    "render"
+   ],
+   "alt": "Bloc modern cu fațade fluide și balcoane generoase cu parapet din sticlă"
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2026/04/bloc-cu-6-etaje-modern-balcoane-mari-Mamaia-2.png",
+   "file": "imobil-rezidential-constanta/bloc-cu-6-etaje-modern-balcoane-mari-Mamaia-2.png",
+   "width": 1536,
+   "height": 1024,
+   "kind": "render",
+   "flags": [
+    "low-res",
+    "render",
+    "ai-size-suspect"
+   ],
+   "alt": "Bloc modern cu fațade fluide și balcoane generoase cu parapet din sticlă 6 etaje"
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/lobby-design-3.jpg",
+   "file": "imobil-rezidential-constanta/lobby-design-3.jpg",
+   "width": 564,
+   "height": 376,
+   "kind": "unknown",
+   "flags": [
+    "low-res"
+   ],
+   "alt": ""
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2026/04/interior-modern-perete-sticla.png",
+   "file": "imobil-rezidential-constanta/interior-modern-perete-sticla.png",
+   "width": 1536,
+   "height": 1024,
+   "kind": "render",
+   "flags": [
+    "low-res",
+    "render",
+    "ai-size-suspect"
+   ],
+   "alt": "Living open space modern cu perete sticla"
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2026/04/dormitor-modern-apartament.png",
+   "file": "imobil-rezidential-constanta/dormitor-modern-apartament.png",
+   "width": 1536,
+   "height": 1024,
+   "kind": "render",
+   "flags": [
+    "low-res",
+    "render",
+    "ai-size-suspect"
+   ],
+   "alt": "Dormitor apartament stil minimalist"
+  },
+  {
+   "sourceUrl": "https://www.arhon.ro/wp-content/uploads/2024/10/lobby-design-1-1.jpg",
+   "file": "imobil-rezidential-constanta/lobby-design-1-1.jpg",
+   "width": 564,
+   "height": 337,
+   "kind": "unknown",
+   "flags": [
+    "low-res"
+   ],
+   "alt": ""
+  }
+ ],
+ "cover": "imobil-rezidential-constanta/bloc-cu-6-etaje-modern-balcoane-mari-Mamaia.jpg"
+}

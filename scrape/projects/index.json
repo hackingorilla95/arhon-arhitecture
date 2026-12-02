@@ -1,0 +1,698 @@
+[
+ {
+  "slug": "case-pipera",
+  "oldSlug": "proiecte-case-pipera",
+  "title": "Case Pipera",
+  "category": "case",
+  "location": "Pipera, Ilfov",
+  "country": "RO",
+  "featuredRank": 0,
+  "cover": "case/proiect-casa-parter-etaj-moderna6-1.jpg",
+  "images": 6,
+  "data": {
+   "areaGross": 180,
+   "areaBuilt": 90,
+   "floors": "P+1"
+  },
+  "issue": null
+ },
+ {
+  "slug": "water-residence-koln",
+  "oldSlug": "water-residence-germania",
+  "title": "Water Residence",
+  "category": "rezidentiale",
+  "location": "Köln, Germania",
+  "country": "DE",
+  "featuredRank": 1,
+  "cover": "water-residence-germania/9-ansamblu-blocuri-doua-etaje-moderne-parcare-locuri-joaca-perspectiva-1.jpg",
+  "images": 8,
+  "data": {
+   "floors": "P+2",
+   "structure": "Beton armat",
+   "units": 35
+  },
+  "issue": null
+ },
+ {
+  "slug": "imobil-rezidential-mamaia",
+  "oldSlug": "imobil-rezidential-constanta",
+  "title": "Imobil rezidențial Mamaia",
+  "category": "rezidentiale",
+  "location": "Mamaia, Constanța",
+  "country": "RO",
+  "featuredRank": 2,
+  "cover": "imobil-rezidential-constanta/bloc-cu-6-etaje-modern-balcoane-mari-Mamaia.jpg",
+  "images": 6,
+  "data": {},
+  "issue": null
+ },
+ {
+  "slug": "hala-depozitare-birouri-cernica",
+  "oldSlug": "hala-cu-spatiu-de-birouri-cernica",
+  "title": "Hală depozitare și birouri Cernica",
+  "category": "industriale",
+  "location": "Cernica, Ilfov",
+  "country": "RO",
+  "featuredRank": 3,
+  "cover": "hala-cu-spatiu-de-birouri-cernica/proiect-hala-metalica-moderna-birouri-depozitare.jpg",
+  "images": 5,
+  "data": {
+   "areaGross": 580,
+   "areaBuilt": 505,
+   "structure": "Structură metalică"
+  },
+  "issue": null
+ },
+ {
+  "slug": "duplex-ilfov",
+  "oldSlug": "duplex-ilfov",
+  "title": "Duplex Ilfov",
+  "category": "case",
+  "location": "Ilfov",
+  "country": "RO",
+  "featuredRank": 4,
+  "cover": "duplex-ilfov/1-duplex-parter-un-etaj-acoperis-sarpanta-structura-metalica-usoara.jpg",
+  "images": 7,
+  "data": {
+   "structure": "Structură metalică"
+  },
+  "issue": "Titlul H1 de pe pagină are greșeala „Dulpex”."
+ },
+ {
+  "slug": "hala-metalica-otopeni",
+  "oldSlug": "hala-metalica-ilfov",
+  "title": "Hală metalică Otopeni",
+  "category": "industriale",
+  "location": "Otopeni, Ilfov",
+  "country": "RO",
+  "featuredRank": 5,
+  "cover": "hala-metalica-ilfov/hala-metalica-birouri-depozitare-moderna-ieftina-1.jpg",
+  "images": 3,
+  "data": {
+   "areaGross": 580,
+   "areaBuilt": 505,
+   "structure": "Structură metalică"
+  },
+  "issue": null
+ },
+ {
+  "slug": "complex-case-voluntari",
+  "oldSlug": "complex-case-voluntari",
+  "title": "Complex case Voluntari",
+  "category": "case",
+  "location": "Voluntari, Ilfov",
+  "country": "RO",
+  "featuredRank": 6,
+  "cover": "acasa-2/s4-1.jpg",
+  "images": 3,
+  "data": {
+   "areaGross": 200,
+   "floors": "P+1"
+  },
+  "issue": null
+ },
+ {
+  "slug": "ansamblu-rezidential-bragadiru",
+  "oldSlug": "blocuri-bragadiru",
+  "title": "Ansamblu rezidențial Bragadiru",
+  "category": "rezidentiale",
+  "location": "Bragadiru, Ilfov",
+  "country": "RO",
+  "featuredRank": 7,
+  "cover": "acasa-2/10-proiecte-blocuri-moderne-cinci-etaje-subsol-apartamente-doua-camere-trei-camere-1.png",
+  "images": 14,
+  "data": {
+   "floors": "P+5E",
+   "structure": "Beton armat",
+   "units": 410
+  },
+  "issue": null
+ },
+ {
+  "slug": "locuinte-colective-islanda",
+  "oldSlug": "ansamblu-de-blocuri-islanda",
+  "title": "Locuințe colective Islanda",
+  "category": "rezidentiale",
+  "location": "Islanda",
+  "country": "IS",
+  "featuredRank": 8,
+  "cover": "ansamblu-de-blocuri-islanda/Bloc-P1-modern-Islanda.png",
+  "images": 7,
+  "data": {
+   "areaBuilt": 340,
+   "floors": "P+1",
+   "structure": "Structură metalică ușoară",
+   "units": 14,
+   "systems": [
+    "geotermal"
+   ]
+  },
+  "issue": null
+ },
+ {
+  "slug": "casa-de-vacanta-valcea",
+  "oldSlug": "locuinta-unifamiliala-valcea",
+  "title": "Casă de vacanță Vâlcea",
+  "category": "case",
+  "location": "Vâlcea",
+  "country": "RO",
+  "featuredRank": 9,
+  "cover": "locuinta-unifamiliala-valcea/2-casa-moderna-munte-lemn-panouri-sandwich-negre-2.jpg",
+  "images": 5,
+  "data": {
+   "floors": "P",
+   "structure": "Structură metalică"
+  },
+  "issue": null
+ },
+ {
+  "slug": "locuinte-unifamiliale-cluj",
+  "oldSlug": "locuinte-unifamiliale-cluj",
+  "title": "Locuințe unifamiliale Cluj",
+  "category": "case",
+  "location": "Cluj",
+  "country": "RO",
+  "featuredRank": 10,
+  "cover": "locuinte-unifamiliale-cluj/1-casa-moderna-cubica-parter-etaj-terasa-Cluj.jpg",
+  "images": 6,
+  "data": {
+   "areaGross": 176,
+   "floors": "P+1"
+  },
+  "issue": null
+ },
+ {
+  "slug": "scoala-pipera",
+  "oldSlug": "scoala-pipera",
+  "title": "Școala Pipera",
+  "category": "scoli",
+  "location": "Pipera, Ilfov",
+  "country": "RO",
+  "featuredRank": 11,
+  "cover": "acasa-2/1-2-1.jpg",
+  "images": 5,
+  "data": {},
+  "issue": null
+ },
+ {
+  "slug": "hotel-spa-maramures",
+  "oldSlug": "hotel-si-spa-maramures",
+  "title": "Hotel & Spa Maramureș",
+  "category": "horeca",
+  "location": "Maramureș",
+  "country": "RO",
+  "featuredRank": 12,
+  "cover": "hotel-si-spa-maramures/plan-situatie-hotel-spa-munte-maramures-1.jpg",
+  "images": 13,
+  "data": {
+   "areaGross": "≈ 5.500"
+  },
+  "issue": null
+ },
+ {
+  "slug": "showroom-depozitare-saftica",
+  "oldSlug": "showroom-si-depozitare-saftica",
+  "title": "Showroom și depozitare Săftica",
+  "category": "industriale",
+  "location": "Săftica, Ilfov",
+  "country": "RO",
+  "featuredRank": 13,
+  "cover": "showroom-si-depozitare-saftica/3-hala-metalica-showroom-depozitare-birouri-moderna-alucobond-plan-2.jpg",
+  "images": 3,
+  "data": {
+   "areaGross": 590,
+   "areaBuilt": 500,
+   "structure": "Structură metalică"
+  },
+  "issue": null
+ },
+ {
+  "slug": "bloc-p2-reykjavik",
+  "oldSlug": "bloc-cu-doua-etaje-islanda",
+  "title": "Cartier rezidențial cu blocuri, Islanda",
+  "category": "rezidentiale",
+  "location": "lângă Reykjavík, Islanda",
+  "country": "IS",
+  "featuredRank": 14,
+  "cover": "bloc-cu-doua-etaje-islanda/bloc-cu-doua-etaje-balustrada-sticla-Isalanda-4.png",
+  "images": 3,
+  "data": {
+   "areaGross": 1500,
+   "floors": "P+2",
+   "structure": "Structură metalică ușoară",
+   "units": 23,
+   "systems": [
+    "geotermal"
+   ]
+  },
+  "issue": null
+ },
+ {
+  "slug": "casa-parter-ranca",
+  "oldSlug": "casa-parter-ranca",
+  "title": "Casă parter Rânca",
+  "category": "case",
+  "location": "Rânca, Gorj",
+  "country": "RO",
+  "featuredRank": 15,
+  "cover": "casa-parter-ranca/1-casa-mica-traditionala-parter-acoperis-terasa-acoperita-1.jpg",
+  "images": 4,
+  "data": {
+   "areaBuilt": 70,
+   "structure": "Structură metalică"
+  },
+  "issue": null
+ },
+ {
+  "slug": "casa-pm-pantelimon",
+  "oldSlug": "locuinta-unifamiliala-parter-si-mansarda-pantelimon",
+  "title": "Locuință unifamilială P+M Pantelimon",
+  "category": "case",
+  "location": "Pantelimon, Ilfov",
+  "country": "RO",
+  "featuredRank": 16,
+  "cover": "locuinta-unifamiliala-parter-si-mansarda-pantelimon/1a-2.jpg",
+  "images": 6,
+  "data": {
+   "areaGross": 142,
+   "floors": "P+M",
+   "structure": "Structură metalică"
+  },
+  "issue": null
+ },
+ {
+  "slug": "ansamblu-rezidential-reykjavik",
+  "oldSlug": "ansamblu-blocuri-cu-doua-etaje-structura-metalica-islanda",
+  "title": "Ansamblu rezidențial Reykjavík",
+  "category": "rezidentiale",
+  "location": "Reykjavík, Islanda",
+  "country": "IS",
+  "featuredRank": -1,
+  "cover": "ansamblu-blocuri-cu-doua-etaje-structura-metalica-islanda/7-blocuri-un-etaj-islanda-executie-1.jpg",
+  "images": 10,
+  "data": {
+   "floors": "P+1 și P+2",
+   "structure": "Structură metalică",
+   "units": "15 și 23 / corp",
+   "status": "Finalizat"
+  },
+  "issue": null
+ },
+ {
+  "slug": "blocuri-14-apartamente-islanda",
+  "oldSlug": "ansamblu-locuinte-colective-islanda",
+  "title": "Blocuri cu 14 apartamente, Islanda",
+  "category": "rezidentiale",
+  "location": "lângă Reykjavík, Islanda",
+  "country": "IS",
+  "featuredRank": -1,
+  "cover": "ansamblu-locuinte-colective-islanda/1-bloc-locuinte-sociale-un-etaj-islanda.jpg",
+  "images": 11,
+  "data": {
+   "areaBuilt": 340,
+   "structure": "Structură metalică ușoară",
+   "units": 14
+  },
+  "issue": "Titlu identic cu /ansamblu-de-blocuri-islanda/ („Locuinte colective Islanda”), proiect diferit (blocuri cu 14 apartamente)."
+ },
+ {
+  "slug": "ansamblu-rezidential-tunari",
+  "oldSlug": "ansamblu-rezidential-tunari",
+  "title": "Ansamblu rezidențial Tunari",
+  "category": "rezidentiale",
+  "location": "Tunari, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "ansamblu-rezidential-tunari/1-ansamblu-rezidential-case-parter-etaj-terasa.jpg",
+  "images": 7,
+  "data": {
+   "areaBuilt": 181,
+   "floors": "P+1"
+  },
+  "issue": null
+ },
+ {
+  "slug": "viitorului-residence",
+  "oldSlug": "viitorului-residence",
+  "title": "Viitorului Residence",
+  "category": "rezidentiale",
+  "location": "București",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "viitorului-residence/4-Bloc-modern-5-etaje-blacoane-mari-plan-Viitorului-1.jpg",
+  "images": 4,
+  "data": {
+   "areaBuilt": 1200,
+   "structure": "Beton armat"
+  },
+  "issue": null
+ },
+ {
+  "slug": "casa-bedburg",
+  "oldSlug": "casa-bedburg",
+  "title": "Casa Bedburg",
+  "category": "case",
+  "location": "Bedburg, Germania",
+  "country": "DE",
+  "featuredRank": -1,
+  "cover": "casa-bedburg/5-casa-parter-etaj-mansarda-caramida-aparenta-rotated-1.jpg",
+  "images": 7,
+  "data": {
+   "areaGross": 300,
+   "areaBuilt": 120,
+   "plot": 405,
+   "floors": "P+1",
+   "structure": "Beton armat"
+  },
+  "issue": null
+ },
+ {
+  "slug": "casa-parter-cluj",
+  "oldSlug": "casa-parter-cluj",
+  "title": "Casă parter Cluj",
+  "category": "case",
+  "location": "Cluj",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "casa-parter-cluj/1-casa-moderna-parter-Cluj.jpg",
+  "images": 5,
+  "data": {
+   "floors": "P",
+   "structure": "Structură metalică"
+  },
+  "issue": null
+ },
+ {
+  "slug": "casa-prejmer",
+  "oldSlug": "casa-prejmer",
+  "title": "Casa Prejmer",
+  "category": "case",
+  "location": "Prejmer, Brașov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "casa-prejmer/1-casa-parter-mansarda-stil-traditional-Prejmer.jpg",
+  "images": 7,
+  "data": {
+   "areaGross": 160,
+   "floors": "P+M",
+   "structure": "Structură metalică"
+  },
+  "issue": null
+ },
+ {
+  "slug": "casa-radu-pipera",
+  "oldSlug": "casa-radu-pipera",
+  "title": "Casa Radu Pipera",
+  "category": "case",
+  "location": "Pipera, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "casa-radu-pipera/1-1.jpg",
+  "images": 7,
+  "data": {
+   "areaGross": 132,
+   "floors": "P+1"
+  },
+  "issue": null
+ },
+ {
+  "slug": "casa-sibiu",
+  "oldSlug": "casa-sibiu",
+  "title": "Casa Sibiu",
+  "category": "case",
+  "location": "Sibiu",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "casa-sibiu/1-casa-traditionala-parter-mansarda-acoperis-sarpanta-caramida-aparenta-pergola-1.jpg",
+  "images": 6,
+  "data": {
+   "areaGross": 190,
+   "floors": "P+1",
+   "structure": "Structură metalică ușoară"
+  },
+  "issue": null
+ },
+ {
+  "slug": "casa-vidra",
+  "oldSlug": "casa-unifamiliala-vidra",
+  "title": "Casă unifamilială Vidra",
+  "category": "case",
+  "location": "Vidra, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "casa-unifamiliala-vidra/4-casa-moderna-etaj-ferestre-mari-terasa-vidra-1-1.jpg",
+  "images": 6,
+  "data": {
+   "floors": "P+1"
+  },
+  "issue": null
+ },
+ {
+  "slug": "duplex-pipera",
+  "oldSlug": "duplex-pipera",
+  "title": "Duplex Pipera",
+  "category": "case",
+  "location": "Pipera, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "duplex-pipera/1-duplex-modern-parter-etaj-terasa-piatra-garaj.jpg",
+  "images": 7,
+  "data": {
+   "areaGross": 186,
+   "floors": "P+1"
+  },
+  "issue": null
+ },
+ {
+  "slug": "duplex-voluntari",
+  "oldSlug": "duplex-voluntari",
+  "title": "Duplex Voluntari",
+  "category": "case",
+  "location": "Voluntari, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "case/1-duplex-modern-parter-etaj-piatra-naturala-terasa-2.jpg",
+  "images": 7,
+  "data": {
+   "areaGross": 140,
+   "floors": "P+1"
+  },
+  "issue": null
+ },
+ {
+  "slug": "casa-parter-islanda",
+  "oldSlug": "locuinta-individuala-islanda",
+  "title": "Locuință individuală Islanda",
+  "category": "case",
+  "location": "Islanda",
+  "country": "IS",
+  "featuredRank": -1,
+  "cover": "acasa-2/3-Casa-moderna-parter-neagra-Islanda-1.png",
+  "images": 11,
+  "data": {
+   "floors": "P",
+   "structure": "Structură metalică"
+  },
+  "issue": null
+ },
+ {
+  "slug": "casa-parter-snagov",
+  "oldSlug": "locuinta-individuala-snagov",
+  "title": "Locuință individuală Snagov",
+  "category": "case",
+  "location": "Snagov, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "acasa-2/Proiecte-case.jpg",
+  "images": 6,
+  "data": {
+   "floors": "P",
+   "structure": "Beton armat (cadre)"
+  },
+  "issue": null
+ },
+ {
+  "slug": "locuinta-pipera",
+  "oldSlug": "locuinta-pipera",
+  "title": "Locuință Pipera",
+  "category": "case",
+  "location": "Pipera, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "locuinta-pipera/casa-neagra-parter-moderna.jpg",
+  "images": 6,
+  "data": {
+   "floors": "P+1",
+   "structure": "Beton armat (cadre)"
+  },
+  "issue": null
+ },
+ {
+  "slug": "casa-tancabesti",
+  "oldSlug": "locuinta-unifamiliala-tancabesti",
+  "title": "Locuință unifamilială Tâncăbești",
+  "category": "case",
+  "location": "Tâncăbești, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "locuinta-unifamiliala-tancabesti/2-casa-parter-etaj-Tancabesti-1.jpg",
+  "images": 7,
+  "data": {
+   "areaGross": 234,
+   "areaBuilt": 124,
+   "plot": 1036,
+   "floors": "P+1",
+   "structure": "Beton armat"
+  },
+  "issue": null
+ },
+ {
+  "slug": "parc-logistic-otopeni",
+  "oldSlug": "hale-depozitare-si-birouri-otopeni",
+  "title": "Parc logistic Otopeni",
+  "category": "industriale",
+  "location": "Otopeni, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "hale-depozitare-si-birouri-otopeni/4-hale-moderne-metalice-depozitare-birouri-amplasament-Otopeni.jpeg-1-1.jpg",
+  "images": 5,
+  "data": {},
+  "issue": null
+ },
+ {
+  "slug": "hale-metalice-otopeni",
+  "oldSlug": "hale-metalice-otopeni",
+  "title": "Hale metalice de depozitare Otopeni",
+  "category": "industriale",
+  "location": "Otopeni, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "hale-metalice-otopeni/4-hale-metalice-depozitare-birou-Otopeni-plan-1.jpg",
+  "images": 6,
+  "data": {
+   "areaGross": "452 / hală (3 hale)",
+   "plot": 3000,
+   "structure": "Structură metalică"
+  },
+  "issue": null
+ },
+ {
+  "slug": "hala-depozitare-birouri-cluj",
+  "oldSlug": "hala-depozitare-si-birouri-cluj",
+  "title": "Hală depozitare și birouri Cluj",
+  "category": "industriale",
+  "location": "Cluj",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "hala-depozitare-si-birouri-cluj/1a.jpg",
+  "images": 4,
+  "data": {
+   "areaGross": 580,
+   "areaBuilt": 505,
+   "structure": "Structură metalică"
+  },
+  "issue": null
+ },
+ {
+  "slug": "hala-depozitare-birouri-danubiana",
+  "oldSlug": "hala-depozitare-si-birouri-danubiana",
+  "title": "Hală depozitare și birouri Danubiana",
+  "category": "industriale",
+  "location": "Danubiana, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "hala-depozitare-si-birouri-danubiana/1-hala-metalica-depozitare-birouri-Danubiana.jpg",
+  "images": 7,
+  "data": {
+   "areaGross": 731,
+   "structure": "Structură metalică"
+  },
+  "issue": "Textul spune „hala metalică din Măgurele”, titlul spune Danubiana. Locația de confirmat."
+ },
+ {
+  "slug": "hala-metalica-magurele",
+  "oldSlug": "hala-metalica-magurele",
+  "title": "Hală metalică Măgurele",
+  "category": "industriale",
+  "location": "Măgurele, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "hala-cu-spatiu-de-birouri-cernica/proiect-hala-metalica-moderna-birouri-depozitare.jpg",
+  "images": 11,
+  "data": {
+   "areaGross": 562,
+   "structure": "Structură metalică"
+  },
+  "issue": null
+ },
+ {
+  "slug": "hala-productie-baicoi",
+  "oldSlug": "hala-de-productie-si-birouri-baicoi",
+  "title": "Hală de producție și birouri Băicoi",
+  "category": "industriale",
+  "location": "Băicoi, Prahova",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "hala-de-productie-si-birouri-baicoi/1-hala-productie-Baicoi.jpg",
+  "images": 5,
+  "data": {
+   "areaGross": 2230,
+   "areaBuilt": 2230
+  },
+  "issue": null
+ },
+ {
+  "slug": "hotel-spa-voineasa",
+  "oldSlug": "hotel-spa-voineasa",
+  "title": "Hotel & Spa Voineasa",
+  "category": "horeca",
+  "location": "Voineasa, Vâlcea",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "hotel-spa-voineasa/1-hotel-spa-Voineasa-1.jpg",
+  "images": 7,
+  "data": {},
+  "issue": null
+ },
+ {
+  "slug": "loc-de-joaca-otopeni",
+  "oldSlug": "loc-de-joaca-otopeni",
+  "title": "Loc de joacă și evenimente Otopeni",
+  "category": "horeca",
+  "location": "Otopeni, Ilfov",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "acasa-2/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+  "images": 11,
+  "data": {
+   "floors": "P+1"
+  },
+  "issue": null
+ },
+ {
+  "slug": "hotel-eforie-nord",
+  "oldSlug": "hotel-eforie-nord",
+  "title": "Hotel Eforie Nord",
+  "category": "horeca",
+  "location": "Eforie Nord, Constanța",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "casa-parter-ranca/1-casa-mica-traditionala-parter-acoperis-terasa-acoperita-1.jpg",
+  "images": 4,
+  "data": {},
+  "issue": "Textul paginii este copiat de la Casa parter Rânca (descrie o casă de vacanță de 70 mp, nu un hotel). Descriere [DE COMPLETAT]."
+ },
+ {
+  "slug": "renovare-gradinita-vaslui",
+  "oldSlug": "renovare-gradinita-vaslui",
+  "title": "Renovare grădiniță Vaslui",
+  "category": "scoli",
+  "location": "Vaslui",
+  "country": "RO",
+  "featuredRank": -1,
+  "cover": "renovare-gradinita-vaslui/4-renovare-gradinita.jpg",
+  "images": 1,
+  "data": {},
+  "issue": null
+ }
+]

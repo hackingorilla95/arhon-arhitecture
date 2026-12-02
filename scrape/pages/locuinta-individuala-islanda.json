@@ -1,0 +1,813 @@
+{
+ "url": "https://www.arhon.ro/locuinta-individuala-islanda/",
+ "slug": "locuinta-individuala-islanda",
+ "status": 200,
+ "title": "Locuinta individuala Islanda – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/locuinta-individuala-islanda/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Locuinta Individuala Islanda"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Locuinta Individuala Islanda"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1-1024x576.png",
+   "alt": "",
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda.png"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/vulcanul-Hekla-Islanda-1.jpeg",
+   "alt": "",
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/vulcanul-Hekla-Islanda.jpeg"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/vatnajokull-glacier-eastern-iceland-iceland-northern-europe-838106342-ab805d2ab701454192be16aebf9a5365-1-1024x683.jpg",
+   "alt": "",
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/vatnajokull-glacier-eastern-iceland-iceland-northern-europe-838106342-ab805d2ab701454192be16aebf9a5365.jpg"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/1-Casa-moderna-parter-neagra-Islanda-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/2-Casa-moderna-parter-neagra-Islanda-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/4-Casa-moderna-parter-neagra-Islanda-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/5-Casa-moderna-parter-neagra-Islanda-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/6-Casa-moderna-parter-neagra-plan-parter-Islanda-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/vatnajokull-glacier-eastern-iceland-iceland-northern-europe-838106342-ab805d2ab701454192be16aebf9a5365-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/vulcanul-Hekla-Islanda-1.jpeg"
+   ],
+   "text": "The volcano Hekla in Iceland shot in autumn, old overrgrown lavafield in the foreground"
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Casă Modernă pe Parter în Islanda: Eleganță Arhitecturală în Peisaj Idilic Descoperă o locuință de vis situată în inima Islandei, cu vedere spectaculoasă către vulcanul Hekla și muntele Burfell. Această casă modernă, proiectată să se integreze armonios în peisajul natural, redefinește confortul și sustenabilitatea. Arhitectura și integrarea cu peisajul Casa se remarcă printr-o arhitectură contemporană, minimalistă, care împrumută din liniile și culorile naturii islandeze. Fațadele sunt realizate din materiale moderne și sustenabile, selectate pentru a rezista climei aspre din regiune, dar și pentru a fi prietenoase cu mediul. Forma simplă și eficientă a clădirii contribuie la integrarea organică în peisaj, creând o legătură subtilă între natură și locuință. Caracteristici structurale și materiale Structura metalică a casei este proiectată să reziste la cutremure, un aspect esențial în Islanda, unde activitatea seismică este frecventă. Ferestrele mari, dispuse strategic, permit pătrunderea luminii naturale pe tot parcursul zilei și oferă priveliști uimitoare către munte și vulcan, transformând fiecare încăpere într-un punct de belvedere. Design și planimetrie Casa este organizată în două corpuri unite printr-un volum de sticlă, care oferă continuitate vizuală și creează o zonă de tranziție plină de lumină: Corpul 1: Acesta include funcțiuni utilitare și zonele de zi, fiind format din: Garaj spațios, ideal pentru protecția vehiculelor în condițiile climatice nordice. Baie și dressing funcționale. Bucătărie deschisă, modernă, conectată cu zona de dining. Livingroom confortabil, orientat spre peisaj, perfect pentru relaxare. Corpul 2: Gândit pentru odihnă și intimitate, acest corp cuprinde: Două dormitoare cu vedere spre munte, deservite de o baie comună. Un dormitor matrimonial cu baie proprie și dressing, oferind spațiu privat și acces direct la peisajele spectaculoase. Sustenabilitate și eficiență energetică Materialele utilizate în construcție au fost selectate pentru a reduce amprenta de carbon și pentru a maximiza eficiența energetică. Izolația performantă și designul adaptat climei nordice contribuie la menținerea unei temperaturi confortabile în interior pe tot parcursul anului, cu un consum minim de energie. Oază de liniște cu priveliști de neuitat Încăperile sunt orientate strategic, oferind o panoramă unică asupra vulcanului Hekla și muntelui Burfell. Amplasarea în acest peisaj idilic creează un sentiment de izolare plăcută, fără a compromite confortul modern. Această casă parter reprezintă echilibrul perfect între estetică modernă, sustenabilitate și conexiunea cu natura. O locuință ideală pentru cei care visează la un stil de viață liniștit, în armonie cu peisajele spectaculoase ale Islandei.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<h6><strong>Casă Modernă pe Parter în Islanda: Eleganță Arhitecturală în Peisaj Idilic</strong></h6><p>Descoperă o locuință de vis situată în inima Islandei, cu vedere spectaculoasă către vulcanul Hekla și muntele Burfell. Această casă modernă, proiectată să se integreze armonios în peisajul natural, redefinește confortul și sustenabilitatea.</p><h6><strong>Arhitectura și integrarea cu peisajul</strong></h6><p>Casa se remarcă printr-o arhitectură contemporană, minimalistă, care împrumută din liniile și culorile naturii islandeze. Fațadele sunt realizate din materiale moderne și sustenabile, selectate pentru a rezista climei aspre din regiune, dar și pentru a fi prietenoase cu mediul. Forma simplă și eficientă a clădirii contribuie la integrarea organică în peisaj, creând o legătură subtilă între natură și locuință.</p><h6><strong>Caracteristici structurale și materiale</strong></h6><p>Structura metalică a casei este proiectată să reziste la cutremure, un aspect esențial în Islanda, unde activitatea seismică este frecventă. Ferestrele mari, dispuse strategic, permit pătrunderea luminii naturale pe tot parcursul zilei și oferă priveliști uimitoare către munte și vulcan, transformând fiecare încăpere într-un punct de belvedere.</p><h6><strong>Design și planimetrie</strong></h6><p>Casa este organizată în două corpuri unite printr-un volum de sticlă, care oferă continuitate vizuală și creează o zonă de tranziție plină de lumină:</p><ul><li><strong>Corpul 1:</strong> Acesta include funcțiuni utilitare și zonele de zi, fiind format din:<ul><li><strong>Garaj spațios</strong>, ideal pentru protecția vehiculelor în condițiile climatice nordice.</li><li><strong>Baie și dressing</strong> funcționale.</li><li><strong>Bucătărie deschisă</strong>, modernă, conectată cu zona de dining.</li><li><strong>Livingroom</strong> confortabil, orientat spre peisaj, perfect pentru relaxare.</li></ul></li><li><strong>Corpul 2:</strong> Gândit pentru odihnă și intimitate, acest corp cuprinde:<ul><li>Două <strong>dormitoare</strong>&nbsp;cu vedere spre munte, deservite de o baie comună.</li><li>Un <strong>dormitor matrimonial</strong> cu baie proprie și dressing, oferind spațiu privat și acces direct la peisajele spectaculoase.</li></ul></li></ul><h6><strong>Sustenabilitate și eficiență energetică</strong></h6><p>Materialele utilizate în construcție au fost selectate pentru a reduce amprenta de carbon și pentru a maximiza eficiența energetică. Izolația performantă și designul adaptat climei nordice contribuie la menținerea unei temperaturi confortabile în interior pe tot parcursul anului, cu un consum minim de energie.</p><h6><strong>Oază de liniște cu priveliști de neuitat</strong></h6><p>Încăperile sunt orientate strategic, oferind o panoramă unică asupra vulcanului Hekla și muntelui Burfell. Amplasarea în acest peisaj idilic creează un sentiment de izolare plăcută, fără a compromite confortul modern.</p><p>Această casă parter reprezintă echilibrul perfect între estetică modernă, sustenabilitate și conexiunea cu natura. O locuință ideală pentru cei care visează la un stil de viață liniștit, în armonie cu peisajele spectaculoase ale Islandei.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/11/1-Casa-moderna-parter-neagra-Islanda-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/2-Casa-moderna-parter-neagra-Islanda-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/4-Casa-moderna-parter-neagra-Islanda-1.png",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/5-Casa-moderna-parter-neagra-Islanda-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/6-Casa-moderna-parter-neagra-plan-parter-Islanda-scaled-1.jpg"
+   ]
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "PROIECTUL ANTERIOR",
+   "href": "https://www.arhon.ro/locuinta-unifamiliala-parter-si-mansarda-pantelimon/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "label": "PROIECTUL URMATOR",
+   "href": "https://www.arhon.ro/casa-bedburg/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "label": "URMATORUL PROIECT",
+   "href": "https://www.arhon.ro/casa-bedburg/"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 280,
+   "height": 112,
+   "top": 11,
+   "region": "header",
+   "context": "wpr-logo"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1-1024x576.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda.png",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 576,
+   "top": 249,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/vulcanul-Hekla-Islanda-1.jpeg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/vulcanul-Hekla-Islanda-1.jpeg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/vulcanul-Hekla-Islanda.jpeg",
+   "alt": "",
+   "caption": null,
+   "width": 514,
+   "height": 335,
+   "top": 808,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/vatnajokull-glacier-eastern-iceland-iceland-northern-europe-838106342-ab805d2ab701454192be16aebf9a5365-1-1024x683.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/vatnajokull-glacier-eastern-iceland-iceland-northern-europe-838106342-ab805d2ab701454192be16aebf9a5365-1-2048x1367.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/vatnajokull-glacier-eastern-iceland-iceland-northern-europe-838106342-ab805d2ab701454192be16aebf9a5365.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 683,
+   "top": 808,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 2048,
+   "height": 1152,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/1-Casa-moderna-parter-neagra-Islanda-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/1-Casa-moderna-parter-neagra-Islanda-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/1-Casa-moderna-parter-neagra-Islanda-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 2048,
+   "height": 1152,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/2-Casa-moderna-parter-neagra-Islanda-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/2-Casa-moderna-parter-neagra-Islanda-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/2-Casa-moderna-parter-neagra-Islanda-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 2048,
+   "height": 1152,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/4-Casa-moderna-parter-neagra-Islanda-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/4-Casa-moderna-parter-neagra-Islanda-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/4-Casa-moderna-parter-neagra-Islanda-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 2048,
+   "height": 1152,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/5-Casa-moderna-parter-neagra-Islanda-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/5-Casa-moderna-parter-neagra-Islanda-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/5-Casa-moderna-parter-neagra-Islanda-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2048,
+   "height": 1152,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/6-Casa-moderna-parter-neagra-plan-parter-Islanda-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/6-Casa-moderna-parter-neagra-plan-parter-Islanda-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/6-Casa-moderna-parter-neagra-plan-parter-Islanda-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1808,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/vatnajokull-glacier-eastern-iceland-iceland-northern-europe-838106342-ab805d2ab701454192be16aebf9a5365-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/vatnajokull-glacier-eastern-iceland-iceland-northern-europe-838106342-ab805d2ab701454192be16aebf9a5365-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/vatnajokull-glacier-eastern-iceland-iceland-northern-europe-838106342-ab805d2ab701454192be16aebf9a5365-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2120,
+   "height": 1415,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/vulcanul-Hekla-Islanda-1.jpeg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/vulcanul-Hekla-Islanda-1.jpeg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/vulcanul-Hekla-Islanda-1.jpeg",
+   "alt": "",
+   "caption": "The volcano Hekla in Iceland shot in autumn, old overrgrown lavafield in the foreground",
+   "width": 514,
+   "height": 335,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/1-Casa-moderna-parter-neagra-Islanda-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/1-Casa-moderna-parter-neagra-Islanda-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/1-Casa-moderna-parter-neagra-Islanda-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 2048,
+   "height": 1152,
+   "top": 1766,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/2-Casa-moderna-parter-neagra-Islanda-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/2-Casa-moderna-parter-neagra-Islanda-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/2-Casa-moderna-parter-neagra-Islanda-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 2048,
+   "height": 1152,
+   "top": 1766,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 2048,
+   "height": 1152,
+   "top": 1766,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/4-Casa-moderna-parter-neagra-Islanda-1.png",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/4-Casa-moderna-parter-neagra-Islanda-1.png",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/4-Casa-moderna-parter-neagra-Islanda-1.png",
+   "alt": "",
+   "caption": null,
+   "width": 2048,
+   "height": 1152,
+   "top": 2041,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/5-Casa-moderna-parter-neagra-Islanda-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/5-Casa-moderna-parter-neagra-Islanda-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/5-Casa-moderna-parter-neagra-Islanda-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2048,
+   "height": 1152,
+   "top": 2041,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/6-Casa-moderna-parter-neagra-plan-parter-Islanda-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/6-Casa-moderna-parter-neagra-plan-parter-Islanda-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/6-Casa-moderna-parter-neagra-plan-parter-Islanda-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1808,
+   "top": 2041,
+   "region": "content",
+   "context": "image-gallery"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/vulcanul-Hekla-Islanda.jpeg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/vatnajokull-glacier-eastern-iceland-iceland-northern-europe-838106342-ab805d2ab701454192be16aebf9a5365.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/1-Casa-moderna-parter-neagra-Islanda-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/2-Casa-moderna-parter-neagra-Islanda-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/4-Casa-moderna-parter-neagra-Islanda-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/5-Casa-moderna-parter-neagra-Islanda-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/6-Casa-moderna-parter-neagra-plan-parter-Islanda-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/vatnajokull-glacier-eastern-iceland-iceland-northern-europe-838106342-ab805d2ab701454192be16aebf9a5365-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/vulcanul-Hekla-Islanda-1.jpeg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/1-Casa-moderna-parter-neagra-Islanda-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/2-Casa-moderna-parter-neagra-Islanda-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/3-Casa-moderna-parter-neagra-Islanda-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/4-Casa-moderna-parter-neagra-Islanda-1.png",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/5-Casa-moderna-parter-neagra-Islanda-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/6-Casa-moderna-parter-neagra-plan-parter-Islanda-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/locuinta-unifamiliala-parter-si-mansarda-pantelimon/",
+   "label": "PROIECTUL ANTERIOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/casa-bedburg/",
+   "label": "PROIECTUL URMATOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/casa-bedburg/",
+   "label": "URMATORUL PROIECT",
+   "region": "content"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 409
+}

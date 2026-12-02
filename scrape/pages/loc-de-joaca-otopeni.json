@@ -1,0 +1,878 @@
+{
+ "url": "https://www.arhon.ro/loc-de-joaca-otopeni/",
+ "slug": "loc-de-joaca-otopeni",
+ "status": 200,
+ "title": "Loc de joaca Otopeni – ARHON ARHITECTURA",
+ "metaDescription": null,
+ "canonical": "https://www.arhon.ro/loc-de-joaca-otopeni/",
+ "robots": "max-image-preview:large",
+ "og": {},
+ "lang": "ro-RO",
+ "headings": [
+  {
+   "level": 2,
+   "text": "Loc de joaca Otopeni"
+  },
+  {
+   "level": 2,
+   "text": "Vrei sa lucram impreuna?Contacteaza-ne"
+  },
+  {
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "level": 2,
+   "text": "tel: 0720275679"
+  },
+  {
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "nav",
+   "region": "header",
+   "links": [
+    {
+     "label": "Acasa",
+     "href": "https://www.arhon.ro/"
+    },
+    {
+     "label": "Despre noi",
+     "href": "https://www.arhon.ro/despre-noi-2/"
+    },
+    {
+     "label": "Servicii",
+     "href": "https://www.arhon.ro/servicii/"
+    },
+    {
+     "label": "Consultanta",
+     "href": "https://www.arhon.ro/consultanta/"
+    },
+    {
+     "label": "Proiectare Generala",
+     "href": "https://www.arhon.ro/etape-proiectare/"
+    },
+    {
+     "label": "Executie",
+     "href": "https://www.arhon.ro/executie/"
+    },
+    {
+     "label": "Proiecte",
+     "href": "https://www.arhon.ro/proiecte-2/"
+    },
+    {
+     "label": "Rezidentiale",
+     "href": "https://www.arhon.ro/rezidentiale/"
+    },
+    {
+     "label": "Case",
+     "href": "https://www.arhon.ro/case/"
+    },
+    {
+     "label": "HoReca si agrement",
+     "href": "https://www.arhon.ro/turism-si-agrement/"
+    },
+    {
+     "label": "Industriale administrative",
+     "href": "https://www.arhon.ro/industriale-administrative/"
+    },
+    {
+     "label": "Scoli si gradinite",
+     "href": "https://www.arhon.ro/scoli-si-gradinite/"
+    },
+    {
+     "label": "Preturi",
+     "href": "https://www.arhon.ro/preturi/"
+    },
+    {
+     "label": "Legislatie",
+     "href": "https://www.arhon.ro/legislatie/"
+    },
+    {
+     "label": "Blog",
+     "href": "https://www.arhon.ro/blog/"
+    },
+    {
+     "label": "Contact",
+     "href": "https://www.arhon.ro/contact/"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "content",
+   "level": 2,
+   "text": "Loc de joaca Otopeni"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1-1024x576.jpg",
+   "alt": "",
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg"
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/d36248965eeac65b05ca64e1a637302e-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "image",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/0051dc59f5cc3915843e75628997e93e-1.jpg",
+   "alt": ""
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/11/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/2-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/3-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/4-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/5-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/6-cladire-loc-joaca-interior-colorat-Otopeni-plan-parter-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/7-cladire-loc-joaca-interior-colorat-Otopeni-plan-etaj-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/8-cladire-loc-joaca-interior-colorat-interior-Otopeni-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/d36248965eeac65b05ca64e1a637302e-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/0051dc59f5cc3915843e75628997e93e-1.jpg"
+   ]
+  },
+  {
+   "type": "text",
+   "region": "content",
+   "text": "Clădire modernă parter și etaj pentru loc de joacă și organizare evenimente copii în Otopeni, lângă Aeroportul Henri Coandă Descoperă o clădire unică în Otopeni, cu parter și etaj, ideală pentru petreceri și evenimente dedicate copiilor! Situată în apropierea Aeroportului Internațional Henri Coandă, această locație le oferă micuților și părinților o experiență specială, cu o vedere directă asupra avioanelor ce aterizează și decolează. Clădirea modernă, de culoare albă, este decorată cu elemente viu colorate, atrăgătoare pentru copii, și are o suprafață totală construită de 1057 mp. Facilități parter: Recepție, loc de joacă și perete de cățărare La parter, vizitatorii sunt întâmpinați de o recepție spațioasă cu o garderobă special concepută pentru copii, dotată cu jocuri interactive, inclusiv pentru copiii cu nevoi speciale. În acest spațiu generos se află un loc de joacă modern, echipat cu tobogane și activități captivante pentru toate vârstele. Adiacent recepției, un perete de cățărare care se înalță pe toată înălțimea parterului le oferă copiilor șansa de a-și testa abilitățile fizice într-un mod distractiv și sigur. Facilități etaj: Săli de petrecere, ateliere și spații interactive Etajul clădirii este dedicat organizării de evenimente diverse pentru copii, de la petreceri și ateliere creative până la întâlniri de grup pentru micuți. Sălile multifuncționale sunt complet echipate pentru a oferi o experiență de neuitat, iar în spațiile interactive copiii pot explora o gamă variată de jocuri și simulatoare moderne. Tot aici, o cafenea cochetă le oferă părinților un loc de relaxare unde pot savura o cafea de calitate în timp ce urmăresc activitățile copiilor. Terasă de observație și spațiu verde în aer liber Clădirea dispune de o terasă exterioară amenajată ca loc de observație, perfectă pentru admirarea avioanelor care trec în apropiere. În plus, la nivelul solului, în spatele clădirii, se află un spațiu verde generos, unde copiii se pot juca în aer liber, iar părinții se pot bucura de o zonă de relaxare pe o terasă deschisă. Avantaje pentru organizarea evenimentelor Cu vitraje ample care oferă o perspectivă spectaculoasă asupra avioanelor, această clădire din Otopeni este ideală pentru petreceri și evenimente tematice pentru copii. Amplasată strategic lângă aeroport, locația este ușor accesibilă și oferă o experiență aparte celor mici, captivându-i prin designul atractiv și facilitățile diversificate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><strong>Clădire modernă parter și etaj pentru loc de joacă și organizare evenimente copii în Otopeni, lângă Aeroportul Henri Coandă</strong></p><p>Descoperă o clădire unică în Otopeni, cu parter și etaj, ideală pentru petreceri și evenimente dedicate copiilor! Situată în apropierea Aeroportului Internațional Henri Coandă, această locație le oferă micuților și părinților o experiență specială, cu o vedere directă asupra avioanelor ce aterizează și decolează. Clădirea modernă, de culoare albă, este decorată cu elemente viu colorate, atrăgătoare pentru copii, și are o suprafață totală construită de 1057 mp.</p><p><strong>Facilități parter: Recepție, loc de joacă și perete de cățărare</strong></p><p>La parter, vizitatorii sunt întâmpinați de o recepție spațioasă cu o garderobă special concepută pentru copii, dotată cu jocuri interactive, inclusiv pentru copiii cu nevoi speciale. În acest spațiu generos se află un loc de joacă modern, echipat cu tobogane și activități captivante pentru toate vârstele. Adiacent recepției, un perete de cățărare care se înalță pe toată înălțimea parterului le oferă copiilor șansa de a-și testa abilitățile fizice într-un mod distractiv și sigur.</p><p><strong>Facilități etaj: Săli de petrecere, ateliere și spații interactive</strong></p><p>Etajul clădirii este dedicat organizării de evenimente diverse pentru copii, de la petreceri și ateliere creative până la întâlniri de grup pentru micuți. Sălile multifuncționale sunt complet echipate pentru a oferi o experiență de neuitat, iar în spațiile interactive copiii pot explora o gamă variată de jocuri și simulatoare moderne. Tot aici, o cafenea cochetă le oferă părinților un loc de relaxare unde pot savura o cafea de calitate în timp ce urmăresc activitățile copiilor.</p><p><strong>Terasă de observație și spațiu verde în aer liber</strong></p><p>Clădirea dispune de o terasă exterioară amenajată ca loc de observație, perfectă pentru admirarea avioanelor care trec în apropiere. În plus, la nivelul solului, în spatele clădirii, se află un spațiu verde generos, unde copiii se pot juca în aer liber, iar părinții se pot bucura de o zonă de relaxare pe o terasă deschisă.</p><p><strong>Avantaje pentru organizarea evenimentelor</strong></p><p>Cu vitraje ample care oferă o perspectivă spectaculoasă asupra avioanelor, această clădire din Otopeni este ideală pentru petreceri și evenimente tematice pentru copii. Amplasată strategic lângă aeroport, locația este ușor accesibilă și oferă o experiență aparte celor mici, captivându-i prin designul atractiv și facilitățile diversificate.</p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "gallery",
+   "region": "content",
+   "widget": "image-gallery",
+   "items": [
+    "https://www.arhon.ro/wp-content/uploads/2024/11/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/2-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/3-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/4-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/5-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/6-cladire-loc-joaca-interior-colorat-Otopeni-plan-parter-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/7-cladire-loc-joaca-interior-colorat-Otopeni-plan-etaj-1.jpg",
+    "https://www.arhon.ro/wp-content/uploads/2024/11/8-cladire-loc-joaca-interior-colorat-interior-Otopeni-1.jpg"
+   ]
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "label": "PROIECTUL ANTERIOR",
+   "href": "https://www.arhon.ro/hotel-si-spa-maramures/"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "desktop",
+    "tablet"
+   ],
+   "label": "PROIECTUL URMATOR",
+   "href": "https://www.arhon.ro/loc-de-joaca-otopeni/#"
+  },
+  {
+   "type": "button",
+   "region": "content",
+   "hiddenOn": [
+    "mobile"
+   ],
+   "label": "URMATORUL PROIECT",
+   "href": "https://www.arhon.ro/hotel-spa-voineasa/"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Vrei sa lucram impreuna? Contacteaza-ne"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "ARHON ARHITECTURA"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Povestea incepe cu noi"
+  },
+  {
+   "type": "text",
+   "region": "footer",
+   "text": "Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.",
+   "html": "\n\t\t\t\t\t\t\t\t\t<p><span style=\"font-style: inherit; font-weight: inherit; background-color: transparent;\">Pe primul loc sunt oamenii. Proiectam intotdeauna cu beneficiarii nostri si transformam ideile lor in realitate. Realizam proiecte in toata tara si in strainatate.</span><br></p>\t\t\t\t\t\t\t\t"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Social media"
+  },
+  {
+   "type": "social",
+   "region": "footer",
+   "links": [
+    {
+     "label": "Facebook",
+     "href": null
+    },
+    {
+     "label": "Instagram",
+     "href": null
+    },
+    {
+     "label": "Pinterest",
+     "href": null
+    },
+    {
+     "label": "Linkedin",
+     "href": null
+    },
+    {
+     "label": "Youtube",
+     "href": null
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Contact"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Ne puteti contacta telefonic sau pe e-mail:"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "tel: 0720275679",
+   "href": "tel:0720275679"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Luni - Vineri 9.00 — 17.00"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "e-mail: arhonarhitectura@gmail.com"
+  },
+  {
+   "type": "heading",
+   "region": "footer",
+   "level": 2,
+   "text": "Bucuresti, Sector 3, B-dul. Burebista nr. 1"
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/LOGO-FIRMA.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 280,
+   "height": 112,
+   "top": 11,
+   "region": "header",
+   "context": "wpr-logo"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/10/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1-1024x576.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/10/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1-2048x1152.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/10/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1024,
+   "height": 576,
+   "top": 249,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/d36248965eeac65b05ca64e1a637302e-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/d36248965eeac65b05ca64e1a637302e-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 563,
+   "height": 375,
+   "top": 808,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/0051dc59f5cc3915843e75628997e93e-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/0051dc59f5cc3915843e75628997e93e-1.jpg",
+   "original": null,
+   "alt": "",
+   "caption": null,
+   "width": 563,
+   "height": 375,
+   "top": 808,
+   "region": "content",
+   "context": "image"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/2-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/2-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/2-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/3-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/3-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/3-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/4-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/4-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/4-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/5-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/5-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/5-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/6-cladire-loc-joaca-interior-colorat-Otopeni-plan-parter-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/6-cladire-loc-joaca-interior-colorat-Otopeni-plan-parter-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/6-cladire-loc-joaca-interior-colorat-Otopeni-plan-parter-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1761,
+   "height": 1001,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/7-cladire-loc-joaca-interior-colorat-Otopeni-plan-etaj-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/7-cladire-loc-joaca-interior-colorat-Otopeni-plan-etaj-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/7-cladire-loc-joaca-interior-colorat-Otopeni-plan-etaj-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1761,
+   "height": 998,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/8-cladire-loc-joaca-interior-colorat-interior-Otopeni-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/8-cladire-loc-joaca-interior-colorat-interior-Otopeni-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/8-cladire-loc-joaca-interior-colorat-interior-Otopeni-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1200,
+   "height": 800,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/d36248965eeac65b05ca64e1a637302e-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/d36248965eeac65b05ca64e1a637302e-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/d36248965eeac65b05ca64e1a637302e-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 563,
+   "height": 375,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/0051dc59f5cc3915843e75628997e93e-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/0051dc59f5cc3915843e75628997e93e-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/0051dc59f5cc3915843e75628997e93e-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 563,
+   "height": 375,
+   "top": 0,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 1642,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/2-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/2-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/2-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 1642,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/3-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/3-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/3-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 1642,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/4-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/4-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/4-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 1912,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/5-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/5-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/5-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 2560,
+   "height": 1440,
+   "top": 1912,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/6-cladire-loc-joaca-interior-colorat-Otopeni-plan-parter-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/6-cladire-loc-joaca-interior-colorat-Otopeni-plan-parter-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/6-cladire-loc-joaca-interior-colorat-Otopeni-plan-parter-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1761,
+   "height": 1001,
+   "top": 1912,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/7-cladire-loc-joaca-interior-colorat-Otopeni-plan-etaj-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/7-cladire-loc-joaca-interior-colorat-Otopeni-plan-etaj-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/7-cladire-loc-joaca-interior-colorat-Otopeni-plan-etaj-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1761,
+   "height": 998,
+   "top": 2186,
+   "region": "content",
+   "context": "image-gallery"
+  },
+  {
+   "src": "https://www.arhon.ro/wp-content/uploads/2024/11/8-cladire-loc-joaca-interior-colorat-interior-Otopeni-1.jpg",
+   "largest": "https://www.arhon.ro/wp-content/uploads/2024/11/8-cladire-loc-joaca-interior-colorat-interior-Otopeni-1.jpg",
+   "original": "https://www.arhon.ro/wp-content/uploads/2024/11/8-cladire-loc-joaca-interior-colorat-interior-Otopeni-1.jpg",
+   "alt": "",
+   "caption": null,
+   "width": 1200,
+   "height": 800,
+   "top": 2186,
+   "region": "content",
+   "context": "image-gallery"
+  }
+ ],
+ "links": [
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/",
+   "label": "Acasa",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/despre-noi-2/",
+   "label": "Despre noi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/servicii/",
+   "label": "Servicii",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/consultanta/",
+   "label": "Consultanta",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/etape-proiectare/",
+   "label": "Proiectare Generala",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/executie/",
+   "label": "Executie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/proiecte-2/",
+   "label": "Proiecte",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/rezidentiale/",
+   "label": "Rezidentiale",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/case/",
+   "label": "Case",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/turism-si-agrement/",
+   "label": "HoReca si agrement",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/industriale-administrative/",
+   "label": "Industriale administrative",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/scoli-si-gradinite/",
+   "label": "Scoli si gradinite",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/preturi/",
+   "label": "Preturi",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/legislatie/",
+   "label": "Legislatie",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/blog/",
+   "label": "Blog",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/contact/",
+   "label": "Contact",
+   "region": "header"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/10/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/2-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/3-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/4-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/5-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/6-cladire-loc-joaca-interior-colorat-Otopeni-plan-parter-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/7-cladire-loc-joaca-interior-colorat-Otopeni-plan-etaj-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/8-cladire-loc-joaca-interior-colorat-interior-Otopeni-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/d36248965eeac65b05ca64e1a637302e-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/0051dc59f5cc3915843e75628997e93e-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/1-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/2-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/3-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/4-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/5-cladire-loc-joaca-interior-colorat-Otopeni-scaled-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/6-cladire-loc-joaca-interior-colorat-Otopeni-plan-parter-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/7-cladire-loc-joaca-interior-colorat-Otopeni-plan-etaj-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/wp-content/uploads/2024/11/8-cladire-loc-joaca-interior-colorat-interior-Otopeni-1.jpg",
+   "label": "",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/hotel-si-spa-maramures/",
+   "label": "PROIECTUL ANTERIOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/loc-de-joaca-otopeni/#",
+   "label": "PROIECTUL URMATOR",
+   "region": "content"
+  },
+  {
+   "href": "https://www.arhon.ro/hotel-spa-voineasa/",
+   "label": "URMATORUL PROIECT",
+   "region": "content"
+  },
+  {
+   "href": "tel:0720275679",
+   "label": "tel: 0720275679",
+   "region": "footer"
+  }
+ ],
+ "iframes": [],
+ "wordCount": 376
+}
